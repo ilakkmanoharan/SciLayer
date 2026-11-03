@@ -78,10 +78,20 @@
       ]
     },
     {
+      "id": "world-models-physical-ai",
+      "title": "World Models & Physical AI",
+      "description": "Perspectives on shared world representations—vector and graph databases—for distributed robotics, physical AI, and autonomous optimization.",
+      "order": 7,
+      "articles": [
+        "the-world-as-a-vector-database",
+        "world-as-graph-database-distributed-robotic-intelligence"
+      ]
+    },
+    {
       "id": "platform-essays",
       "title": "Platform & Industry Essays",
       "description": "Essays on ML platform evolution, tooling, and engineering practice outside the core ASRA arc.",
-      "order": 7,
+      "order": 8,
       "articles": [
         "from-databricks-meets-pytorch-to-keras-ai-platform-evolution"
       ]
@@ -90,7 +100,7 @@
       "id": "hire-my-agents",
       "title": "Hire My Agents — Architecture & Product",
       "description": "Concept papers on workforce agents, memory infrastructure, and accountable agent design.",
-      "order": 8,
+      "order": 9,
       "articles": [
         "agent-context-as-a-data-layer"
       ]

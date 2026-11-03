@@ -1,0 +1,42 @@
+{
+  "slug": "the-world-as-a-vector-database",
+  "title": "The World as a Vector Database: Mimicking the Design of Nature",
+  "abstract": "Nature consists of interconnected, continuously evolving systems operating across spatial, temporal, and organizational scales. This paper proposes The World as a Vector Database (WVD), a conceptual architecture that combines multidimensional vector representations, dynamic knowledge graphs, temporal state estimation, causal models, physical simulation, and distributed autonomous agents into a shared computational world model. Its central hypothesis is that intelligence can be enhanced by representing entities as components of interconnected systems whose states, relationships, and behaviors evolve through interactions. This is a research hypothesis, not an empirically validated system.",
+  "articleType": "Perspective",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-11-03",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "world models",
+    "vector databases",
+    "knowledge graphs",
+    "physical AI",
+    "distributed intelligence",
+    "causal reasoning",
+    "multi-agent systems",
+    "autonomous optimization"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "email": "ilakkmanoharan@gmail.com"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-11-03",
+      "summary": "Initial SciLayer preprint of the WVD hypothesis and theory manuscript."
+    }
+  ]
+}

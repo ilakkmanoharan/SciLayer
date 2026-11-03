@@ -85,7 +85,16 @@ Nine-layer cognitive stack, in roadmap order.
 
 ---
 
-## 7. Platform & Industry Essays
+## 7. World Models & Physical AI
+
+| Article | Slug |
+|---------|------|
+| The World as a Vector Database: Mimicking the Design of Nature | `the-world-as-a-vector-database` |
+| The World as a Graph Database for Distributed Robotic Intelligence | `world-as-graph-database-distributed-robotic-intelligence` |
+
+---
+
+## 8. Platform & Industry Essays
 
 | Article | Slug |
 |---------|------|
