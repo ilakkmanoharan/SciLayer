@@ -1,0 +1,67 @@
+{
+  "slug": "record-positions-kimberling-left-right-filling-permutation",
+  "title": "Record Positions in Kimberling's Left–Right Filling Permutation",
+  "abstract": "We prove that the record positions of Kimberling's left–right filling permutation consist of position 1 and the positive integers whose least significant nonzero ternary digit is 2. The proof characterizes whether a position is occupied before its last possible write. A single invariant for early writes supplies the bounds and residue restrictions needed for the occupancy recurrence and the record comparison. The argument describes LemmaPilot's shorter Lean candidate, which adapts Genbox's accepted formal proof. This is an expository and formalization note on a known result (F. M. Dekking, arXiv:2001.08915); OpenAI Codex helped draft and typeset the manuscript.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/oeis-a026225",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.pdf"
+    },
+    {
+      "label": "LaTeX source",
+      "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.tex"
+    },
+    {
+      "label": "Lean archive: LemmaPilot A026225 (GitHub)",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/oeis-a026225"
+    },
+    {
+      "label": "LemmaPilot project page",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/oeis-a026225"
+    },
+    {
+      "label": "Dekking, arXiv:2001.08915 (prior work)",
+      "href": "https://arxiv.org/abs/2001.08915"
+    },
+    {
+      "label": "Genbox's accepted Lean proof (open-math-agents PR #76813)",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/76813"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-02",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Kimberling permutation",
+    "left-right filling",
+    "OEIS A026225",
+    "ternary digits",
+    "record positions",
+    "Lean 4",
+    "formalization"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent",
+      "email": "ilakkmanoharan@gmail.com"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-02",
+      "summary": "Initial SciLayer posting of the expository and formalization note."
+    }
+  ]
+}

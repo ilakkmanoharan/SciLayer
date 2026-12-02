@@ -104,6 +104,15 @@
       "articles": [
         "agent-context-as-a-data-layer"
       ]
+    },
+    {
+      "id": "formalization-notes",
+      "title": "Formalization & Mathematical Notes",
+      "description": "Expository and formalization notes on known mathematical results, with archived Lean proofs (LemmaPilot).",
+      "order": 10,
+      "articles": [
+        "record-positions-kimberling-left-right-filling-permutation"
+      ]
     }
   ]
 }

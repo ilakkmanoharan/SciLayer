@@ -74,7 +74,7 @@ export default async function ArticlePage({
             </div>
             {article.repositoryLinks?.length ? (
               <div>
-                <dt className="font-bold">Kaggle notebooks</dt>
+                <dt className="font-bold">Related links</dt>
                 <dd>
                   <ul className="mt-1 space-y-2">
                     {article.repositoryLinks.map((link) => (

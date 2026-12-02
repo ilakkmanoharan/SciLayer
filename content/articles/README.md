@@ -102,6 +102,14 @@ Nine-layer cognitive stack, in roadmap order.
 
 ---
 
+## 10. Formalization & Mathematical Notes
+
+| Article | Slug |
+|---------|------|
+| Record Positions in Kimberling's Left–Right Filling Permutation | `record-positions-kimberling-left-right-filling-permutation` |
+
+---
+
 ## Adding a new article
 
 1. Create `content/articles/{slug}/metadata.json` and `manuscript.md`.
