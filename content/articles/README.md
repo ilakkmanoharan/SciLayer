@@ -91,6 +91,7 @@ Nine-layer cognitive stack, in roadmap order.
 |---------|------|
 | The World as a Vector Database: Mimicking the Design of Nature | `the-world-as-a-vector-database` |
 | The World as a Graph Database for Distributed Robotic Intelligence | `world-as-graph-database-distributed-robotic-intelligence` |
+| Distributed Spatial Intelligence for TOMO | `distributed-spatial-intelligence-for-tomo` |
 
 ---
 
