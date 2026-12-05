@@ -1,0 +1,57 @@
+{
+  "slug": "high-girth-tseitin-cache",
+  "title": "High Girth and Cache Collisions in Tseitin Search",
+  "abstract": "We study residual caching in exact SAT search on Tseitin formulas, with unit propagation, component decomposition, and sign-preserving renaming. Two assignments to the same fixed edge set leave identical labelled charges exactly when their disagreement has even degree at every vertex. Lean checks this equivalence and proves that all assignments on a fixed set of k edges yield 2^k labelled charge vectors when k is below the minimum nonzero cycle-space weight. A 32-vertex asymmetric cubic fixture of girth six has two distinct CNF search histories that reach an identical connected residual after unit propagation. Lean checks both traces. An exponential key lower bound against every adaptive splitter remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/high-girth-tseitin-cache",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/high-girth-tseitin-cache.pdf"
+    },
+    {
+      "label": "Fixture verifier (Python)",
+      "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/girth_fixture.py"
+    },
+    {
+      "label": "Companion Lean source",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/2"
+    },
+    {
+      "label": "Write-up and explainer",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#high-girth-tseitin"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-05",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Tseitin formulas",
+    "Boolean satisfiability",
+    "cycle space",
+    "girth",
+    "residual caching",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-05",
+      "summary": "Initial research note with the Lean-checked labelled collision criterion and a six-cycle fixture."
+    }
+  ]
+}

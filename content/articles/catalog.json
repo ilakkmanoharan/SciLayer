@@ -116,7 +116,8 @@
         "parallel-sat-search-with-gpu-workers",
         "residual-compression-p-versus-np",
         "certified-clause-learning-neural-sat",
-        "exact-neural-sat-work-bounds"
+        "exact-neural-sat-work-bounds",
+        "high-girth-tseitin-cache"
       ]
     }
   ]
