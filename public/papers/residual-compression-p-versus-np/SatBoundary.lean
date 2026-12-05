@@ -781,3 +781,498 @@ theorem padded_binary_conflict_unsat :
 #print axioms padded_binary_conflict_unsat
 
 end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- Resolving the two opposite extensions of a clause recovers that clause.
+    When the common clause is binary, it can be added to the implication graph. -/
+theorem learn_common_clause {f : CNF} (c : Clause) (z : Nat)
+    (positive : c ++ [(z, true)] ∈ f)
+    (negative : c ++ [(z, false)] ∈ f) :
+    Entails f [c] := by
+  intro a ha d hd
+  have eq : d = c := by simpa using hd
+  subst d
+  have pick : c ++ [(z, !a z)] ∈ f := by
+    cases h : a z
+    · simpa [h] using positive
+    · simpa [h] using negative
+  obtain ⟨l, hl, hv⟩ := ha _ pick
+  simp only [List.mem_append, List.mem_singleton] at hl
+  rcases hl with hl | rfl
+  · exact ⟨l, hl, hv⟩
+  · change a z = !(a z) at hv
+    cases h : a z <;> simp [h] at hv
+
+#print axioms learn_common_clause
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- Resolution is sound with no bound on the widths of the parent clauses. -/
+theorem learn_resolvent {f : CNF} (left right : Clause) (z : Nat)
+    (positive : left ++ [(z, true)] ∈ f)
+    (negative : right ++ [(z, false)] ∈ f) :
+    Entails f [left ++ right] := by
+  intro a ha c hc
+  have eq : c = left ++ right := by simpa using hc
+  subst c
+  cases hz : a z
+  · obtain ⟨l, hl, hv⟩ := ha _ positive
+    simp only [List.mem_append, List.mem_singleton] at hl
+    rcases hl with hl | rfl
+    · exact ⟨l, List.mem_append_left right hl, hv⟩
+    · simp [hz] at hv
+  · obtain ⟨l, hl, hv⟩ := ha _ negative
+    simp only [List.mem_append, List.mem_singleton] at hl
+    rcases hl with hl | rfl
+    · exact ⟨l, List.mem_append_right left hl, hv⟩
+    · simp [hz] at hv
+
+/-- A normalized clause can be encoded by one ternary digit per variable:
+    absent, positive, or negative. This count includes the empty clause. -/
+theorem normalized_clause_codes (n : Nat) :
+    (ConflictCaching.mapImages [0, 1, 2] n).length = 3^n := by
+  rw [ConflictCaching.mapImages_length]
+  rfl
+
+#print axioms learn_resolvent
+#print axioms normalized_clause_codes
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+def SameModels (first second : CNF) : Prop :=
+  ∀ a, Satisfies a first ↔ Satisfies a second
+
+theorem learn_preserves_models (residual learned : CNF)
+    (sound : Entails residual learned) :
+    SameModels (residual ++ learned) residual := by
+  intro a
+  constructor
+  · intro h c hc
+    exact h c (List.mem_append_left learned hc)
+  · intro h c hc
+    rcases List.mem_append.mp hc with hc | hc
+    · exact h c hc
+    · exact sound a h c hc
+
+/-- Equivalent cache entries can share their decision even if they learned
+    different sound clauses. Each learned clause must follow from its own residual. -/
+theorem same_models_after_learning (r s l rLearned : CNF)
+    (equivalent : SameModels r s)
+    (leftSound : Entails r l) (rightSound : Entails s rLearned) :
+    SameModels (r ++ l) (s ++ rLearned) := by
+  intro a
+  exact (learn_preserves_models r l leftSound a).trans
+    ((equivalent a).trans (learn_preserves_models s rLearned rightSound a).symm)
+
+#print axioms same_models_after_learning
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+/-- Comparing against the CNF consisting of one empty clause decides UNSAT. -/
+theorem sameModels_false_iff_unsat (f : CNF) :
+    SameModels f [[]] ↔ ¬ ∃ a, Satisfies a f := by
+  have noModel (a : Assignment) : ¬ Satisfies a [[]] := by
+    intro h
+    obtain ⟨l, hl, _⟩ := h [] (by simp)
+    simp at hl
+  constructor
+  · rintro h ⟨a, ha⟩
+    exact noModel a ((h a).mp ha)
+  · intro h a
+    exact ⟨fun ha => False.elim (h ⟨a, ha⟩),
+      fun ha => False.elim (noModel a ha)⟩
+
+#print axioms sameModels_false_iff_unsat
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+def subsumesCNF (strong weak : CNF) : Bool :=
+  weak.all (fun c => strong.any (fun d => d.all (fun l => c.contains l)))
+
+theorem subsumesCNF_sound {strong weak : CNF} (h : subsumesCNF strong weak = true) :
+    Entails strong weak := by
+  apply entails_of_clause_subsumption
+  intro c hc
+  have hcover := List.all_eq_true.mp h c hc
+  obtain ⟨d, hd, hsub⟩ := List.any_eq_true.mp hcover
+  exact ⟨d, hd, fun l hl => by simpa using List.all_eq_true.mp hsub l hl⟩
+
+theorem mutual_subsumption_sound {a b : CNF}
+    (ab : subsumesCNF a b = true) (ba : subsumesCNF b a = true) :
+    SameModels a b :=
+  fun x => ⟨subsumesCNF_sound ab x, subsumesCNF_sound ba x⟩
+
+def forcedUnit : CNF := [[(0, true)]]
+def hiddenUnit : CNF := [[(0, true), (1, true)], [(0, true), (1, false)]]
+
+theorem hiddenUnit_same_models : SameModels hiddenUnit forcedUnit := by
+  intro a
+  constructor
+  · exact ImplicationCache.learn_common_clause [(0, true)] 1 (by decide) (by decide) a
+  · exact subsumesCNF_sound (show subsumesCNF forcedUnit hiddenUnit = true by decide) a
+
+example : subsumesCNF hiddenUnit forcedUnit = false := by decide
+
+#print axioms mutual_subsumption_sound
+#print axioms hiddenUnit_same_models
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+/-- A merge found after sound learning also applies to the original residuals. -/
+theorem merge_via_learned_subsumption (a b la lb : CNF)
+    (ha : Entails a la) (hb : Entails b lb)
+    (ab : subsumesCNF (a ++ la) (b ++ lb) = true)
+    (ba : subsumesCNF (b ++ lb) (a ++ la) = true) :
+    SameModels a b := by
+  intro x
+  exact (learn_preserves_models a la ha x).symm.trans
+    ((mutual_subsumption_sound ab ba x).trans (learn_preserves_models b lb hb x))
+
+theorem hiddenUnit_merge_after_learning : SameModels hiddenUnit forcedUnit := by
+  apply merge_via_learned_subsumption hiddenUnit forcedUnit forcedUnit []
+  · exact ImplicationCache.learn_common_clause [(0, true)] 1 (by decide) (by decide)
+  · intro a ha c hc
+    simp at hc
+  · decide
+  · decide
+
+#print axioms merge_via_learned_subsumption
+#print axioms hiddenUnit_merge_after_learning
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+/-- Learning only positive subclauses cannot shorten a bare long disjunction.
+    A variable omitted from the proposed clause witnesses the failed entailment. -/
+theorem positive_clause_cannot_drop_variable (original proposed : List Nat)
+    (v : Nat) (present : v ∈ original) (omitted : v ∉ proposed) :
+    ¬ Entails [original.map (fun u => (u, true))]
+      [proposed.map (fun u => (u, true))] := by
+  intro entail
+  let a : Assignment := fun u => u == v
+  have hsat : Satisfies a [original.map (fun u => (u, true))] := by
+    intro c hc
+    have eq : c = original.map (fun u => (u, true)) := by simpa using hc
+    subst c
+    exact ⟨(v, true), List.mem_map.mpr ⟨v, present, rfl⟩, by simp [a]⟩
+  obtain ⟨l, hl, hv⟩ := entail a hsat (proposed.map (fun u => (u, true))) (by simp)
+  change l ∈ proposed.map (fun u => (u, true)) at hl
+  obtain ⟨u, hu, rfl⟩ := List.mem_map.mp hl
+  have eq : u = v := by simpa [a] using hv
+  exact omitted (eq ▸ hu)
+
+/-- Distinct insertions and first visits have additive budgets. This counts
+    progress events, so repeated failed probes need a separate cost argument. -/
+theorem distinct_progress_budget (learned misses clauseCap classCap : Nat)
+    (hLearned : learned ≤ clauseCap) (hMisses : misses ≤ classCap) :
+    learned + misses ≤ clauseCap + classCap :=
+  Nat.add_le_add hLearned hMisses
+
+#print axioms positive_clause_cannot_drop_variable
+#print axioms distinct_progress_budget
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.InputCache
+
+theorem mem_keys_iff (m : Nat) (bits : List Bool) :
+    bits ∈ keys m ↔ bits.length = m := by
+  induction m generalizing bits with
+  | zero => cases bits <;> simp [keys]
+  | succ m ih =>
+    cases bits with
+    | nil => simp [keys, List.mem_map]
+    | cons bit rest =>
+      cases bit <;> simp [keys, List.mem_map, ih]
+
+/-- A collision-free, fixed-length key for every branch pattern needs at
+    least one bit per branched variable. -/
+theorem fixed_key_width_lower_bound (m k : Nat) (encode : List Bool → List Bool)
+    (width : ∀ bits ∈ keys m, (encode bits).length = k)
+    (separate : ∀ a ∈ keys m, ∀ b ∈ keys m, encode a = encode b → a = b) :
+    m ≤ k := by
+  have hd : ((keys m).map encode).Nodup := by
+    apply (List.pairwise_map).2
+    apply (List.pairwise_iff_getElem).2
+    intro i j hi hj hij eq
+    have hm := List.getElem_mem (l := keys m) (n := i) hi
+    have hn := List.getElem_mem (l := keys m) (n := j) hj
+    have hab := separate _ hm _ hn eq
+    exact (Nat.ne_of_lt hij) ((List.getElem_inj (h₀ := hi) (h₁ := hj) (keys_nodup m)).mp hab)
+  have hsub : (keys m).map encode ⊆ keys k := by
+    intro bits hb
+    obtain ⟨source, hs, rfl⟩ := List.mem_map.mp hb
+    exact (mem_keys_iff k _).mpr (width source hs)
+  have hcount := hd.length_le_of_subset hsub
+  simp only [List.length_map, keys_length] at hcount
+  exact (Nat.pow_le_pow_iff_right (by decide : 1 < 2)).mp hcount
+
+#print axioms fixed_key_width_lower_bound
+
+end SatBoundary.InputCache
+
+namespace SatBoundary.AdaptiveOrdering
+
+/-- If every distinct pair occurs together in a clause, every assigned
+    variable remains on the boundary whenever some variable is unassigned. -/
+theorem dense_boundary (f : CNF) (assigned : Nat → Bool)
+    (pairClause : ∀ u v : Nat, u ≠ v →
+      ∃ c ∈ f, (u, true) ∈ c ∧ (v, true) ∈ c)
+    (remaining : ∃ v, assigned v = false) (u : Nat)
+    (hu : assigned u = true) : boundary f assigned u := by
+  obtain ⟨v, hv⟩ := remaining
+  have different : u ≠ v := by
+    intro h
+    subst v
+    rw [hu] at hv
+    contradiction
+  obtain ⟨c, hc, huc, hvc⟩ := pairClause u v different
+  exact ⟨hu, c, hc, ⟨(u, true), huc, rfl⟩, ⟨(v, true), hvc, hv⟩⟩
+
+#print axioms dense_boundary
+
+end SatBoundary.AdaptiveOrdering
+
+namespace SatBoundary.AdaptiveOrdering
+
+open ResidualSubsumption
+
+/-- A variable that occurs only with one polarity can be set to satisfy
+    that polarity without losing an existing satisfying assignment. -/
+theorem set_pure_literal (f : CNF) (v : Nat) (polarity : Bool)
+    (pure : ∀ c ∈ f, ∀ l ∈ c, l.1 = v → l.2 = polarity) :
+    (∃ a, Satisfies a f) ↔ (∃ a, Satisfies a f ∧ a v = polarity) := by
+  constructor
+  · rintro ⟨a, ha⟩
+    let b : Assignment := fun u => if u = v then polarity else a u
+    refine ⟨b, ?_, by simp [b]⟩
+    intro c hc
+    obtain ⟨l, hl, hv⟩ := ha c hc
+    refine ⟨l, hl, ?_⟩
+    by_cases eq : l.1 = v
+    · simpa [b, eq] using (pure c hc l hl eq).symm
+    · simpa [b, eq] using hv
+  · rintro ⟨a, h, _⟩
+    exact ⟨a, h⟩
+
+#print axioms set_pure_literal
+
+end SatBoundary.AdaptiveOrdering
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+def paddedConflict : CNF :=
+  ConflictCaching.binaryConflict.flatMap
+    (fun c => [c ++ [(2, true)], c ++ [(2, false)]])
+
+example : ∀ v : Fin 3, ∀ polarity : Bool,
+    paddedConflict.any (fun c => c.contains (v.val, polarity)) = true := by decide
+
+example : paddedConflict.all (fun c => c.length == 3) = true := by decide
+
+/-- Four resolution steps recover the binary conflict from eight ternary clauses. -/
+theorem learn_binary_conflict_from_padded :
+    Entails paddedConflict ConflictCaching.binaryConflict := by
+  intro a ha c hc
+  have extension (sign : Bool) : c ++ [(2, sign)] ∈ paddedConflict := by
+    apply List.mem_flatMap.mpr
+    exact ⟨c, hc, by cases sign <;> simp⟩
+  exact learn_common_clause c 2 (extension true) (extension false) a ha c (by simp)
+
+#print axioms learn_binary_conflict_from_padded
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- An arbitrarily long hidden implication chain. Each link is represented
+    by two ternary clauses, with opposite signs on a shared guard. -/
+def hiddenChain (length guard : Nat) : CNF :=
+  [[(0, true)], [(length, false)]] ++
+    (List.range length).flatMap (fun i =>
+      [[(i, false), (i+1, true), (guard, true)],
+       [(i, false), (i+1, true), (guard, false)]])
+
+theorem hiddenChain_unsat (length guard : Nat) :
+    ¬ ∃ a, Satisfies a (hiddenChain length guard) := by
+  rintro ⟨a, ha⟩
+  have start : a 0 = true := by simpa using ha [(0, true)] (by simp [hiddenChain])
+  have lastFalse : a length = false := by
+    simpa using ha [(length, false)] (by simp [hiddenChain])
+  have link (i : Nat) (hi : i < length) : a i = true → a (i+1) = true := by
+    intro ht
+    have pos : [(i, false), (i+1, true)] ++ [(guard, true)] ∈ hiddenChain length guard := by
+      apply List.mem_append_right
+      exact List.mem_flatMap.mpr ⟨i, List.mem_range.mpr hi, by simp⟩
+    have neg : [(i, false), (i+1, true)] ++ [(guard, false)] ∈ hiddenChain length guard := by
+      apply List.mem_append_right
+      exact List.mem_flatMap.mpr ⟨i, List.mem_range.mpr hi, by simp⟩
+    have hc := learn_common_clause [(i, false), (i+1, true)] guard pos neg a ha
+    simpa [ht] using hc [(i, false), (i+1, true)] (by simp)
+  have reaches (i : Nat) (hi : i ≤ length) : a i = true := by
+    induction i with
+    | zero => exact start
+    | succ i ih => exact link i (by omega) (ih (by omega))
+  have lastTrue := reaches length (Nat.le_refl _)
+  rw [lastTrue] at lastFalse
+  contradiction
+
+#print axioms hiddenChain_unsat
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- Verify a found conflict path without trusting the order used to learn it. -/
+theorem learned_path_conflict {f learned : CNF} {source sink : Nat}
+    (sound : Entails f learned)
+    (start : [(source, true)] ∈ f) (stop : [(sink, false)] ∈ f)
+    (path : Path learned (source, true) (sink, true)) :
+    ¬ ∃ a, Satisfies a f := by
+  rintro ⟨a, ha⟩
+  have hs : a source = true := by simpa using ha _ start
+  have ht : a sink = false := by simpa using ha _ stop
+  have reached := path_sound path a (sound a ha) hs
+  change a sink = true at reached
+  rw [ht] at reached
+  contradiction
+
+#print axioms learned_path_conflict
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+/-- Equal features force equal scores for any deterministic static ranker,
+    including a neural network and a degree heuristic. -/
+theorem matched_feature_scores {Edge Feature Score : Type}
+    (features : Edge → Feature) (rank : Feature → Score) {real decoy : Edge}
+    (matched : features real = features decoy) :
+    rank (features real) = rank (features decoy) :=
+  congrArg rank matched
+
+#print axioms matched_feature_scores
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.TaskBound
+
+private theorem mem_keys_of_length (key : List Bool) :
+    key ∈ InputCache.keys key.length := by
+  induction key with
+  | nil => simp [InputCache.keys]
+  | cons bit tail ih =>
+    cases bit <;> simp [InputCache.keys, ih]
+
+/-- A surviving representative is uniquely determined, up to its residual, by its
+    values on a list covering the boundary. The list can include additional variables. -/
+theorem frontier_length_le (f : CNF) (assigned : Nat → Bool)
+    (boundaryVars : List Nat) (parents : List Assignment)
+    (covers : ∀ v, boundary f assigned v → v ∈ boundaryVars)
+    (live : ∀ a ∈ parents, survives f assigned a)
+    (distinct : (parents.map (residual f assigned)).Nodup) :
+    parents.length ≤ 2 ^ boundaryVars.length := by
+  let key (a : Assignment) := boundaryVars.map a
+  have keyDistinct : (parents.map key).Nodup := by
+    apply List.pairwise_map.mpr
+    apply List.Pairwise.imp_of_mem _ (List.pairwise_map.mp distinct)
+    intro a c ha hc different same
+    have agree : ∀ v, boundary f assigned v → a v = c v := by
+      intro v hv
+      exact List.map_inj_left.mp same v (covers v hv)
+    have equal := residual_eq_of_agree_on_boundary f assigned a c
+      (live a ha) (live c hc) agree
+    exact different equal
+  have subset : parents.map key ⊆ InputCache.keys boundaryVars.length := by
+    intro bits hbits
+    rcases List.mem_map.mp hbits with ⟨a, _, rfl⟩
+    simpa [key] using mem_keys_of_length (key a)
+  simpa [InputCache.keys_length] using keyDistinct.length_le_of_subset subset
+
+/-- The two children generated from every retained representative, before pruning. -/
+def children (v : Nat) (parents : List Assignment) : List Assignment :=
+  parents.flatMap fun a =>
+    [fun x => if x = v then false else a x, fun x => if x = v then true else a x]
+
+private theorem children_length (v : Nat) (parents : List Assignment) :
+    (children v parents).length = 2 * parents.length := by
+  induction parents with
+  | nil => simp [children]
+  | cons a rest ih =>
+    simp only [children, List.flatMap_cons, List.length_append, List.length_cons,
+      List.length_nil] at ih ⊢
+    omega
+
+private theorem sum_le_length_mul (xs : List Nat) (cap : Nat)
+    (bounded : ∀ x ∈ xs, x ≤ cap) : xs.sum ≤ xs.length * cap := by
+  induction xs with
+  | nil => simp
+  | cons x rest ih =>
+    have head := bounded x (by simp)
+    have tail := ih (fun y hy => bounded y (by simp [hy]))
+    simp only [List.sum_cons, List.length_cons, Nat.add_mul, Nat.one_mul]
+    omega
+
+/-- Count the root and every generated child in a fixed variable order.
+    At each cut the retained assignments must survive and have pairwise distinct
+    residuals. The theorem allows early pruning, represented by empty frontiers. -/
+theorem fixed_order_task_bound (f : CNF) (order : List Nat) (b : Nat)
+    (parents : Fin order.length → List Assignment)
+    (boundaryVars : Fin order.length → List Nat)
+    (covers : ∀ i v, boundary f (fun x => (order.take i.val).contains x) v →
+      v ∈ boundaryVars i)
+    (width : ∀ i, (boundaryVars i).length ≤ b)
+    (live : ∀ i a, a ∈ parents i →
+      survives f (fun x => (order.take i.val).contains x) a)
+    (distinct : ∀ i,
+      ((parents i).map (residual f (fun x => (order.take i.val).contains x))).Nodup) :
+    1 + (List.ofFn fun i => (children order[i] (parents i)).length).sum ≤
+      1 + 2 * order.length * 2 ^ b := by
+  let counts := List.ofFn fun i => (children order[i] (parents i)).length
+  have bound := sum_le_length_mul counts (2 * 2 ^ b) (by
+    intro count hcount
+    rcases List.mem_ofFn.mp hcount with ⟨i, rfl⟩
+    rw [children_length]
+    apply Nat.mul_le_mul_left
+    exact Nat.le_trans (frontier_length_le f _ (boundaryVars i) (parents i)
+      (covers i) (live i) (distinct i)) (Nat.pow_le_pow_right (by decide) (width i)))
+  have size : counts.length = order.length := List.length_ofFn
+  rw [size] at bound
+  simpa only [counts, ← Nat.mul_assoc, Nat.mul_comm order.length 2] using
+    Nat.add_le_add_left bound 1
+
+#print axioms fixed_order_task_bound
+
+end SatBoundary.TaskBound
