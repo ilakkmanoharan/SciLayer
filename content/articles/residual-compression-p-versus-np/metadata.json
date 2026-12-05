@@ -1,0 +1,53 @@
+{
+  "slug": "residual-compression-p-versus-np",
+  "title": "Residual Compression in SAT Search and the P versus NP Problem",
+  "abstract": "The first paper in this series studied an exact SAT solver that distributes branching across GPU workers and uses learned guidance to schedule search. This sequel analyzes how many distinct subproblems that search can create. For a supplied variable order with at most b assigned variables still visible to unassigned clauses at any cut, residual caching yields at most 1 + 2m·2ᵇ generated tasks over m variables. A gated equality family has 2ᵐ logically distinct, pairwise incomparable residuals under one order and a schedule using at most 6m + 3 generated tasks under another. The disjunction of the large frontier is nevertheless the constant true function. A second example separates the size of a projected CNF from the size of a Boolean circuit for the same function. We relate these observations and the accompanying Left to Solve notes to recent work on subexponential SAT, Boolean and arithmetic circuit lower bounds, and proof complexity. P versus NP remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/residual-compression-p-versus-np",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf"
+    },
+    {
+      "label": "Companion Lean source",
+      "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/SatBoundary.lean"
+    },
+    {
+      "label": "First paper in the series",
+      "href": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-05",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Boolean satisfiability",
+    "P versus NP",
+    "residual caching",
+    "circuit complexity",
+    "variable ordering",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-05",
+      "summary": "Initial SciLayer posting of the second SAT search technical note."
+    }
+  ]
+}
