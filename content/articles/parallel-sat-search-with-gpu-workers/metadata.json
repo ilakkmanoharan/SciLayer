@@ -1,0 +1,45 @@
+{
+  "slug": "parallel-sat-search-with-gpu-workers",
+  "title": "Parallel SAT Search with GPU Workers",
+  "abstract": "We study an exact Boolean satisfiability solver that splits work among GPU workers, subdivides tasks when they reach a time limit, and uses a neural network to guide scheduling and branching. Exhaustive search achieves polynomial parallel time with exponentially many processors. We prove two safe compression rules and give a polynomial resource bound under a restricted elimination-width condition. A universal polynomial bound on both time and processors would imply P = NP.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/parallel-sat-search-with-gpu-workers",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-04",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Boolean satisfiability",
+    "parallel algorithms",
+    "computational complexity",
+    "GPU computing",
+    "neural guidance",
+    "variable elimination"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-04",
+      "summary": "Initial SciLayer posting of the parallel SAT technical note."
+    }
+  ]
+}

@@ -112,7 +112,8 @@
       "description": "Expository and formalization notes on known mathematical results, with archived Lean proofs (LemmaPilot).",
       "order": 10,
       "articles": [
-        "record-positions-kimberling-left-right-filling-permutation"
+        "record-positions-kimberling-left-right-filling-permutation",
+        "parallel-sat-search-with-gpu-workers"
       ]
     }
   ]
