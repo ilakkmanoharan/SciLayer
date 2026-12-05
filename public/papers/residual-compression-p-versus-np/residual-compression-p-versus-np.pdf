@@ -5,24 +5,24 @@
 /PageMode /UseNone
 /Pages 2 0 R
 /Type /Catalog
-/Names 83 0 R
+/Names 85 0 R
 >>
 endobj
 2 0 obj
 <<
 /Count 7
-/Kids [ 3 0 R 48 0 R 52 0 R 60 0 R 69 0 R 6 0 R 8 0 R ]
+/Kids [ 3 0 R 49 0 R 54 0 R 61 0 R 71 0 R 13 0 R 6 0 R ]
 /Type /Pages
 >>
 endobj
 3 0 obj
 <<
 /Annots [ 4 0 R 5 0 R ]
-/Contents 47 0 R
+/Contents 48 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
-/Font 23 0 R
+/Font 28 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -48,20 +48,20 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 6 0 R /XYZ 68 109 0 ]
-/Rect [ 272.723 145.2 278.473 159 ]
+/Dest [ 6 0 R /XYZ 68 714 0 ]
+/Rect [ 272.723 130.2 278.473 144 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 6 0 obj
 <<
-/Annots [ 7 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R ]
-/Contents 46 0 R
+/Annots [ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R ]
+/Contents 47 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
-/Font 23 0 R
+/Font 28 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -72,31 +72,18 @@ endobj
 endobj
 7 0 obj
 <<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057sci\055layer\056vercel\056app\057articles\057parallel\055sat\055search\055with\055gpu\055workers)
+>>
 /Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 740 0 ]
-/Rect [ 366.356 592.2 372.106 606 ]
+/Rect [ 166.449 683.8 196.996 697 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 8 0 obj
-<<
-/Annots [ 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R ]
-/Contents 22 0 R
-/MediaBox [ 0 0 612 792 ]
-/Parent 2 0 R
-/Resources <<
-/Font 23 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
->>
-endobj
-9 0 obj
 <<
 /A <<
 /S /URI
@@ -104,7 +91,20 @@ endobj
 /URI (https\072\057\057www\056claymath\056org\057millennium\057p\055vs\055np\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 163.71 709.8 194.257 723 ]
+/Rect [ 163.71 649.8 194.257 663 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057sci\055layer\056vercel\056app\057papers\057residual\055compression\055p\055versus\055np\057SatBoundary\056lean\077v\0753aae484)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 166.449 615.8 259.916 629 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -116,7 +116,7 @@ endobj
 /N /ShowHideFileAttachment
 >>
 /Border [ 0 0 0 ]
-/Rect [ 166.449 675.8 259.3 689 ]
+/Rect [ 262.666 615.8 326.51 629 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -129,7 +129,7 @@ endobj
 /URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 91 627.8 151.797 641 ]
+/Rect [ 91 567.8 151.797 581 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -138,47 +138,44 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 6 0 R /XYZ 81 490.5 0 ]
-/Rect [ 154.547 627.8 226.344 641 ]
+/Dest [ 13 0 R /XYZ 81 490.5 0 ]
+/Rect [ 154.547 567.8 226.344 581 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 13 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057openai\057math\057tree\057main\057preprints\057The\055Exponential\055Time\055Hypothesis\055is\055False\055October\05525\0552026)
+/Annots [ 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R ]
+/Contents 27 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 28 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
-/Border [ 0 0 0 ]
-/Rect [ 472.8 607.8 503.347 621 ]
-/Subtype /Link
-/Type /Annot
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 14 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057anthropics\057formal\055math\057tree\057main\057eth)
->>
 /Border [ 0 0 0 ]
-/Rect [ 91 573.8 121.547 587 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 680 0 ]
+/Rect [ 366.356 592.2 372.106 606 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 15 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057260\057)
->>
 /Border [ 0 0 0 ]
-/Rect [ 424.641 539.8 455.188 553 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 612 0 ]
+/Rect [ 403.11 545.2 408.86 559 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -188,10 +185,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057039\057)
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 288.395 505.8 318.942 519 ]
+/Rect [ 68 494.2 193.8445 508 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -201,10 +198,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057anthropics\057formal\055math\057tree\057main\057vp\055vnp)
+/URI (https\072\057\057lefttosolve\056com\057a\057ilakkmanoharan)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 503.3578 485.8 533.9048 499 ]
+/Rect [ 202.4695 494.2 289.674 508 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -214,10 +211,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057github\056com\057openai\057math\057tree\057main\057preprints\057Circuit\055lower\055bounds\055for\055Hamiltonian\055cycle\055and\055the\055permanent\055November\05524\0552026)
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Audited\04520the\04520root\04520R6\056H2\04520counting\0452Dto\0452Dlanguage\04520route)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 488.133 451.8 518.68 465 ]
+/Rect [ 81 473.2 127 487 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -227,10 +224,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057277\057)
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Exact\04520GPU\0452Dguided\04520SAT\04520branching\04520preserves\04520satisfiability)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 402.036 417.8 432.583 431 ]
+/Rect [ 81 439.2 127 453 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -240,10 +237,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057021\057)
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Checked\04520the\04520hidden\0452Dselector\04520projection\04520in\04520Lean\045204\05633\0561)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 267.935 383.8 298.482 397 ]
+/Rect [ 81 405.2 127 419 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -253,34 +250,96 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057doi\056org\05710\0561016\0570304\0553975\05085\05190144\0556)
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checks\04520factor\137independent\137constraint)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 91 349.8 121.547 363 ]
+/Rect [ 81 371.2 127 385 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 22 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 1855
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520keys\137length\04520and\04520keys\137nodup)
 >>
-stream
-GauI6CK&tI'SaBo/'c1W2lOI3[r7b5:t"<c`E@@F$el8R^acd'A3"N%om>bQ>Y$"HKdANpiYW^#3Nq:\jFW";[scRpJ.ElL^[Hd?_<;528goW.@;iM?,2`A#M%\,D+s=/N-_:R@T6;K5*mbHj#Qi%q-m7=h?5->q"l`#qNUTQr+H/\7f/rR8Z&Oj,E#o#J](<JjE4uFL&iuq;l/:T/]gM"U*"DF23]K-S_(hb!&Yscee,I0F(k%%aD\#;CBL%/W0hetFeEtO*9FR&Ii2Z;gETY`HXrE&q?=tc]!eQV[8a$>f51^1!LPqdQ\'&$5l1s7,2V]p6_RO*oB@lj+T7ZC_`=aQ'e:=nSOJSG"(`/T*k9'-o;T#Q*9BZuO.s43eP]I\YK^64KiHPVqXY'ufim.dt_@\Ra0:<DT%0K`P@2d%qTWYFc-<L<!ltI=.3n'fY6HOQapG;.i3JQ6AKB$&"RM0A,p^%Bka&FoWj!u\\`7GpR0FG8XN!Z?&&np8;s%RJ/(GI8ibtU!&2(p9XBh=RGbp7k)R1H<[A#?0"i:]oQPnfJg#d0CE=X!4#R=><lh!2$(9P6@VAU*%e!;Vai]Y*;D49n=G,fW1[$$FE(Qn^/8q=mO[?M$'RcX-[3IGCKr!gO=P,bWNtGn:X]dRU"kpb.@s+,(3fSNhf+WP#uerf4cC?\Jgmga8cR5D5H!p(c_&pf6mga$To`r5sOe)rOXp9MkBmpnuAJ.I,XL:lMqAi_&,]!`i;<&;4l+\d3f@L:;NgN,*etRq9@sRD"d\R#g<L^+8/?$[ss/r8Wm1P_P_7e4j($*34Nd'[@Ik:kt3YO`fpoR.\LjbC=fcK*sZ<\EjZ:I^SpF;UQ1J#9&G^_ni]X8@oZ$;DmgIU.1UiC0kTt9c#XYLmjA*Vfe.?ot2l`mR6furY_UVnt3U@!e4dZ]WN9/(Y5p^0uo:#P:"n]&t.PW4n/GNk8i=f1KqKO>%qF9ZLo8g(S,21X-Mn;6Zq"S4XBT-,7j](L!^Dt'%1?*o](b;EVq0Q,#hYNl$%h=mKS\>SSQfN3+[AfTbmiBP$qY_8ZTT-l^n2-B+fO*+3]A]Jp)>#\*<a+3'$FAlFP4DAg8%7*"LMC7,&Ib@+S([Q/+-e:L%q"@fN*c/LJg\3bsDJ$1.?^I2JN$iN<tXF/<)JEP&a<Nn*4$"lgKbEjjJ'cZ=o7"H.AIJO:(8]h,fp$TJjX"G]0!1L95'WcMuX7]bg^=o0DK]KoAD1O3i.]&J&1[UEZ_>FALPFh7lBo#g%**f_\sXZ,a1Em<oT(#tp<a%:G]KeSLq&8iLHLfQ&c$qTC)a1&u?G]*)>SX^/X73DNsXR#c=EP_t'n%]faPpf$0Hh]LQIDLj3dsgmth*0rK1iTqN7K'gsd]+b]2gcRRELgZ,RnIKpPR"9(Ki(b#%6r)EhP.;M`K2;s>6%`_S4=CN2?Z-\=?$dfe>aN6>I:.?_qb>\m.BTrN&709.A*u_M57f$:'s(;1X$Aui48#r2&p#%A%S2o02(0XdUMu8-&s'"CHtE^&ALq(n%'>!r)o%LqhaQ(giO^19USb#_'[65b3l'oFQ'Q6[fR&/m_e$<o:EdCXC-.j9!5_X.$pJLDV4CB\Op/\MTd_26Yfj`Veb-17B^2UI_;LWEKc&$recR0%\`FIR(/(;dEb/9$Du_]BmsJN0A:k]cUhT<![i\hE1n/c^.oB%jq_&[/PC!.:%7a>[e?sc9V(1XWY.tjG_<]+gR.]^FURs!=5ll^oJHSD/*Q!?[&6PZK,h*7/n\J]5T7m&__+B/o!7?GE2&5e4b#_D(?-`5<<!@?RR3GL0(B3].pQ'dn<+%d+S;57Mb8hY?YTdRk<HHfT(r~>
-endstream
+/Border [ 0 0 0 ]
+/Rect [ 81 337.2 127 351 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 23 0 obj
 <<
-/F1 24 0 R
-/F2 25 0 R
-/F3 26 0 R
-/F4 27 0 R
-/F5 28 0 R
-/F6+0 29 0 R
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520residualKey\137injective\04520and\04520distinct\137residual\137keys)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 81 318.2 127 332 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 24 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Checked\04520two\04520adaptive\0452Dordering\04520facts\04520in\04520Lean\045204\05633\0561)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 81 284.2 127 298 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520prune\137by\137learned\137clause\04520and\04520cached\137unsat\137after\137learning)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 81 265.2 127 279 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 441.681 216.2 447.431 230 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2662
+>>
+stream
+Gb!SmgN)%<&q/A5FOe*=[j2*#ODe"'G+pHV<\/N'i]IX#+ZU<UScL)k?b`LO5`el3aHtU1Do=,^!!^n8IJRuq'p+JP@"7>Sd8)^n_s;i)OD^?u`*Q+rDs5`rOdAN76XDY]K-V[[k"#"sUj#$FeWbe&Vc6NVq#$talQ\(,AoSNH(M.<NiGT\]kq"-o3Z:E1=Miid#6D=R%(]iYaJYMbNo.O]^A.I"ZT!"*p=Cg">[P.WUl.mW5.dNS=(h!IJ,(JJI&*6]4kV!8'/)qsD:6*tT8lAq1Wk;0:5sUl5H#M+6'`km4(oOkp5+$p+'qGO,h=k0<r=rKke*ndZ8\e_pVcuacQc</4?+b3)DRc.]I6?#o_^O>@*QcR]tb_.YZ2bo'_jI;@AR)"2c)*'+RlIQSj-k8aKn>@C;E#d=Ib5.Dq:);8t1iEd7X?\$q!BcR\n]IUeeZ\*KEIsW2X\&Bd$&3[!6J!6)peWlH2r0Ui*<2U`>0AZK!U81EN+;=>'/^CPl%4B?6eMf"7hie!,&S;q483;Ukq/O^pN/k?Y8;61"PRj_Ia71b+bI-a`);=\tlmD[QS+JtORLe<6)[FXO9%<[!=3Pu+lg='PJab@N!:GnQrK#q9u14s>J_>2A7!)Vu4bdk1#g\&Nt&osIs]\t]'khpR+Qj.'ZV[Y9U?>CeU#C+>^<d.gM<r/h'$$SCW`]<0lc6>rfcZ=C_.XoGA%:`Z8n@XM39BgK6Z9%@cl.4S>8W/t"X_ch:EBY;hhh'klRl;+sUGg+OjYm:?]eC[`W'!GLKfgnkH5!H07&%Ro,'%hmia`m7j&1Nk>f[kDHmdRTe.dUn-*+^!jb.Ig=K8sR"g`)orJ_`ql=-?;U&PF8+r:77\QoFS%_#pc*^pAW=HcpH+o3S[JR[&P0H5))A_sSqQ[Y+rd_-/HMK@AnX:iK-e(VItJdcLj5Xr<3)nE]%*COrg6%DgB0U/Yal9R^<*bp_dW!DsTe+?+BCPH1jq/e2lDcc0n%j:bc1$gJ1,?BHoQC`U0]hsF1b-5AQOLPLXPoFGjqPGHkj-EVL?`;j1%lq6UNs,gJ:<GjsL;KraKVm.XB]HEk\Qc<Ll6fO.:V6MHFg+68lH`HsX!=Y'f8n>!M,tu(PPi8F^YctnBW(M&V>D]po$Uj#37e(,!ADO-MiBoVPn"Q$]/[U\a>p.!mOH.NrF_[af39?`H*k`2:TiC\:]OpUpe?j7@cYc;[G.rK&\hqjWLCWQn'Xc;D419dd$_3\)h76NY/QSBFbbS=Zo4T%EIoi%i0_&apSEuT>RXtfe+e:!mF^Z,3Bbhel?k^UGMom!Llo=^A3Qdquq%R0-+[k*Z@?*D*Bsm.bRpkc^.cmJBOs(8.NeG_TP:_X^D9R]]\gc/n"Bf=_1!_mgr;\"2D=*e9a,;<'j^f+,i7W2O,D_L:M!$F\nD%Se,f6-/iJP1,qhD2P$i6i:8r:nug60:GLW_dDr4!F&QA^ZK=K@.]0;1?KF,iFhML*e\P`0HfkeU'KVVKZqKbCgG%&gK+L_*XD-P6]\^CNYN(ags]o^gU[Ek1#$X.A?UAA#44-$?3hqh'M'"T]BNlaj,#]`Crj)$?&`XsPq$6%YN3GVkn>f+nT'o]')?0IQ`1ld(4Zm,bNI^Sh5,LUN_o$mibF)lAj8_>FH#*[X+ZChr@c>_?h]0Z0;";$1jt"L<W#VdJGgk(\nsn]=gShqhuQA79$&qNudgpM-(BF"#loUQ@O),V!aUV>qoMT8#6q^2%Ds#gP,a4sQGtOjobZXrE'A_#k?%,g%l@%-E/c`"gFpjg8]bQ@_EcL7n"&P/>#SmBCb_U$B)TbSX/iS++-dJp3sU-$N<_^KU6pP%fJ_)Q$@t:\.XeUAl)Zi>s>l=*6(jd^%/S6rES3k<c^fk249ZCJ#H#Os.'.^LT-'gEOUqkUYWuD%?tQNj&X^>LgrhkZ2S-8:H$_pPBGXK$Qu4BI$R)F(sJTEFo["`LWL0LSq"6*Gqtig"st#Gg^Q8&Oo5AHA(@g5e@hemL7S&L9p'Q`;a>?V.oQWY\/Z'>r]5G]]4<Ni-!6N^_'DF!6YH2N8A@q%V>n(>i?0f;B/#7i/+C\8?j:ee&3kt^OM\,T?#'?o8N#ldpTjWf4g(nY$D7m::'"r2,Jg?$g=I!XmUJjM%*FcH@O&3&_$&-AaPNS<'2K9_`hs3->5oe:RO\RV't]WYj<sH0rjN^@;KPR/?3G(_p^ZbC9r"eB-B*82*D7_OSLQR(UD+TB*#sr,Z-JoG\-e8/j?+=4^lE/Da_jJH=QgjY3F"A%6/p_Dp<0e-WXF)q;$m%>>+W3Mc2QIZ[Im?Gd9tV]D3>^d?jD,**qfU`UbYhV;#ei7aObCC6t_9*ei$MPTtHqA>FDhF)nGREp3P>JZ`QgMN&RFN2g%p`*O.'JNNlc28ir`)D2@'VpX''7d:A5A=kj<PUe^4RPu97/e$&jd1F/^>5?O9N.T>J0"\YB4\*3@R=FOlc80A7b'Rpl4OMFC]Xea13L3*-/&TW0D'NI;Y21`@G:d#$,9%q/j.$W;9[ofl%.)Z-AaOkmg0<V0)b4m\(UdkC%TI@eg^o/!I-(ubcOO%Mh;&7MnQUME\`Z[1+"Y;aN01MKTuF=DM.670J<kCOhE(ikk]Z_(o*`7sm8V1k.N>hS(aMn:7S!I^Ig-T4~>
+endstream
+endobj
+28 0 obj
+<<
+/F1 29 0 R
+/F2 30 0 R
+/F3 31 0 R
+/F4 32 0 R
+/F5 33 0 R
+/F6+0 34 0 R
+>>
+endobj
+29 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -289,7 +348,7 @@ endobj
 /Type /Font
 >>
 endobj
-25 0 obj
+30 0 obj
 <<
 /BaseFont /Times-Bold
 /Encoding /WinAnsiEncoding
@@ -298,7 +357,7 @@ endobj
 /Type /Font
 >>
 endobj
-26 0 obj
+31 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -307,7 +366,7 @@ endobj
 /Type /Font
 >>
 endobj
-27 0 obj
+32 0 obj
 <<
 /BaseFont /Times-Roman
 /Encoding /WinAnsiEncoding
@@ -316,7 +375,7 @@ endobj
 /Type /Font
 >>
 endobj
-28 0 obj
+33 0 obj
 <<
 /BaseFont /Symbol
 /Name /F5
@@ -324,27 +383,27 @@ endobj
 /Type /Font
 >>
 endobj
-29 0 obj
+34 0 obj
 <<
 /BaseFont /AAAAAA+ArialUnicodeMS
 /FirstChar 0
-/FontDescriptor 30 0 R
+/FontDescriptor 35 0 R
 /LastChar 127
 /Name /F6+0
 /Subtype /TrueType
-/ToUnicode 32 0 R
+/ToUnicode 37 0 R
 /Type /Font
 /Widths [ 1000 561.0352 449.2188 449.2188 561.0352 548.8281 583.9844 583.9844 1000 600.0977 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 277.832 277.832 354.9805 556.1523 556.1523 889.1602 666.9922 190.918 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 277.832 277.832 583.9844 583.9844 583.9844 556.1523 1015.137 666.9922 666.9922 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 500 666.9922 556.1523 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 277.832 277.832 277.832 469.2383 500 333.0078 556.1523 556.1523 500 556.1523 556.1523 277.832 556.1523 556.1523 222.168 222.168 500 222.168 833.0078 556.1523 556.1523 556.1523 556.1523 333.0078 500 277.832 556.1523 500 722.168 500 500 500 333.9844 259.7656 333.9844 583.9844 1000 ]
 >>
 endobj
-30 0 obj
+35 0 obj
 <<
 /Ascent 728.0273
 /CapHeight 728.0273
 /Descent -209.9609
 /Flags 4
 /FontBBox [ -1011.23 -329.5898 2260.254 1078.125 ]
-/FontFile2 31 0 R
+/FontFile2 36 0 R
 /FontName /AAAAAA+ArialUnicodeMS
 /ItalicAngle 0
 /MissingWidth 1000
@@ -352,7 +411,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-31 0 obj
+36 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 44760
@@ -494,7 +553,7 @@ i;ÈàJì;Ú⁄òÆ¸˛CÙäê§QƒÃ7bÊ®&≈«◊P≤§xIôAΩ√{èb&óıÙ2iÅ_»∏®ôqmÉ/T¢ñ©r±1¬§•j±ú„J
 õ<9ÀÔûƒ◊TL»≤8∫-àM*ú≤Ä1ˆ_Oªz—
 endstream
 endobj
-32 0 obj
+37 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 701
@@ -512,77 +571,15 @@ xúu’›jA∆ÒsØb[z†;ÔóÃ‰ m©Ì]S!Æ≤öÉ‹}ÁôGí°¥ÇŒ_ú]8‡;æy∏}ËwÁf¸}8¨ó›πŸÓ˙Õ–ùØ√
 ø“Ø˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o;˝Â√Èw¯ù~áﬂÈw¯ù~áﬂÈ/ˇ3Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù_&ƒe`V`ÊΩœ°ıÎ0‰Uc<9ªæ{üù«√W·˘ºh£≈
 endstream
 endobj
-33 0 obj
-<<
-/Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 672 0 ]
-/Rect [ 403.11 545.2 408.86 559 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
-34 0 obj
-<<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt)
->>
-/Border [ 0 0 0 ]
-/Rect [ 68 494.2 193.8445 508 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
-35 0 obj
-<<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057lefttosolve\056com\057a\057ilakkmanoharan)
->>
-/Border [ 0 0 0 ]
-/Rect [ 202.4695 494.2 289.674 508 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
-36 0 obj
-<<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Audited\04520the\04520root\04520R6\056H2\04520counting\0452Dto\0452Dlanguage\04520route)
->>
-/Border [ 0 0 0 ]
-/Rect [ 81 473.2 127 487 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
-37 0 obj
-<<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Exact\04520GPU\0452Dguided\04520SAT\04520branching\04520preserves\04520satisfiability)
->>
-/Border [ 0 0 0 ]
-/Rect [ 81 439.2 127 453 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
 38 0 obj
 <<
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Checked\04520the\04520hidden\0452Dselector\04520projection\04520in\04520Lean\045204\05633\0561)
+/URI (https\072\057\057github\056com\057openai\057math\057tree\057main\057preprints\057The\055Exponential\055Time\055Hypothesis\055is\055False\055October\05525\0552026)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 81 405.2 127 419 ]
+/Rect [ 472.8 547.8 503.347 561 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -592,10 +589,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checks\04520factor\137independent\137constraint)
+/URI (https\072\057\057github\056com\057anthropics\057formal\055math\057tree\057main\057eth)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 81 371.2 127 385 ]
+/Rect [ 91 513.8 121.547 527 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -605,10 +602,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520keys\137length\04520and\04520keys\137nodup)
+/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057260\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 81 337.2 127 351 ]
+/Rect [ 424.641 479.8 455.188 493 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -618,10 +615,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520residualKey\137injective\04520and\04520distinct\137residual\137keys)
+/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057039\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 81 318.2 127 332 ]
+/Rect [ 288.395 445.8 318.942 459 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -631,10 +628,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Checked\04520two\04520adaptive\0452Dordering\04520facts\04520in\04520Lean\045204\05633\0561)
+/URI (https\072\057\057github\056com\057anthropics\057formal\055math\057tree\057main\057vp\055vnp)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 81 284.2 127 298 ]
+/Rect [ 503.3578 425.8 533.9048 439 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -644,20 +641,23 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520prune\137by\137learned\137clause\04520and\04520cached\137unsat\137after\137learning)
+/URI (https\072\057\057github\056com\057openai\057math\057tree\057main\057preprints\057Circuit\055lower\055bounds\055for\055Hamiltonian\055cycle\055and\055the\055permanent\055November\05524\0552026)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 81 265.2 127 279 ]
+/Rect [ 488.133 391.8 518.68 405 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 44 0 obj
 <<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057277\057)
+>>
 /Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 299.5525 216.2 305.3025 230 ]
+/Rect [ 402.036 357.8 432.583 371 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -667,85 +667,108 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057sci\055layer\056vercel\056app\057articles\057parallel\055sat\055search\055with\055gpu\055workers)
+/URI (https\072\057\057eccc\056weizmann\056ac\056il\057report\0572026\057021\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 166.449 78.8 196.996 92 ]
+/Rect [ 267.935 323.8 298.482 337 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 46 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2805
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057doi\056org\05710\0561016\0570304\0553975\05085\05190144\0556)
 >>
-stream
-Gb!SmgN)%<&q/A5FOe*E[k*3BOi1H<XduC_Q5*?T4N)[c!^guZgcU4_`-hNT*WRI^LlguQ<dA1T=hG0?Hd:m!R?gWYr:o^[Zlo50L44C-P98/rP5NCZkiS%7hjer?OT1G%9`dPNOuF>88J'8GT2/(J";FS/TK""aMk&oW?8.p=TheuSSO?ESNr4,WRugsIF=(U9+n6nM!IX0V^0nQl9K*-7hS5Xhr;4Cb-(VetH]9uUMg&6EECKK*)k+N*H[l%<5O%;dh>HTd%WN20EP1%<Ej4iPaj/+hVLF+qj"kW/\JtADF;!VXkGc56-fhCYGS?5^4)ANqph8s?Gu^`P26&,:bl!?j#H$M!5AJ>l(aLmjN$f<aj%0dac#=YJrcn/<U\_bLIm!=3G)@<OKPM1q^?;$X`X26(Sc^"7q8ibOE@)U[X<fH`2@\32QMP)&"GX9?Q.;k0034MG8"inH<*"4MO<j:1HuEObWh`,L_GIY9B!%o*'Sk;Gi>8@G*hAQu0%-VPicL,89Z%_2h9j;Cq*o*K/?CL)R:-b#VU7;=XHj!qGAEJH8N#uc=44aUKiNCfPpT^J!d4^_;`q$*4!i'>3-Uo\&t]q+Q)\*^p;_!9SHtB<S?u$^U!rZb'%j&3<JmR1=j]@gnkM&X**A:Se[!U,h,X<;(2P#S,\--Y0!]C5cGZb4Y?"!M7A8-7%ZD0,PUUc[[Ef5oV*`=Z%4apJMcF^:VEJC;<]Fe_pf-=Sg!Wb4.c4,NMlHn`pp0L9WN3=%Y\qr4ZF;f&l8EG[`)S*A<?fKDc9hf8FdS69/*21/A]Fps@3kYI49\20ANnj(D:AdIg7lBccGQ2),BK82TVqD/XK+Db(:V(2(O@AFim1^.'B`G8SAhjupBhMj*!2`9gcJW(.\0b^85q)G\+Ir_hA?_m;:ITK:`4VjgibuIk!C4J*FFUX,B?j57)#Z@-fE;pPh#nKBduH>Maaem\qU&E(YbLS[fWE6KL'A:!g'J&\e'Y-dPCS4ja;Yq@RJ_neMRX8__/_\qVCQ2A5T$td!^1%76c'MQ"2ZKMacsFCib-0.LmbbK`=TFQ7@$>5A8i5L<E[9`h)Wt\1_@>fL+U.O-Qt(r73>u_L!bLYlG$-;`Ul./gQB]'ZtAlAm.1NIoNtg]e)WTXTc"MR%rjK*4`;Q/Rg-ik[!8TTS6Ee\PGTr%*F^sZ;.N$M4ctMc(ikl1ut[L7FW<ILT4O$cabV6aj+f9PAM1OjF)Z$]JHtBa?.DXeHN*MQ#>;U9.a1L>0LAR77fI4m!.EUr#k]F;%t+\VNUigEab-LqfP3_H]r/c["AfAs!0+]EnPF"brNt=^jLqkqA:>nL,_[FDmW\MY%H=5WH(!)=PTb3_3+69ojfGE`\-EU52D<9+8tHR=^mqE"FV@@4RI-JPMM]uR.@N`<Uf([s5A`Qi((o\&>$@r)26FX-![_KBj[R6lAU1lWa$aUQEFe<lJ_,"[W1(.F3DfshQPHr\VJP%:cW_SS;VE!"^4CQ(bG;N?00hH.aZ'/`df[gLC@l9nK:1bq"J2F$DR<@L46l95](B4k^&:pNJa(c18dSV:k&aiYTTUU>[MDrJMeS8Tjg9lh"O3;5:A4<Lki=t]1*c,E#d-"0l+(u5sOn'g%0'MISh!Z&+uC4F=j4e2Cp</K(TGm4Wlt3C9*D0m_L2kR,LYuXF[lp%C1UXlX0"`kCuIFm[N)+Z2:%;OJ@qLlU(]qg8e]Mc)J3M7\Oq086!r$/-0e<5"of5J(N2!'qIW)^*&j+-u,hRf9O3!_1NBE,hb"H%+^$3`"h"+e$QV3/Hq?`(BW?q,R(u\h-o-ZKdplmQsE&;g4\Wp&_r2t9"n/&G.$JQ--Lo6dP/lPmPKE*-2aBt&fbl]FB?MWYANUL8/R*-CG)t5<rS(@F\i-a-\e:gr`%-Ql'`;:U2S*t>^Ohj;PYU\g8\]V7(7469^s&,J"I.#,^;Vk_aQn'Q<SFV`0g^dRlb!BmN4fG]#.hp_nM[9n>,%,72QasZUi3Q6L@&W[V$F(2jcb)-2nu"D))Ei-h]))Fdl,`J8_jP)0?n"!b_^Y/'tT;F[g<HN!$.hS3,MG<jH5:F?1#I%j`"NDckWqdJ#:MOsGq"?=ur==9cqpDOjNNkd%=@I+-<M>BLRO^B1jmZ<CI=pW=d3<dhL;d>5&RUE&^c:YA+Od-];BaTV!BpaOCB[1o#J)WoTW)l!b0G@NEfAPkm%)4oD&=0#o5FV[=(Whp$#ok3eNA(&`ed;F=c@0j`LLZ06pT.rak4=O"PEC@q3\o]kMmcp_c'i]`XDp<a$-WXE^$/V_8_IXR#S'+l0i(DlUSmFFOgqm>'>+tE:dK/'fU)*DqC$<R-6u40)D3a2?o]#ZLs2=0'AY"`r2]ctZMnCb9r:Xs_9G!*n7f2BdAJ1]1*S3B($Q4WZ]fJb#64-dN*Z6R=:H<F^6QFVH*pB-Wgf.47H`aMecha]E)UGdse\h3WS%8)\\e+h=b#+muiVTI`.0:f5co'-fSKNRKi^l^#_F&Y_V9$-:0Qn+22u4R*`6%OprQD'SB,@]iRKb6ZE0B.7Zej1d`h&]i*6)t;fqWb!!-Z\h9\ql$@[J!f;PqF=EAaC.okV*8nud](1%+0ri)Aj)FTWl_<F.D3]BC=@D.#F"da@+gJHN^3OIbWP\4@l$01(`h]ma9Fo9*Y4]mj!%!\WrEC?$%D?UfLOY7f13Lu8/,FMWSu]+MRID%s\N-]GQdpXa<WpStYr3\L2rr`aT=VI1B;4IZ"o:;E^\RT-?A>mbomHJ_3`<*bA5cgN`#)gi(>[-!D67o7XUIfX->F/T~>
-endstream
+/Border [ 0 0 0 ]
+/Rect [ 91 289.8 121.547 303 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 47 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2141
+/Length 2017
 >>
 stream
-Gb!#\?$##F&q0MXkXXM5/,C#D3r>%9fm"O,]m7-0_]XqIerkd3N6IGlT@5"rp]ItmDCQB"-*S4\T0D(Z\qc).]HVhW)kue6o\J8XU6oP:'W")fZZl%RFqtbus%uTdi[?<*(l-3YNp5\]Z^10Ld[V5uZB.<#FF+eA`AgR9$BcT/$bWB7QB-)BMmKOB0jC"Jq:5Q67U%Fr/dZ7Cd.tqUgZe#7Qga.gqk((^cgCB''htmqp2WX3D_>s7rV.J'IAGOT:Njh-/BG,*S*481+(p4o1$(Z$2Rmu#Ce..;:Vg0VqsH%ZM&9t=:=s1d]H^f.RcIm3L.B$.Xf=EZ;lQ7OOk)#<P%kl42pJeW79bmY9"Ll)Bl%GHlC(aCcYM2Ri;3\]`u*:,a*='$4oCPlq]L4?;9"'Ts&U$`@#MCkUf$Mg7&;YMV]6SrQt>T:")^1E7VZIj4&j<,=mK(?ch8X,Getl$hMor:_O`m05-;g&IJ4kcX<//T/6]_$7^T)_A<Y-m_:l8uj@\D5.M-,>9Y$C"6s!hDc%E$33ML4nX&^b?p>P`9,c:*lNGse)NM7WCnD;bo1(H'sK07FU9Mnsr8\4ekC[*q:*p"I9EG+P6rQVD-C\%7,Yg4i:0UuD+1;4T\7<4Ne;1?rar,88gUXr&EAhFP3@=6d<QG8Ml=V;gQodPQ)aKNfT(jcOTF6ec5h'q)MOhMqQOUi?']Ej-<8s0lPY(s6Wn2/3M-QY'W_OWI5d>G8fFi,er-&XODG]R/eA;-a'q$A1WpfUli7'KFZ6l"(LH0;DVNj:("W,<6EdFQ_Vf,n\.brlbRk?Z.?]c)#/O46_c(AfaG<T.@X:6S,4<uo5RchN$&4eP##=TaJY2h0i/V-[(Fg5SUq>!TFMI&gq5[<%D6hhOf`;&UmR%-XfO,k/`e<O7#_O7\:[at3o12B'6P8O-/imD1R?"m&5basqk_l+pcZ%]dcVGTX1&j"*8NK!=XL>4bL*PcQAs(lRT^MOWM_]SQNP*6(Pl`@NG,DWuO4I'X3"kjQte[aMrS.(ukZQ8D*GOSA>II6a.+nE[lhW0Q,aSS2!9Tr"u8gi.>YE30qV'Qq)"`X(h)bZ\/+N8hPSa^h8lr`eYkAm2Za^t3YRW?Lsqcrlu:>C,iEr$9T.mIu2fUVdtp(Wep+Fo]Cm:uD*"<su@e>Iu]&Fc&!3;N!_KYQW``^U-BVEWWQ49S`JsDT'1jM=2oHL1]OGPWe'fkJs\#;mJ9sXnAG?JT.jflKTt;B(KQlpKF<rg7]PDC"'6sc(X*'RCX;kpe-^Kk:"]4^1Ga$[h#?(ko"Cu9\hdUkI@O0\S)9`0il!RY[!_)!nWJ1ZpHUb$*k4E4rU*iL_u@E,Fp:h.m(\W?A$5-7M*#a)pZ>[`_aiSaKFIKe6ul4'MrSP[c!tFA`6]_lVDOg/$1uk4X<o&9O.,AC9)7jU#.]h9i$W1Dc'AV90BO%?2)E8EaWQf=53.bNSHjeYE<]qBSfZDTGQNmd(Hq0L<XFfX,e\b\u#'4(JZI1.Z:rJF^OBZe*7.\LIeRkAt3VsacN1Ir_'6%gl(uZL-q@)bZ3ajGOi9ob_?lUe/g<l;s0H9GDkRU<VqaD2>]3tl17[KoaJN-_uJWY?WR,sL+gpP,LVT'6V>dbH@FLM#@b0JhM\pZ#:2T+F;4^i;fPY66,ENh@6hI\nuuZ@^)pgo47)*`ohp>h;)QKVhu!a)4t?P`]>hY>PK%U*X(_)%U`!&#%oJT3Aa6.26I2,3M0bkDiV)*pV-_'G,P5rq_dSK!Chnmui[\5+'[X407TZ.AmjVb=4*\_Q)AI1C;f!$=V_@+SO;@^Tcd#mCng+Vs"\UqVpHN-ZD8_bdO6XLRUH8ABe2],7IX0_mmiu#Zk9l$pVZu@?47#H8r9Vc-,T;XD3&jA1"3<rJO>rQPa/BQ8%R4Y(*eo84nN_X"f7dDd=FpLbRgPXromU/$T\#HkI^Ik#72fH_+Pn1\j*j5bO1$Wn5@J>,FG3'i7^>KmYQV<llt=KtA:JL;N773a/H<kD;`jp9q$r%>FcoN_ILNS#jm8N[f_W/#MZt0\a`Ko+arBoJYa"8JDAP-Q_.Ot(k.15,D[l@BV5\c!k$>BVY-42JHtr]e-!0V3qh#P/C#%l:<DVq9cMdmW3-()~>
+GauHLCNnJl&H/2-0d#X4;(TK\D(3_^4aF9!VPe'jm88gue_$04bI$?^n&Q%]Tn.+0CcI3*;)I<[n(\dH_86FoSs(/Pr=BI!-r:k;A"YGo@<`-7_`\Vljpsuog!gC[KU*;)2@PW?$LhnOIE97r/Ft3@G`UKCkW0E6'DQHqY:fMGcj+^*2\-Lh#SHUi!UqS0kCVGK((>7t%1_FTLQA!)k['ePnO)*D3/??N`18'iLRga*j;eZD_XP#^4*[nu4E%K!Yd3PCD\4=LJ4=e8G`>hsFBqK@ho"&kVK@BMA%"EXEe&HF2PE^T2;huIG`hK1-,s<e=Gu3pcEhL/"J_'gD?Q4![YI+G4![\acT`@2=&Q:XKtnt?O72QB8'$n9jl"2`8kj3AM@;X5)U+=#)Yk3eD[BTsdqe/Ym-_$JY_m',!GAKq.9!;jd)VJ(j4OiKc;]tD2ka/0mXKmc;Vc=m&[3kA-P4m@R0c'/S/$13-rF_e`TRnga4sj<,#6gU.ptu-,i]#r,sOd;=3FbnHn1NNo:4(0oEYeA$)LF6'^T$hBjX6/H("4)3X!#lh@UU%*;V?TT]um0qp8F8-K@+8SZsVQX](fI"JUKS;/)_>c.aA]A!%%_5ri-Y,<eIoaC56J";r]62""_VgXkJBHN$^oN$sPHW\t6tjq?SG(Mdh?,T_@Ibag?VNL>5KlXIf^P[rQSl,pYL"el94WH+;]#H$[V!1@MB?HmRu8Bn4/#21/D_Xe_2mnEE/Yl7abR)X_;`R%F5J_tW8>;tn^c&rcb9Op0>`hDQ#gGq*`caa?&o^H7J^<e7!)_;jrp)M\4Q9O+(`Up^edK`jU5D8h^J%TgpNkg1KdK<%2TetfeKq;bQ8S#F4V;P_+qZLm\CX@+NJRg[T,(%1;>i4V:Wf.k7L_j6R"Vr\oZG_89MFJ\GnE3Mj;gOd8iR286UP^G]Ps!'6L<-n3^l8tSr&RQ>7%gROSDddYRuX1aX!h5r-/jGufC=sqkDdo83U,BX>a2nboOdfApq;oG5o^>P-uoeFdo%CDPsA9Li.tqZ\lrJ2;Md`L61Kf1YR3(dMaYa\/&l_lHVF<l37/bkH)5aJB;JLTXg.]RVFAuZNePh/FK/k#&lSiPYlBhe/M)Yp>+P"\.W!7Qj'p:tHIrk47\X[)f3S^L.3^G5)fDmT%m-@YI!=8#SM20C%,V3#!#:eer(UWn]n8+<V2@-,$s6\C.#*8XJmfVd'LmQi[Ta2Y0pBu#OZ*e+$ej=,?Zt$S_o5V+PICu;a@7^%31S-0#]8%6JDDu39msp0Nd8H\YejDgZmFoCQ./.\.!=20G%!A7rI*G0k"7SH6JGU\kAp."Xlh(qEd+m9gU;nOGq2&5,*?ZU$!lLIS;OM%6PjC52K\Gk;k/l&/8I2GI25CX,>b"7ESF0U>j^G#Co#;9ZjM*/eA);ql?(q'4UZAt%JY^Xi`.J7d1:fK,hp'<@=&6rNPg(YMWO[UM(JDsP'D]D7aKc0AcGX"rpSFL^99*2J"liV>iH<Q6<%o[:K'4c4<&/3RhtC6RnGgTh173DQT@d?G#?$RgUI^#Q47[`WD-6]YZt^B(;^d`'G!A:<+`)mF+h^n^sscE]*mCP"?[c.3,XjYZIpI*%(7J"lG/UQ:9-8]'q^O9a%B_`0e[O0_MR4aq*>\,Z>I4*':a0g<&8s)jAF/`H@Y#gb?5kp*8`&Kke%?TGd9J"j$9A&Ah"I<D29Q<VIc$t$0![N%u$O\iD7;X"e=02Vp/Z44h]66_XN-<GcoX;mBUlS2;;J$`lYLMaS\L^[&2r(]&rBGn7sSpZ$2-V1l=ibXI-M-&N>(V';p*QrDOF)Jk7pf1dA=2B?`QBk"+L%!Z.8lE1n,b\P?\CiWcW3RcdqNS)F0MdFcM!=>msEPrZ;(c(>UW]!ZFAY$8D1Igs,8\7;E3Imu_]LYRp4nI0HTmW^IURX9`h/CEfRA10*`*$.jc<]B1PB[/pa"c;N:_1\Zs-c5d<"fB2&,lp(7ciAI6$JVMDd!O:s#^cRQj.dlK~>
 endstream
 endobj
 48 0 obj
 <<
-/Annots [ 49 0 R 50 0 R ]
-/Contents 51 0 R
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2181
+>>
+stream
+Gb!#\?$"c/&q0MXfLOiMB),0cdEP1^C#ZY2dQZIC#De$Y`$D#VTG@.OpAgj7`jV,B8Z,L67M7-]HhLkAm&hN>nK5<nZ6B'a:-ZCO.#M`QUaQ[MR_POto<Y)\llQDM1leknJk;>'j-X_63bp1*.F"ic/.:j#RdSIQ\<s'`6pX`3Bn?"8b48,!C3A*sQrjaF+R]ctDU`14G"G6rL<a^Eh9B9?^Nr7#hS$V=`SKn:29i;gmV5L@YHDbMr;7Y*J"ZU]O*8Um/BG,*RqT1oj4RgP691-m%IT4I%4TEc;fEMnIX$iX+q$76Vq,JfS0MDcRc\$5JOdMt[AZ,e;^n2qi`Z`CP%ZFBBA2''B5L(Lc09s(\C-qFlPnP+\Ysd0_Y5S[5KB.'*ogs,&+EMUhAr?.*G*f_oA>oJ%(8^,MC[)W/uTJam"?P$/S<iXAq4)mO@?0oM*"],#@>SJK?sB>b'7Yu5/%u4?\LZ=*;cgLp\3JGe%C,@oTln*bnOqhiQ7tG^Orps>O`0C$`LiaF/I);<u5u'2I&D$]&jecX)$*T!T)\j?(Jnjfs;:aR*mB4ndOtNO-3(r;&nY:L1H1i,"U/\[EY\KGWj1OlJp1<q7GAtZ^9bB4_*BP#fCV-M3l?G,V5,%/<04amc8j*`P3Q6Cq@RW8":B[d7Zl6Zf$`#0KopgbFaX%/;]Fnr"r9dKNmRM9cTn.Kf4gRk*56YRm*Se;3h>[4>+MoMNT6=bM2!?;E,_.?db)t,[r3e2RK_TAnAo^KdMe\j`iRe-$Y+`-2n2nSJGsC6W:4L+_(]&Ma_9_G_%Cpf1:'oV35$2:H.`V/(HdBhg6/CLeaI$NCRa%G`2N%SZ)$3-R22-kc53Ii=d?,\Hhc3j#)@kHM8eY>g"]VXPGl>U'3C0/UDseXIVG3INL&u7&`.%4J4VQ(N;\lXd<o?!tV#KFm0SJK&ef_Z=MggIZkLb\RO,o4OQdi(=Dl/\[\nA't\7.!`ORK=]"$^e+mJJAq)_4]2+1GHVMr:g<`2?Ssm*'%cW%i(:%^+VKT=Yi'R@`#Q"lVTPi.Tajp`QhD!>d_m\D2i,f25H#UfVP-Jbmb0j=Xomt#ogH(uX>/=#$r"7PtltFKZ;0r;`4`$.(=NcsX=^<*Zls`5g@7"gbk(l3*d\+%WF:;7WY/;^Ap>s4QbRSX@C$/IA8)DVe8@AC^<M%s]QJW(ENoI!RCiKjH6O,kW(Za"Ec'kUH5OaO)CJgN7^;@-g\"lF^1(6cl</7=K#*q3mnQe"S7,g$B(XCSf_u8W`$t5.KWr.F7(?pbCf@FR*BYfa-ei$k/'m(mi?br1niPFC>QF[uhllqN@(J*Zn?YsN7(9l4Ah<lh:Dtqc5be(3<9q]L8Pl%1k1Do26ib6.mD/^EO##,@;iF7?$:.?D&)K%r'+KjfA/@l\d$U1)8D\b^b59[UiEMG:V;S;O>N2d_b'Z_Qs7N)2Zmq<rb(E/?Z>!*C+r(js8]4r"j9k1g".H14M.LKh1[_#&]I:aiE)*6h[?eB6->A+R_kk(<da=s-['5OdU:2S%lAu*8D4'P*rl_VT*QY;(Bgt56'OnGlB%@3&Q[5VS`_bV=F$qL;f<$=W@c).plc0L585R<U8>f?$'Oq#"7!hjqYLo8P"Q0_Q;6)t3]qQb+0U%i>%s)s-gVr@[E$D(=K:W$8trt/s8PTA:sG:^G/&&e24mL,n*#:2T'F>V8A[@qhAs1OT-7R_lQU%gTY_7j]0Cm?Dajt_7p(*JK7NA/?e6,I_oN5)aMA)Q]N!BJD)O[$``ndeT_*+eEd(SdnILKM6Q/oc;^H`lM`4qi7Pk@$IdJ$H@Kfsc/";*_J=-s:]\Hqt6\e'g*W*2Z"6-Q%Adcjt#6'F&8k\FX6QbEK,,J/MJC9>16$_j:t%P.%Lmh7*(Lhbtb+e:2c!bl9;/bF_NIa!M5YLDa0gE?iXFM$+ZT*5MW\@64UP[\G]8`(C9FL>UQ9,Rfh@!b?eJW#8&9>WF_H2Dn]aOEBPeV7:=2p2`kO.hH7c8&_u&FRBrn$*g,,2);b[J:j/hiFjbCm?R@N[Cr@Xq=V88E^,X6f;dS3%1SIYgeLAB*Rncao[5U7^410t!JbKH\ta0'%(T>>oC@@F$OSu%o98%b^A"WJoqr`W:$(&1FOc6fT.g(*<rie/Y&\%!0P$k-a*i;2e`6S$ZbHJ_hM1q~>
+endstream
+endobj
+49 0 obj
+<<
+/Annots [ 50 0 R 51 0 R 52 0 R ]
+/Contents 53 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
-/Font 23 0 R
+/Font 28 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
 /Trans <<
 >>
 /Type /Page
->>
-endobj
-49 0 obj
-<<
-/Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 740 0 ]
-/Rect [ 98.7625 648.2 104.5125 662 ]
-/Subtype /Link
-/Type /Annot
 >>
 endobj
 50 0 obj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 296.0565 172.2 301.8065 186 ]
+/Dest [ 6 0 R /XYZ 68 680 0 ]
+/Rect [ 98.7625 648.2 104.5125 662 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 51 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2775
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 260.2685 187.2 266.0185 201 ]
+/Subtype /Link
+/Type /Annot
 >>
-stream
-GauHL9lo(1&\[L3oMHQ+0E?R%.XR7g.<1VSE\+&-LiNKHTf=fXiQ_G!kh7,Nf/(2BP":n`Ut2P$8H:R&e,B.9CIAlr0=(VU"jr*PH@Hr4'\!#4U/<V=qp0A,IhGG1r/ZHoGoVgA'[4GQGoY;b^R^TGM.nf?K#Zi4^Z9K\'#`8PBGaT#S5)OPI#arkA2YV0Gg_tHZ%_dWdMTdMW::&G%7@][kk+2kh5?>6]_G0e\%d@-O1S2s2tZ?hmOmqlmcrftjkkQ]q^8uTbGuZ'UN%t/qeb?L;nnrL1GaVu3&RiB@H6c(MPcRl52F>8@5+7j@u>o#57/<(JoT:Gi1p#4L,>G)A%!87q-<Bl7heC>AO/V,c7u*0"p0pGc6oiRLsYDb;U@aF;pd't#u,$22Bno2R8gPlo6a3jH'OV^/0?=7L!iD\-_s?oZqdu%k.*11C6;KjFJi^!kK`WXR,ZTAC#SNf:5/C&jW[i;,qL$>r@Zg5^:?H$fA5smce^3dDG\i[jKqfbP#IX5D^M+f3[rN(N]A5e:@^HFprFXNQgEaA?sV8+X&H`=+`'_a2F8@OD\8DJ//,^ngTQhg,pHMbZQr\">:YtW93"M">U;GQErjIi&@@SMP%1Rc;-(2dL_iXnV2`p\Y^8Xe8n7n4PT5(>X1HMCG*XVI1:NIV;C$Vm!GABEd&u>tbnY&/roG?<dOH!O-lh5Dg,/GfSQY]Gpq:j2Gp>d6"tHUpJF6s9$<n4md*3B:<NL4<_#mU\E_0bf_.P09bTs=3W-f&M_&n6S/Y]VP/"F)o1QkkSV(^]VYLo*=D1Ct%'F&O3gtWG1rrg"Zr!34-']O?sEJ=1^R*LKeO((_%UH$>1<)fm)(26bmhDQ@(M(3(ooOqZD<oZgroV8Op-=S0c"^o<3#0;0cn@ZnZ(]R:-Kd+rB#sFq<:MRcNWQH[k#-ljfh<lF-O.PT5PX;-Ca_n@Q?@cD`;ZaQZ,Q.C+Mk7J2&'tC*e>lS%EM1$i8nX[A"`fG$_9It`!4C(EDoo7P7UR!9<kSsT1$m-"^`s!bI++5%J2U&W<@q%&HeDl7O"5SuAC@-^!C`gBX@hbMjm(7UU()W^K\Df<f=WI3h(O?QXV<e\W)mV:Z8Q^T%1cO`6Dc@J]L2`+_B9ICdoLT<m85XL=9smJhNeNkQZn!i6J,/2WO1'ZI).hPVd[k:fMQ95ICWS_)&5Ai:kIL/UeV(0,a6]i44>E>Jj$qX.,;?89FF@8#,KfU','C$!md9,l';>>A=Zg"=@0":Be?C'V2!j@YNNIag_Jb/X7-#[crM:1HY1A]%d8ND`F8c(GX\[M]&MDth*>'P3AQK<GLZQOW1*`;._7o>XW+!.("aBEUO5IuCh>;<Y3FZJ%ko7)AdT&!P,JYOVR<kkm"+J+Elg3c[=4,+1Cs)*/TH;M&'';4\,3Yef9Hs0MGfPA*)J!/bRi_2]?#En#%6(IBoIFMR!""sb)9f<&r?g(&GJ9%$KUACYYS\!`t*=gB"*:Cd0)I?mT..M<[hf&'t6Ff9s*#fc!*b9'KQdra"4aq>R,:9Vqnm@Fqt;@pj<uGLi2G+\]#R"/P7Y2(7+bO_<oPC/[LI))4r<%Yd6_,iu>jmSl`"nXZrW.Q*cQ&&t.?T31M7r$_]AYb,;*H?28sd>'4*=pHZp`G(-Y"LOebrkRV#d5Q2hiJ'i#-N3n%&!PO'#klpW]D,`1f?&B&S]Z"!*L.<gHpE,#EoN:NC,W""$rMJ:;K@:.X_'HiO]`b5nBp3H?/uj!h("2FD#kNNciU\,nbM"-@e"8YJcj1j8%b:\Pl&GlA/oKB$q%>7k]q`)^LaU[MJpP0",ZY<a*(>.A=/rR1FN"<MKhuPqK,.6,D'VBI?Ol'KT#Ee\pNh#Y@Jm+D0&0b"W9UhPd/+jR3#Q<SE=\=8;HZ3#d<2c$WFCU-`=JL`5W!N#d8J#Xf89[datQA(1jr`ehHcTOJ%MNk<bg,41k2)<ihJ2rL(fK'(Pf@5mG_/]`L\k?!:&Seh'naeSb1-8-rAcl6TH@h'"qV?Fa/,siF2o+5_nF'D^D1pPuBAC6h<[AGclF@BXts$Q8csad"3,FK@fF`Yk#o$T\r:F=7'DV"]oV=Zl*R8]@D(N/_W[UbU%;:mH\qrNErZNr\0+B-(7;Yh\!fs$nZ5BHV"d$a_0RCs'(*8#+I+Q2G:f6W0c`:Xl(r)]BDmr2"_g+<,'N"*EpXQr=M\<FOS_LgYH-&[A=n[f`]$V7_IFm;)"YH2;GO]fis&,M%t2,PaS@*lVh"Vh8%E1FV\b/fKO'GO/o'7rK5-71>aX#+*]g%4T*X#V!!P\\%iZ.*Lsc*N54fZTFloAQ#f3gm;4u1ouXi8okTSC0RPA^:Ce=gg1S?aU'q#nJ#+N^G$j&`mg$O^hg//4Nt3i\mVk:nis^n0MbUL"_P)7+i+(M85!3S2YKn\(MnUP)<+!W9gEJ(W^3,Jq=[?JjA+2"Q7\[VaZg=%8X-P>i0is64iF`1-VG!&#1[Sl:MSqCAC2:lA>]^Ne+PMBdhRno;"1sA3SmtgeZ%d298UoSO/!3FS2gmPC4aQU'amae-<tZNuC&)6@gb>C*>=9RP8sG-+.dXu89&h0L@W8:RAlI0*0<ionE7YX;*VC24eY(,)ici1WAR8aMLGko_dj&tnJ@7\W#\7C7!1q7>,h0U?eD>EDrl*G3]*.c(H(>6h?lDf5TOC!h3LItBc7tuKh%WaI7]t]Ip61Vd345rYrX:D@,.KjUj?)pPE7&@>U8-*+o=f4?s/[>bA(4.n1t\OdrrT]AD4p~>
-endstream
 endobj
 52 0 obj
 <<
-/Annots [ 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R ]
-/Contents 59 0 R
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 525.079 91.2 530.829 105 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2820
+>>
+stream
+Gatm<?$"cA&U`36Qq'0&?ihVK;3cL4'e=9h:Ne:dndqWs9403O%:JE(+I`&jdkcn88g<SAkB#19,(Q6;RI6YQKJ^Q\;#[*J7.6H6juT:lU?.i\8MHk"7s_p4$YEoJO+Q%/$KE!-o?hdp7J,^1B*D!SRS50.3$.UVN,HsnBJuKA6OLi>l"#Op8Jk7d;fWC]9o(f"=9R)"!.GBH>d3".7*D+G^V%>[n@*n\rCC"^If53iDEiN[Tas)(qfYQ?n)&T)qSt*iI\l.5Su`K!iZO8nAYR"Hhp8kfF$aWo21>p&9tHNBS5!L@qONU9_/(%/'Eo`\aD!aGiirH6[lT=,U=hYb3G'-"^><*j-k,p<2$K`Yf8Kb["=b9AVML+ed.q^WBl.*Xd8k+lUN0jg3i-Sd.U(G,[O;#`X,>C@&#<lU?!_0$Ck76\Pr!0?l&l[W<J=5`>7S@9OlKi(c]ZTFmRitu8:II1X%,:/#cF8C*?KRAq*".ppY.pII.fgHJ\niAkEW/K7[5I<Pl\R>W^o&#jot!>Q.;no/SgVf361]GV!)o(-iA=FZDjSRBii_tO34OtU"l5'IA'%DW+]V^%@NrK[C+]%Ydm'8X`>o71a8Doe':o3Y-BR#;;j8[SuZ<r46sUhomj3I_tnLa\G3G:Fckt]19o7_^JYjo=1e]rA8)TOT&H9C/7LX=b?')WCnf,$@M98Ag+[d<;UR)gpY%"G"XsmjTJEq]kggH)(/gN_DE];II%0@-)3d!.Vjc7RhEuj2WhcB;Arf1qo$R6fUIs:P_LCf%-%j84oXTnQ$PoT=aIb*sK`N/N(QUr]^VPGRs2;YS,0&ZB-fP/p(?;#Q-C'j^Mu3iM-.Y)I<!DP=jT%tj@1orfl-c@b^?"!2#g\rsl-/4='iu:rlY;%KD-$Q1IjbGWBLeoT"XTS:9.$Gd.Kp5iYog:,>ng(`d"<sX"&hdWGXPni?B%c"X4U<ocRYmuiH!d?$cK@-DDQnS%C<Anjc6Lk9+V4BG:!LCFr/%e?6rL$Z3[Q:$Zs4h1'7Wfj:(N`0/=?NgDE''!d/li/U#1AU>nOS9!B726jkUt<ED)b&(6BE!1"3H2<e$)1'qX)!S[9;BAh0fB1uHB**0u%eL!53Y67(aJHT8Q'!9S_F_YG;WEHF4_j)j?0-AY)#FSD3O>J[i4jaZ*\a5&.#A".d>5@a&!&?%<$`/Nf&O`11-7"MuWo)8-5_:ke?m+m["/^bs1':EiPR.fiH@bt9b.:UREG(hBI%-kK\>2%5BrYUM+.IP)3qias1]-$6O+i,rn%"6u'[U(\2ja?2f+hq>8Yo@(IfX+@Q,k4S]YO@-+6*2g?-s*r.V\)jYu#(,N8akTP0R=g>gp)&+&GGNblenbAAAJ?,dihV%`!4(R'I0t*hT2)Z@htXOa$o4O5c'=\&Xgp2O./$M@t`N\Y)o3R%_=9=#%bj#%5NB/5,TM0^B1#fF,+CC?6QU`:FJCK(sI&*(lU`oq="0XVT7uL*2i,?cndGQ'K^(g`#9*C\MK`GpriP_?>JSP\VV<T0V8sZn&W%/k<`+?Hb_Qd2eeT[!:S=7%#p^6Bj.R4RU@0agBYr`[>F&FZ//3^7hWqH24o&GFR*b16T^^RB1Scj$^:(N-o;CHu4,ll2R5r[b(@n%?+O5k9i8LT$2ZhoV::IrQic,D.t9!OR>@;<Eu8k7d@e'b)=d*X+6dMjBQZ\Fg3#3%<lgnTaV8tU*!;S%T^8Ij+5.T9;0WJ)9fX'HE;i:Pngtp&5Ml'H.8V)l,q0mFSET?$uj`ALG="/RtK"5I;B\c(P!4;mim@'4+kWA,T7/:D[%='!6c0n7AmWG<aLR7a'njJMQ+utogTF`ChAe,P8\=E?2/uu3faXTj)$Lt>[,71?;m*G7FTq0MnV5!-)\P7'n7PImJ8-!/cDK.Wa<Qe.aW/GPi]H=dnZr5d%G,d#?ikKR_Rt#BsB%a;NJb>%#Z2MPHnCVY][[D8Ad;c$W4M/38M(G!/lhrn@LIZr@f:MdNf;=?Bk"!m1DbZO/raO%/,=@g:$O,bRC11Ml!!JOr-9pY2B8/QbD-lUOn^'5f#GEE?lG%M&8`u`bl,%&^Yl*Mj=jL'Y7i^P<I6gXbjCRi;):RF==UJ9b/*(*G8H\_,4(NfXc7Jae9H/7];RaUoj@I'ml_Bqn^sW,"=PaSpia4/tsJWc3LNX_SnVSL%F?n#Q>RB@/=qPfW0>HSGJh@N2<-n_0?rQ.(N*eEPY?%HC]M8hl<]!BYb;p6N.6EUigu:,N,0V`dLd"n!ZOY&n,Y1E3I%6g\&8Ln_P&UX!aJL-i:pM+36.s&_pnYmB73f4l>"#7=3*pG[(>boBoZLdsM@DI5K_[<ilE^+j.+1UhB#[f-rT3q21/+Nq9DQdN>_O7R57#<]Yk/=%O&4@PJ]-%HLaC_.D3e+c1\Cd<kSNBBAZU4=`'SVboI2B=P>45rk?&_)tp!jEFWkF$>D9(,RMQJ_P#.GA2NT_h/gXjp_I/3[n*Fa/"a5R=.o\KC8T"Nk>q_&GT-]7k&^nTm929B<sm/(>OmMW@1^V0QBRP;[^PCptHi0fuD)ak$&!"N2!m'*l,I!P*dcrKg+>_j)fA:W_oi`,(??Zq,ECE>s/'QEV^Kr0kK:R:Ri>`qYfRNl0HaGQYq#BdIZD@q5GKDNs1X^,7FQ>J#0?sp21"+hbRhr4jP=%':jM]r'KC8%bCuXX`nOKO%R[_XKK"V3LmVjYBX3\>18C);M9(mEg-<59MJSB/Dr,c(?OK(04+o:rq6c?bZ[3*Lho8#07ht,=^CS0P1NT`qLNYfU6cpg/YN%CLL2n;Hs*/LrrETR584~>
+endstream
+endobj
+54 0 obj
+<<
+/Annots [ 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R ]
+/Contents 60 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
-/Font 23 0 R
+/Font 28 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -754,32 +777,12 @@ endobj
 /Type /Page
 >>
 endobj
-53 0 obj
-<<
-/Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 334.6965 633.2 340.4465 647 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
-54 0 obj
-<<
-/Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 672 0 ]
-/Rect [ 346.1965 633.2 351.9465 647 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
 55 0 obj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 393.8525 471.2 399.6025 485 ]
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 334.6965 548.2 340.4465 562 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -788,8 +791,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 445.6025 268.2 451.3525 282 ]
+/Dest [ 6 0 R /XYZ 68 612 0 ]
+/Rect [ 346.1965 548.2 351.9465 562 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -798,8 +801,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 672 0 ]
-/Rect [ 457.1025 268.2 462.8525 282 ]
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 393.8525 386.2 399.6025 400 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -808,29 +811,39 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 374.6015 128.2 380.3515 142 ]
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 445.6025 183.2 451.3525 197 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 59 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 3201
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 612 0 ]
+/Rect [ 457.1025 183.2 462.8525 197 ]
+/Subtype /Link
+/Type /Annot
 >>
-stream
-Gb!#]968iI'#+6EoMO:=(m91ek2=?,)-:C4=kd/-=RQ9b+:/?G-j1DlhV/"D?T7bA&kON&RAio\CmbFQ%s7R?FXs0ts!.?-A442fdYl]h75<UN.2iCX\p[5TDD-U`JH&J#RDmQe6GYJubi5"mhd#5!NbLJMN(0S(5GWCB&]BmtE"Gl#R#He6r#S>&nT7IDlCo%KAI5\N>RS?rW7D-m%77YNW-A4*k3CQJ>e[&$msk?>J)";BIn*T/kiVH%DI-UT^\mI:h0u$O^O:+=BK->gU\:(kcDjYVXdCPs#;N="ZQQ@"*CeFe4Ml#T=Zd`1iu&oV5ralpYVD`f_/S$i@:QQ[1(BuVFjiW1qdSBAL*=eG_2,LW7dP[BYD3f\r+&Ab3+MDT+>/;mEAI0=n#1H<UiNTZg%;U'83(<`\KdB:oH6Wo3AZ0/o2.3X#=gr+^1p&hnsl#CE+PZK9%NZ<REeIZW3XoA:)g2lNdhDjX^9oA>o8U93jqQY$2`,"^XT&Z,WhkoWmtbLaQAqS<)l]B#3Kce.0@(1aZ/"G@GXTCUT\i\K_->MI][&T)<-+b]rHHGGO]AA(T?)`n'X'%kcHK%qY93tZ-@?L+N0fbg6kC+dX_>=H9CbtrNf6u8YS/?,Q49u1>U@o7r<i)D0rI'nZ?1=+7RT(YNEuHCahtmPp<FT,MT"J_4IL'_<.lA=/Rs+3jQ:LnPNu\Y2^`dQ0VsreDs+85Dn%eKdh+A)OgtRM*-ikSmBT(_$PgmKlNs2P>ZM]'Y?<F2a"@u7MTYJf?C^5VFd#=bPog_qgWY%s%sjm!O9)@-*__*A&M&>5d="NS3?CF'o#.=.,s&\QqX?`.b&&Nd-\DbI=A#+=kLADW",5Ihi(1PUL'$3rEUdN$11rBo0VQ\RK]q#Y+!9#Z=9U*Pc3C"0JUNo=bB4`!GW0<i'PV"BDgJ3=*:Z["`9,hm(f=*/`e+"h-]>CAHjjuVj;+VrC+\KWg'R?^Z:%MnAE4o:qo+&#CSY@J,%:es))ldd.hh_hh/tsGjOC/&%IACF+ES;"5`(LNXJ-L.j/$75-E__/jeZ,d^<EmJ)0bMR5pj$\PD"CrZpHPK+pWd/=.\<\E3GXgbpf_GYCH#FsUOP?G:dR=?R@TV9'O%=s=+Q-Yn+89@cZ$r-=9:bh&=&`$J'oQAdC_eEN-+=EP6F%ZHZthq3%?gC1>\V9*hC!Y1@[pgjB!]XM/f_i.;qKhTTLE^eYRKQ74H:/.hU"R646fdu4@(*>\]89d$!A[q`JX%l.(E"\`h:4md*9LnU_+W:c`?l[2,$.7h8\@NC._Oc#EFG>sdb#`^3F]oN:e.4/#']H/c(Mp+n1;,B?+\5=_E-+`%5ZhfamOI$Vl3#"-[WA-mO7Gol]d_R2W7TY[fHA!:L2_Oh#taYIP)aIDH>0@XrY#&I?[Zt9a0K6:T0kW&6Gqt]iji%VUT6g@LUNd<LI'1-C@CIFXlV*N"fSX/?S"TW`W8#][J"hq(Km\j&V*;VrIX@4AqdHee0LTXE2=ST8CeooX&MYri4h?%@kThsMGk*l.FZ7.0*6IAr1eiA_V2<QB(i!\b<jf_KBH!RjiKW0?aZuF-4AjmI\HiZ[0>m;-+3.LHkik)%ua&4$4P+gAX1hli/uE"7]N->:5lNN370%+R5]s*LFc8d\^I-gqjJd`Y<IeAC/\4M!]Vg7rEa/!%8DK>li8l%cg%L^"\rV\:nr27%T-(1CL!7g&u6*\Oa<%.gjm#i99*l(NWWX`;8a:I!NlFhDr@NOHCfmX(s[l`"S#$rLA74c,E1Sr"#cBEJglbPqT-e:D',c_!gTj/J#MmM0j'69E01D"J[o>h1"MZ7kLhK#n`YoKC6T2s=i@U4L03M*cC*]b"h.#jJD!o&oaVI[L%U%BF'[X</8mO^7no>m!8'?T&-)H10jcB,Q9\Ql.NAr=l+B??q,\X5E-,*)Y;$<g-[->G^8uG%+Pil]:Rc]8!?H24+m_oS.]A3r=UUI,R=]ufp#jP$YY`\GmGa+$"MJcP6Q"Kq$q'u\U^QMi8+hel",Uj@SZ0u,@6h"oPF5ZI=o$;nE345IDlV6VOrTN1ha$YPA.P_lhU=bE(r]j@4ck@`[(gK:gr'(4K^tXET2FOV3AFtb<Dk656a+2ZF+hCt^MY+Z#@1ubP((%/4nPeeB,p^A*6RFlP=Y&!Gc/p:2g7E7?lMA$mMh^<?Eq_,MU]75MB3fSh&:8#)0`d_2k>rCja:<b/6aBe7CVrEn"FmA8$+^6("sT"+F/WnB@j)XYg*c\3e-rf"+6D$LS^O/iY11XQ1*Z?e)SjFU!*)9]m!l!@""L@h%H+Ki3d'4S?/haKJsT81uo\r`1=5!TXX'Yk#07%J6V&6k6g_X`"YdsY[fRC[.FYeiDL)]D'=TH&^V_@cKrGQcIc'9]5&6OWcg/GdWWul<g5fM4'%'dhIepu3IGf55Jq]hn""@M;Nk.8>S3KA;/Y('E.QX5s11"G_rukuVW\;.W]?^k!`0Ddnd],0C=?WnI:)l=jM#7tP%me@p+'B,`6^B>]^)PpPN)T>l$Esn>[08tlJgO-#S$[[Nt^D]@Nt[6VAq:#+nk>M-VceT#sGtVS_=X/:Y]nc_?i#Y:$-1TZX`!rj52Uii9TOJFb[Z'Y59)VFn`!;=))t\'[+!VH@)'F[!A6C1+0:gY!J=A)4%7_ca/A^i<Q[#i7X;jjS"%/g7/DXkQq&fU#r>H05`pGPU#IE69Bn"jmKp?YL5N1^rY4r!sdQ*mni8,VW!*Sf/,Z)p.@GU%kO;S#>\Beo+LR))P=O\@m\K"/:W,_TCga_=o=?QfC?/p#4(mZLc?5Jn[H)\E/\ZWg1C(WN,Bb!cLM3Q2<'t09:,^+o?*jkcR6,^Aros`o%gK$o7)8G9ghSpg[Q(O(!gGNgIuM-k5,1Nj.a`Pa^QF!;J5"u]gL(nh+E!Baa_UjqLGa!<M.*qGY71t1l@CkkkGFsjW&TfCnPY`I5;3c][J%FU"rlQFdrRM>4N@c6T%GOh=^?j,L)Q!4A-5`qPT?Q-AR?SB3lj@U&J"/oDm+,)>%KL@<8#!lnG!uCEMuT?!!!2pm.t89qJ\B?S&RVb<>YD\Z>/An2_O-qTVkbJL'VppEfJ_mTK==OfH/$.UFjo)p;jCjI`ibEK@tDT?F!mHWuR0)4rricr6s*4G3/X`FpDBmV9?f::^Ei<<]Z"4b]$LlAOu+MuNg4"&r;~>
-endstream
 endobj
 60 0 obj
 <<
-/Annots [ 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R ]
-/Contents 68 0 R
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2996
+>>
+stream
+Gb!#]9lo&K'#"0DoMO:=3$^rXj"Q7IoAuuG12D5P&$%iY,U=NV$&'L=b?Ol$pGG35E[!4g-C``!.[DL`h>P_!q>h#Ga%p+C:NE2eDs>m*!<jY&/h)UhLi2+tX4n##1?*fE9kIfF:WT%%UKJG^op^kk`Z[c\asi@!rfGOPKbmL]d3p,U1`8dsr/QAR4<7A2\nFc2fttrP2[8b.BRIX:,G/jp)I1%g\U+(\([pSY_]OBfO.30\n*0+#h7U7oRo_8G0AesggQ-IRQS2BqUY(LbG+$aoW6Z9^R41j^)5>,,cYqTuJm^?on[n<JB^lu1;STpe;%QrJVX4(cjO&`<PpO,.)d/uB80j$9V3f>PXG`lPGEOS$^+#m58f%_mr"VFlS/G*)kKFUG_:4Cr10]/3q[j!_B0Gb^)/fS%(0PHJ0H25F3)5*!>o:Ou<GP0!OfN:kpSqD,P;YamL?=*nlO,@*F6buM]a6k>)Q<A1SLr__+4Bl\8b6R1&4)/uF'XlY+3Brm4aO5'Ooh9/,uR0peZ#?uL7:a]C*Ut5Y/*G:qVLO+DsSQ3Dq':rnNB*q-L=WV-C",<4H-$VBMnAKr/9H]j%L!G^)q_[CX<=Bo8PkA6TQS`7jdn$Qh,W8Ujj-cD)OP,RN9G3/&mpRGeu4D3$*G,)'4I&57V1f=Z?`$.,$mo;T-)eP]Q/0giVW%^)6SiKkI/E"E:cUV/LI!#8RjnT2f;jA/Y'na<`70)S0C#CZVk#:q'FNbCVY.)\=+EJ:IC4i87mfdQ3P`E[6k.:)_Q7Caaln#`nf!UT99:q&)&#)<m:Of+OeO0_ZO[Ppu7dAc)5sl?i.u<cib9o&eH_KgZP_:XK#=>)UV"^U##C]]u`QMBYXQVD9D=6rK_VD6_TfXlKM,P]%i-p]s'USXV.K\]'Q./s+\hO`*".TR45L0R9^V<S-<X-Q=Z#7k%<IL6pgrDMi;o-9jhpP[te]W_*T6TaQofT[(IHX)#1?!25XA.T<#i=4S0?Z$V1N_\:*/;2POM=_qrB.M9rYj.CPU5<4=F0LS[OXDVN>FAX.t)^_pX.<D0i7cI1-MG5$Lia=38/i$Uq@^GdlG$UR\IjJc2lCq0aLKjg<,r5-A+[[`gf1B8aqn9]l7?O\)!!d<)"[]D-%VeOk.!1"O1OQK<L+Hmoi#kj(.d^lDgt8N$m@e5'D9CSPJOKrPfnENH*pPS4>-0[EQSlf411n.JfG0Fhe=F>@C'R,kRNHs!r]`KP=*.EP7_P&PT1@7<?H7dCW<G=dbnrAn1.5OL-!e.Q_!>UR?l"!-2G`1kr+sj^"snpR=>!UJYflG%R;GfPGZ7"p1_n^U?+tf*fKG>7;AJGXQ9.suoI%=_O2Sl,f3i+FhFo(Gfc$aK*#Z%W<h.':Dpd9)YVtAt3nkE27kR`:Ek*\$K?Q6d1B15-l[9cuN(q2VWa['<;795<,6Jl]'5dFIjb(`m2KH"E:Teimo\:1G@fC47F_8X,)KuRe;&FZ/3'7a?UJ]s/rU@0:Re4b'(KRsu&s#f5:pLkUWaSdM7@@9WOL@:qT@YPc3E2:,10*6DPbp`-R\_;QN7B>#O_l3%&MgfDR4*S_;+l-.lB#=ZVrN8Hj>oH'_c#.-dcj>h0/`.L^HKmPae0]UM@o;%3Km>BF(=gP''>Bl9^NU4Om]!;luB<[e&K[2f4Yo1jGel8>T*0nA1_*%[2W8+<7qJ6])%snWOiaCQ%G31!ohAr?,]hRMS%/ejTYX1hoa_?S:fg!KN?6,\WWp^Q`NDpD84T3)Rbq0kjl$D9s;BS,PUi+*ZS4_.W32A32^,&('^b7lm#GDF#%\cTJs#.U(D&f/7Xugf$o9:N34ok!='-USGgB`-7RJS=%E<:"Xu7VJ@?OH=i&^k`$Mf?2&ehCY-e2bf%/ZG7XfHT22usRW>G[]o!VDJ4)9JMW2s`-eT(uD#Xg59K8u/o^!AuaCkk_+30"3"Vt'jbT^?ZJ;k#qrE@CKm;(t:"dU4GM<TQ9#@^^h+b%f[0*hDr./#U"[-g\.IVa#-J0*M`).?cm$&&PHkRX8njHCj062m,4eLNZGielh(>5_Wn$7DY7!.KNXf7R5YVX7\b#qPr0%Njk,#]u9D@KC5T#;CFB1^#TEIY#a%RNeo&C/GCVF%cCkpUVtqhY4H)d\oalj'4`@!#'%>XAALud?Xg0SmWFNW:e7(m0#Y&MRjao:D<6$qb3$i`_28BuD)W2brPfS(9MK.,LK"470.A-,?=bTfKs7rT<i+GL\gfU\A\'Dte*n=4HSTlpX3nVY,B"9O?X.r:VDBlM3c5]rl2*]DbB&s)J`-<BU253V>G>X;]lnBKO9uN9k4#$.b,/(&oQEEC(tS:kSG;mGgWsMj8B_KeVNmurjo`)#Rm:6Hm\\X6gJLJ0=_HX?*<sl7NVVN06g*BG\K7(Kb8LP]ES>`Vqp<4L8]m#CKpKUtC`T5-)&eX%g:.Nk4^P;:cors1LFo&<p*Y7F1>bH[d+`nR>NopODkMQQqBV\W/+g1Rk8e?uA?Aj@F[LGk6U!k)\9%=ioM0gt9Qb^s0Pc'DLB>%O;.WWM/\)ged[h-IL.cJAD2ArL,,),)HUmKJkMB/-EE@,nWS<o)<jk@R[&2UkR'A-;FI4(NkOcU!rs%glh]'*fQE%#=m1o_-%D$,$!J0k7s8$7E"QLSI1<#)HAs*gR-NKSCULN+i<asPOY%GG?p*B5mQR%u@,4-hs*P<Y3?g`^k06\2FhsGA$1uu6##RC(pQa>?*2FO(9GBCVP$b82<FKB`P,]l5*F\N/>1FF0Mck49sS%/`9"t%RgqV/\/,PQqm#N"Y@hBT5dc\=[5_d6J^YC#WhhVOO)Fe74YSj;mi%9OB&Ci=`,SaFoIr^1gpI.q.tEk=Q&]&3s$S-Xle+VpKX?ed]-BU<Bb'\ZcI`pQ,3E@cO2&!S)=9([].jEHRZAoZH":^/64q*)/1$2W32Z"DdrO/Is/OY$P0Epps4jAl,=`9T7\*52M<b_RU<ki+hV_&q#~>
+endstream
+endobj
+61 0 obj
+<<
+/Annots [ 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R ]
+/Contents 70 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
-/Font 23 0 R
+/Font 28 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -839,22 +852,12 @@ endobj
 /Type /Page
 >>
 endobj
-61 0 obj
-<<
-/Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 168.9125 663.2 174.6625 677 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
 62 0 obj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 672 0 ]
-/Rect [ 180.4125 663.2 186.1625 677 ]
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 374.6015 693.2 380.3515 707 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -863,8 +866,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 469.2085 460.2 474.9585 474 ]
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 168.9125 567.2 174.6625 581 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -873,8 +876,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 672 0 ]
-/Rect [ 480.7085 460.2 486.4585 474 ]
+/Dest [ 6 0 R /XYZ 68 612 0 ]
+/Rect [ 180.4125 567.2 186.1625 581 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -883,21 +886,18 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 706 0 ]
-/Rect [ 154.549 298.2 160.299 312 ]
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 469.2085 364.2 474.9585 378 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 66 0 obj
 <<
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520prune\137by\137learned\137clause\04520and\04520cached\137unsat\137after\137learning)
->>
 /Border [ 0 0 0 ]
-/Rect [ 315.2155 298.2 361.2155 312 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 612 0 ]
+/Rect [ 480.7085 364.2 486.4585 378 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -906,29 +906,52 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 380 0 ]
-/Rect [ 138.265 238.2 149.765 252 ]
+/Dest [ 6 0 R /XYZ 68 646 0 ]
+/Rect [ 154.549 202.2 160.299 216 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 68 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2579
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057lefttosolve\056com\057p\057ComplexityTheory\056P\137ne\137NP\057agent\056txt\043\072\176\072text\075Lean\045204\05633\0561\04520checked\04520prune\137by\137learned\137clause\04520and\04520cached\137unsat\137after\137learning)
 >>
-stream
-Gb!#\9lo@)&\\'CFB'sMPfsjk;'1Q5]ZrLsb,feBet+XDJ4N5JQio5G-sQN?Gn!RaV6N2*jH=MJ1^:ccU\h`Rh+h[?T/:p22:4&bqY<%G1o&$IdW%%>`<U^u\4EJAr^Y(PSu)7IP1ae2cSG@h[gPooN5cO2.F3eIT8F[BP&*/uO&AS>e&cilmr=dlAeVK9MtVrET.j%fm/^<`>@1cU1o*Q7Q_3+th#6p?lOS+/gTM^hbJW.SpN1UT&(_28G^',Nk5A)_pd0m'T397UH'7?]R;m/sf8K'a),5'L;.D0q[dK1)F?7P6*H.5RLWM['ElsR("CF#e-HTe=>iEk8?^fs(PC;[H8^I,'4<2d[PiV1:RWAU\^)c5K?<L,\S9&d$#pD[[e+j.G+a.tl2o=$E-qiEY[uDZ0a_rH,P]`RNF)%gmWI7+b<)fT3GU+bd)GNlb2e9!n.kRdX?:T^rg3>*+p-S"2\1XV0BhMZ/$*3uqb_k,NV=O0;esugnAJ%]/)hUpKG>tTm9%nsd4?]+0.`ogOk)U"Wj0c]]--P`'UL++Lg8JIJ:3bm)a+Y><epNU6=%4S0?Ksk?'\LoA(,s&a]Rf!ED%IDV-%!r+B&OF6p,p>U:T!o1FBNf`%VZdNqO'i+TuDirUe31ZCkOF?:pt$KRC2PR`&&B-=@jU1cr\1U(6>b[#&`jIWA76h8F.ft\aK<u]os`ca<A%f't=$PGl.V8)&&e=iTmE[cs,t"^\e!P8WQ1;^s<=FniT(>kVX$Od%@eommfIfi:<<TX]EHm,cW_pl8Nhg)5-5EpB%Q3%*6+?[1_#T;u\o#`utU+\o&=0<J(OrP2&X@mpaOUi4ObDg8GY+,hFT<4<Sh%peYg8mN^YECr<N8G2S!T<^:2C>uV92S0;L@CFZO[\iV4J0!rAKNG!U?M[A2VNJ!e'p&e2CqFH+0qi?A;V%S+1Lii\M0Q'KJ_HXG0,<oPl%SiQ8FD(!*;t-hXma"+K7?!pY+-CsE;O<DZM.g&#LZeUf("4elSq5'$.>9pjooLf(lD>1;"`X8_73VF`33#6^jdpoUV?.tPE<rYsZrT9Q^4#Njd+'gALY62nV8X*7g1Il_KgD-;<R2h3+^TO*3"ki+X)2$oUI.4So&.YCB'p5':qHkf)VK-OoS;Dd`MSK'#T)[b!F20/I!K8I_R>[W?7M1D\0C;0eh(".(J/fr^GZEL*,9"-6Ju^hA^a^<l^VX`aKeZN(H=;\*6WmqA4+f&jZ^]B\eJA0ld3PX;SE[uQTQ,Jo=%_@4A:rT3:!R&(ofUBB4n4N`D!/,qk0D<Z[F2[)UEk#2'4a7/*"2k&#F@OkS-ZZOGpIoR(QYm(WhJ(/g)6r70oi"S?S"Q>!aj8K+9Uf(p5_5lt$R,5.7dK)s%*/+</5ZGlp2;8b#hLU]jI'R<t0F'EiC>bT]%R&d:E,MT<AZj=D86A.jQOJe5Ik</8aAY_:1K6NZcVg.3fd4(p#.TGffiJeoOoJAWk^j\M-N"?qK=5&VsH=GLb6j@^;qJX->UO=deDQKSZj<Pd8+4LnScRG]cN.%oY\Aj7&XmQm4H+V(_+cmq9>]E5#2?gHt_]*$AS(bkn3#2F$RE=?37[mo1DJn('9,S"QY.r4FSUM+J"fcch!BOQ+%$\lgDaLIDZ^dDeO*#FWFhmc$>LS>fA^I1p%A:P#17/!3o;MmYX'jFWc79/>U&AK@4g9C(@,6FNg:)64GSQ<lb?7K1<P[`1O?Dt$1"/^GT0\dr[]k=25nd;h!OR+>7='Qo;9!T/JprZPN@hf,C\np[sJm8F=l.kl+L;h3fNg^nfSCVIjrQ*;HTrW)OC`cI\#,4R,C:5o5@MG1RG".$R%HnE+j]#p!X_HAMU:Jb>[@(D^P>DV0XD<[p)'(uGW0S24_OC@FQ3U:S*H#)V)R\C9J:OncS=^P!*_NJF**'!Q/0A\He"('Y>@ThAoA!#)=eB6Do1.+<G;=?>6A5l2GAg@]eadP`RSArm4K%H9TIf[cal^Wt-pZI1RUDZ1Hi#QTV^G,WkB*)%0V<OcAna$f/USdBC%apc*Ep<[V'$MgZ/l+B]InJuW0`C`)S1eMFAlt:\4#Ta_Dj?F>Ve\kR5hk8\Aqkn3j^,%H.8n)isJ:r6&ZHkB+f'KY[3koM.(4!@16(`&1_ju2$!#/d=)>Rl;AJImT.B]/h4n=-CCTgD?i9V!s<G=^).UQ0$7(s%;rJ'F08T#\4c_tSssd*9]Mk[*P:_^F0VBkOSl<$rf>\4Mh:DP$5$^\XHa/MHcu2Vda<G')LYs(0O-Sii"TiD3AlU](P,3/.eY0d+k:ED5j11j.rGHB7:%ZPb:6PIl:F8?!g%Zjn=bNp"GG6'9dj:JY*ufh#pA87i)hXm_c6LLLVm4,3Y-a3YON*TLE5@!C%/tVd'^nfH(Lhc^*QHWh-kXVH1j:gnm6FGCJPG($#S3r)SIkj4CB5WGV:,7rf"/AqK$ka)TndharkWf4%MsCF/[`6;b%]oQZ$*u6p%;P4";BWKo+?l#d`QBJ5Q$o+rs+MF7u'X*jT"ZF'X?5JsHQV:#bn%N#96_d0TX;E$gNhdToF/YHW-=D]F<7g&~>
-endstream
+/Border [ 0 0 0 ]
+/Rect [ 315.2155 202.2 361.2155 216 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 69 0 obj
 <<
-/Annots [ 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R ]
-/Contents 79 0 R
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 320 0 ]
+/Rect [ 138.265 142.2 149.765 156 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2931
+>>
+stream
+Gb!#\9lo(1&\[L3FB'sI'SRhuJffafZsGgp`K;1!H\uk]!CLlY!(16#UmPM]f0'*>b-mh]Qe5<("V/.k]&2h&NL7`\)p?!!8bCbpIXMl.SBu"FnMH]_l5dQE>t"8js.O,?9]C.hd:,4@-4,+ulU=7KKVgOT.8@k\T7ZJ`U1D!*:1B)-o@\5GT@5cj/S7t#/m9&!p99KfXTL\FgK7j$18\&CQQKSlh>I8mofIKmrpLrubMCG?>IqAA]B^3f]tXL@lKp73qFmqS5I$;FdjRq;1Xj1>0,M<k"jN>>DN/;V\.*X#a7EGkTAaCGnLU,gj-5^?4A/T-E=sYH,X"<Lb76XqBekNCp51*)fro=k'Z^,^:!n4-=eeMcJR$4<)>k[+FEpTKWO'Thb#Ch(RdM+nGe-,&b&^KuaB"b4Dgs-7jmrHG+).Wgg*osa[s1RrbF5^cPd`N<b'9Zgo5C2kVe]9l*HbMp>]#Iq`b@q78b])[ooV/Tj7e2r>Ol"S)5,2ScE#*Og+-+#qa->h"@\$D[&U*?b'V'8fAUE!ADYsrSC]jS4#E3>4e:]=*A$SWm:fk\P&usl\L7sI8paPWp4bhQP9I5]MQq*LM6f-T5Q#tZrtPtsn.5F[_a->Q4cb5?4H>_I1;H3"aI"8d35@PI@sWSV?:==IF(]`Sa,:`7VE0n>d[7]t1s5FTp'o\<-atRcP3fl%L(i3NdSZi`mRVUQZuV`NaU%cJ#'Xc<a%o3lAcG=<a]P-5<[`\s7'BF&PJ\DfqO\3'-BrR`;j@X&Kq3ZlR7Hb*D?2;]l$JL^oNGg1q7s(k*o)CoLVP+F=\D.XQ//bfK*P\+G(EG=Y`(ph`p\OV7c`)%SciLC[eqG[3/faS:2OaJKa:G+V&&#7=9l5,rqmNDG4Ynj(s6<&%I!\?_2,8K=ARn479c5jaB>#n7sh29B<le?n>;=6cBKnWDL^`Z[?!;(ijfM2K^P"[2nuaDaaBrX=sM'HSdr1XEiO6go7ME6n.GjmlLWls.BX7\APaGG]Q$gjrkbhHT=+<DLu*aARP`X#]du+R>4VctASKmsL8t/6W$5E9Kg<FhjZ,8)[]\A*gI!_8mVjTI40>N`CoalISHf6jXMQ#<OZ8Vi3H[43hP7gm7Z].uMHg$iT,Q*uhk0mYT:;]lfB9k\ik.9'gL3"aG3Dkl=A<AX[Ot,d)aMqlb5ehs%QL>J/WQ)J0hSSgVU;Uh>mWK5r@.:Ae:h&Rk[qk!f3AN_RlmOLa\b`PbrsN/+El@]d025u!H:E6&Qgc$J)T^nBXm+3Z!+c:n<c5LQYtM_fuCA32FQeRE9q[d*0FCQ#PnhaIMdp,6<0LED$7@(`-C@oB#cMg?+q2I#<V4!FoD+=fh]A57?!qD5=0G`\jH/R;;\\GaO>0KUgVo1gG<gE,.X^LD!fC,N2Qk3!CAt#OX.[E7krb$Hi.J-H>Hq<@<G!XZe+X206WAY`_einB!XM"%S1:]CH>Es[$`l8;0(8!I0:2J/)<:O<OlFaK]4/>]fqp&d^p4N)V&jkoZ,s:[;A5L_Ss'1SXSdg$E@.E[YCN=q.&_Q8>5J&/Qcs-7<cX`M^ei84O5nspj9%#.FBJnAJ8Jg349BYV*H*%U$6Ll(ijSdX.@:Rk\aH=56UGa,+*o7cg$t`30'0l@\?f"co'!gnO1todmWg!F3len-g/cm1jtLf\_D_>N9e2@jP"1<;eR%(1@cc%o'X;#'I+_\_t\15KRaEL$/9]U^qj\S:,@W?#mPb46>MDE,Y9>^+:MdjQoo7@c_Mu'<WQnie"q'qqM9k+/j6HFi;aM44Ht]C]RSih>Kk2["qes"Ep'A:AKWP_G05mH]Y?;7da!!A'6__3SGu%m+?tCo;k2U7aVtY58ZR<q("VjoY"tM.Kk`k.TGb%H*g\ld6"qIkgt!NOkkXW&Jh3SViasje4_kV+QfJ0J'suC6r+5BsIm$jH1cs[L)$B"S@_f%H[B<eg+P@i"$66W>1=<9oZ8;$-XJmLY>r>2e;=@]qL<df[\C-GRK1I]:NT6fRpLrcXBW'qKUF?7"5QqCe#G:X`<-5PK&X/s1nY$@U)9nH._$`[75QRF]J+h`>]u-3-G&V3(DP\/\lh:FDIh+67&ern>N!QVj?lKcBj$_g[4%*"\*ec;^[RJ#7"Tbi'Ft9TOF<Ha1AB.SuiT'6qRTl@CD:I(TOZlc3='l-`IR#V)L`Xt:ChF,^d?l@tD[hNPJ1d!5B1-:^[b3o7ZdKi79JDu.Lio1if4<NhZ)HUSV67'HCfn1<GYlB,iO1&D;6*_$!k*R9qQ+t-k13]jNXCt#*Zo3:g\\:gSZR=XbJ0@bHI)ia*s4m3AEpjj%P*rkcVbu_I^!!/Al1TpdX9nGQ=U[TbL;(tJ<K.Z8n,lne%#V@o^#F73?L`tbfB[m73'PW&&)AcP8Cp;JL"J:-Bg$gjoT[DDU@V9%?jdk74)ba!tregbR!7O8@rJe\peA\f0*/K:hV5:nu>cqiY#>J&An\e?Gu=p'Q^]/%^op.8"i9T=p*+]'HJ[EFtUn"G-aC"G%#E]`WVL4WS.M/]Ej+ZqJ;/HS_m>M%2N+*-,H5dYtFoRQGkidVK$%WSQ*(W\^4.u,sVF87hi2Mpho:,!Ts-QEC."pN;k>u/E`5=Ns>`P$YPTl%'l!gK3\$d-qn?,/ic^AeRei8%P,(u)5(`o"hV/p6>%\V$KFp4`(PjrYOE5B_A8-<Y$/#u<qlsA=::Yq`G(`Th`,^nM'rmbW7p/k$m#n3Q.+q9CHsP6RI\!^[CSf8XkqaYB\pFoCjFnH[?i8sAjSScdC.c_6?ee%1u>5;?%%=GEl5S;cjb+u1qAQ(o)kf,s#j?H9iHd$$C+u-_\7'nEp]l[&nEnBmn@oFNdtR)[7r[jSNb\AE^u)EZJFh%<"lX_jAd^[+3TJB2D?%Wh`GJffL+2uoVW^q0)brl^Ejs~>
+endstream
+endobj
+71 0 obj
+<<
+/Annots [ 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R ]
+/Contents 81 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
-/Font 23 0 R
+/Font 28 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -937,32 +960,12 @@ endobj
 /Type /Page
 >>
 endobj
-70 0 obj
-<<
-/Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 624 0 ]
-/Rect [ 243.0415 667.2 248.7915 681 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
-71 0 obj
-<<
-/Border [ 0 0 0 ]
-/Contents ()
-/Dest [ 8 0 R /XYZ 68 604 0 ]
-/Rect [ 254.5415 667.2 260.2915 681 ]
-/Subtype /Link
-/Type /Annot
->>
-endobj
 72 0 obj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 570 0 ]
-/Rect [ 350.3595 526.2 356.1095 540 ]
+/Dest [ 6 0 R /XYZ 68 564 0 ]
+/Rect [ 243.0415 667.2 248.7915 681 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -971,8 +974,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 536 0 ]
-/Rect [ 218.4545 496.2 224.2045 510 ]
+/Dest [ 6 0 R /XYZ 68 544 0 ]
+/Rect [ 254.5415 667.2 260.2915 681 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -981,8 +984,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 624 0 ]
-/Rect [ 107.928 466.2 113.678 480 ]
+/Dest [ 6 0 R /XYZ 68 510 0 ]
+/Rect [ 350.3595 526.2 356.1095 540 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -991,8 +994,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 502 0 ]
-/Rect [ 219.0525 400.2 224.8025 414 ]
+/Dest [ 6 0 R /XYZ 68 476 0 ]
+/Rect [ 218.4545 496.2 224.2045 510 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -1001,8 +1004,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 482 0 ]
-/Rect [ 230.5525 400.2 242.0525 414 ]
+/Dest [ 6 0 R /XYZ 68 564 0 ]
+/Rect [ 107.928 466.2 113.678 480 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -1011,8 +1014,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 448 0 ]
-/Rect [ 413.897 274.2 425.397 288 ]
+/Dest [ 6 0 R /XYZ 68 442 0 ]
+/Rect [ 219.0525 400.2 224.8025 414 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -1021,13 +1024,33 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 8 0 R /XYZ 68 414 0 ]
-/Rect [ 126.4545 244.2 137.9545 258 ]
+/Dest [ 6 0 R /XYZ 68 422 0 ]
+/Rect [ 230.5525 400.2 242.0525 414 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 79 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 388 0 ]
+/Rect [ 413.897 274.2 425.397 288 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+80 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 6 0 R /XYZ 68 354 0 ]
+/Rect [ 126.4545 244.2 137.9545 258 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+81 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 2607
@@ -1036,23 +1059,23 @@ stream
 Gatm<>C5*_&q0MXQq)?N1F+:3o&us]ptI(f`nL,pdg)7n,]$%;#"UhuYO<?ZUaRZlZJ3B+@YFk;1M=uQbV5_-5DfD!YD@X2dYl]`,q1EIPY@eX/`4sVj[D!Fo,ij%M_rOf'[>\.,#.=^RgVs>PU9>/.*H*!:t#;2Pg8ETEC/&t2P&(]H]hpgq3:7BU,=Z<$]A]P)Sjgto``Bq@p2oTq=3#6c-QF(IRc&0hr!BWpG]Q'kiN!'?SC[Ceb-tLDh"GAIqe_>UD'q)(1gWu9K$#GGgW"Kdk"WEC-7F6f%io\bbc8,\"4p05%?eA`To6)RE&pbNaGO+qC$EaC\h0tajOuUI!/J-XD-6)b4%BWeUt5n`p%U'a1q+bi(Gt&rmVaFE\bh4(bei#c_>ZQAjAJHa2l?k)2"!Xo4aF0Y?dr$HF!5e`ah2m16.Q.I"uB68s799)oW1[3CQ,m+@<B$_GS*:QhSaWr4Fm*Tdru\Fs?LN^3Dg*&%K:"FIUmZ_dZ$C>H+fE8EbZ.2']P03E]KWiFG5Y/%8P6R(V@J'Y6[#Eb0&59(bX&b%QP^>@VHFf2Tgpg.H)@C)l=Fh%Ji'=B08h7lZ#?9VVtu>Wo-^hKVN?)c:+11VKJ%CMImoj&S6"+IlAG*HE\qMnCZdoH1jGWsn9lG7M7tS_HC-k5O6^>&GTNGZ"rS$Ygu0j)V3/26GDm"Ge4/1+W3CWTcp!r:C*AqbRHue7XNl4<m/"Wj!is/,Z*KTj-ARR^N0rks^rsl&ThVikV#+:N;PfVVgip9u]Aab"L,A8Nm/"HJV1CEO*X?d?Ce,4I":]4bWQjh:H)=Ms(BF@<.G0"]i\MLgrceTTZ6^-NsF-e.]#9$H9XY,PL*c7eif:80E8;*IGHF\^3gH*8@:79`[/^JG]^tHc1sN)#W<u``LAC"Oro]2-f6+5!Gj4Q*)QO17FMgjTh'l2bM8$'it6P5f2a=MF&J,peEe>(W$s[C1)=DFS;Tgm^<<MST5.Mau<iMi(U#IO$.(n[%R$t#p/NPLnJ?u5G`(OZ4a0RO@817'i]$I5.o2h^bo>1\#.qp;mfdp]V^pc<P:a\2/P@;GuG&3!ZiZZnL?dOm(01-I)*ieH;[k`J^!;_?k8>MD/*O+aj1o&V++(U>p^EO7cT>JbQ:cnO0d/(0+uYmZ(?o\o4"99dqG7'14n_uqO>dn;%aB\[8NR7d0(7$Y.\/@ZY>ZDK1BA3GS)OU3K<oY\E0TorI\$/O8gjns2gXk.k4UYDcH,<-Kac^gK<F2q-K]oKGIQ1_$<r3^[Sl[U!QtkB$_p:4"<<-NN3^3m2)idST_)3,_6PUl<@88@aP6M=&"N<;d.fo4U?#^Es9C1etpNOkZ+C!Y(,U,h0JO^I?40;gdjT&V'nhTNF.CC?&j/*:F?$M,75sr?J7oseM-l&aDJW$Wh0_+WBo#aW/>[9;\jd*kXe(;Ku54g4bHI+mPrLcRf'2.;MiPMN:`Wpm7PqK;k+AFr]O\FHR9Tf_We4=It8d\gM7p@%hT7\k)aq6f2>8"8j"G,a;pOrZk7)W6mq9LangcS103J_)5#UtRXeT$G/ct\lOB+WYNq2FX&o"5SHK1WL'E;1n?5Zh'eV4k!"BSV2^9`BlP%Z-_BHG(GHqTXXG,(4.]-XP[SV3u5Bk.Q3V>h4@eOUV:rZ(M!BduhPr0<%+45_bq9n&*D^_(1!P3K^JN+^?k]PgR,*(\JDl#huRO(h$V*d[^SX[[aM'>:[ZD3\kal2Bs9C&a/@7W#oF)j2N21NTWJEm.!kL+9QY>G/hbMChe.A!,7TjO2+/7h"&qgMU<Um+SmDkdYbf^X?Ac\oQjJgU$^p7Nu;4]pqOK`LDM:]]c*_6SB+7ASs-`iaOF-sHh8b=8#_l;U4J%OdR,^/j*J8sM9F2Qi)][%Xre3-C9@m;_QSJccPqY%VoINfci26Y90J@E*h(8"=>N`7[L:Q:j:V<S.Joh:67:=3gP&NGhR9?\p;W4Q`>l!/*3sh.oZ4E4o59+,*0886a"Bm4EOWTT'p\iu78'"C9*VPl^6cY6ub59HN+AllJ.V^hr)X@ipLcIiK]*%S+okGoqbjeu;[no?\^E2Y[n,H:%mA3\*23I!f7>`b:FqMqL?a`n;m]&"Wp7al^YBf+a3FG1;!>*Fa)&%3XB6],i-2.'A:Vn>S%Q&\(,V+42%>'48+l)UZ0/[-tUnj0AN6)okR8:#-LFg6h'@*XSV0+Do1*H33>h`m<(^Ei<OdD/g;`BoiiBs72kuB6C'lqS&X:DrLM=N)Fh@d';Ali2f78l)-HQr@@ubgoc7XW)%f\c-?fG\oEj9*!3^"i?8s'^f;='rR7!r6/,n@%RuTLMBi)W)Z]M7QneMm$fEb1)TU)-o:?Zt?hu\rkj]o7G*o30oH=qTc@4$e$DQ`S.a>k)7'Bg'C.B.+S"]ZL1-97<=]PQu$i`[a\Qj!^s2%aTF1fh>p[4cb)!8W9kGR(._5mntL?h;(->mT<Y<tREk9ljur<<t8D-t0Tp(XO:_MDHPY5bbX&Gl[QB4YH(:udPZJ+kTq3]f@6"i]AF[F>g_Q$32Y6@/gK*FX!b&R0I^C3-VB;5f6`DsN:1O+G<T^fe_+65P+O*nsOd~>
 endstream
 endobj
-80 0 obj
+82 0 obj
 <<
 /Author (Ilakkuvaselvi Manoharan)
-/CreationDate (D\07220261205020853\05506\04700\047)
+/CreationDate (D\07220261205035612\05506\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261205020853\05506\04700\047)
+/ModDate (D\07220261205035612\05506\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (Residual Compression in SAT Search and the P versus NP Problem)
 /Trapped /False
 >>
 endobj
-81 0 obj
+83 0 obj
 <<
 /Type /EmbeddedFile
-/Length 26266
+/Length 45123
 >>
 stream
 import Std
@@ -1839,121 +1862,618 @@ theorem padded_binary_conflict_unsat :
 
 end SatBoundary.ImplicationCache
 
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- Resolving the two opposite extensions of a clause recovers that clause.
+    When the common clause is binary, it can be added to the implication graph. -/
+theorem learn_common_clause {f : CNF} (c : Clause) (z : Nat)
+    (positive : c ++ [(z, true)] ‚àà f)
+    (negative : c ++ [(z, false)] ‚àà f) :
+    Entails f [c] := by
+  intro a ha d hd
+  have eq : d = c := by simpa using hd
+  subst d
+  have pick : c ++ [(z, !a z)] ‚àà f := by
+    cases h : a z
+    ¬∑ simpa [h] using positive
+    ¬∑ simpa [h] using negative
+  obtain ‚ü®l, hl, hv‚ü© := ha _ pick
+  simp only [List.mem_append, List.mem_singleton] at hl
+  rcases hl with hl | rfl
+  ¬∑ exact ‚ü®l, hl, hv‚ü©
+  ¬∑ change a z = !(a z) at hv
+    cases h : a z <;> simp [h] at hv
+
+#print axioms learn_common_clause
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- Resolution is sound with no bound on the widths of the parent clauses. -/
+theorem learn_resolvent {f : CNF} (left right : Clause) (z : Nat)
+    (positive : left ++ [(z, true)] ‚àà f)
+    (negative : right ++ [(z, false)] ‚àà f) :
+    Entails f [left ++ right] := by
+  intro a ha c hc
+  have eq : c = left ++ right := by simpa using hc
+  subst c
+  cases hz : a z
+  ¬∑ obtain ‚ü®l, hl, hv‚ü© := ha _ positive
+    simp only [List.mem_append, List.mem_singleton] at hl
+    rcases hl with hl | rfl
+    ¬∑ exact ‚ü®l, List.mem_append_left right hl, hv‚ü©
+    ¬∑ simp [hz] at hv
+  ¬∑ obtain ‚ü®l, hl, hv‚ü© := ha _ negative
+    simp only [List.mem_append, List.mem_singleton] at hl
+    rcases hl with hl | rfl
+    ¬∑ exact ‚ü®l, List.mem_append_right left hl, hv‚ü©
+    ¬∑ simp [hz] at hv
+
+/-- A normalized clause can be encoded by one ternary digit per variable:
+    absent, positive, or negative. This count includes the empty clause. -/
+theorem normalized_clause_codes (n : Nat) :
+    (ConflictCaching.mapImages [0, 1, 2] n).length = 3^n := by
+  rw [ConflictCaching.mapImages_length]
+  rfl
+
+#print axioms learn_resolvent
+#print axioms normalized_clause_codes
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+def SameModels (first second : CNF) : Prop :=
+  ‚àÄ a, Satisfies a first ‚Üî Satisfies a second
+
+theorem learn_preserves_models (residual learned : CNF)
+    (sound : Entails residual learned) :
+    SameModels (residual ++ learned) residual := by
+  intro a
+  constructor
+  ¬∑ intro h c hc
+    exact h c (List.mem_append_left learned hc)
+  ¬∑ intro h c hc
+    rcases List.mem_append.mp hc with hc | hc
+    ¬∑ exact h c hc
+    ¬∑ exact sound a h c hc
+
+/-- Equivalent cache entries can share their decision even if they learned
+    different sound clauses. Each learned clause must follow from its own residual. -/
+theorem same_models_after_learning (r s l rLearned : CNF)
+    (equivalent : SameModels r s)
+    (leftSound : Entails r l) (rightSound : Entails s rLearned) :
+    SameModels (r ++ l) (s ++ rLearned) := by
+  intro a
+  exact (learn_preserves_models r l leftSound a).trans
+    ((equivalent a).trans (learn_preserves_models s rLearned rightSound a).symm)
+
+#print axioms same_models_after_learning
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+/-- Comparing against the CNF consisting of one empty clause decides UNSAT. -/
+theorem sameModels_false_iff_unsat (f : CNF) :
+    SameModels f [[]] ‚Üî ¬¨ ‚àÉ a, Satisfies a f := by
+  have noModel (a : Assignment) : ¬¨ Satisfies a [[]] := by
+    intro h
+    obtain ‚ü®l, hl, _‚ü© := h [] (by simp)
+    simp at hl
+  constructor
+  ¬∑ rintro h ‚ü®a, ha‚ü©
+    exact noModel a ((h a).mp ha)
+  ¬∑ intro h a
+    exact ‚ü®fun ha => False.elim (h ‚ü®a, ha‚ü©),
+      fun ha => False.elim (noModel a ha)‚ü©
+
+#print axioms sameModels_false_iff_unsat
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+def subsumesCNF (strong weak : CNF) : Bool :=
+  weak.all (fun c => strong.any (fun d => d.all (fun l => c.contains l)))
+
+theorem subsumesCNF_sound {strong weak : CNF} (h : subsumesCNF strong weak = true) :
+    Entails strong weak := by
+  apply entails_of_clause_subsumption
+  intro c hc
+  have hcover := List.all_eq_true.mp h c hc
+  obtain ‚ü®d, hd, hsub‚ü© := List.any_eq_true.mp hcover
+  exact ‚ü®d, hd, fun l hl => by simpa using List.all_eq_true.mp hsub l hl‚ü©
+
+theorem mutual_subsumption_sound {a b : CNF}
+    (ab : subsumesCNF a b = true) (ba : subsumesCNF b a = true) :
+    SameModels a b :=
+  fun x => ‚ü®subsumesCNF_sound ab x, subsumesCNF_sound ba x‚ü©
+
+def forcedUnit : CNF := [[(0, true)]]
+def hiddenUnit : CNF := [[(0, true), (1, true)], [(0, true), (1, false)]]
+
+theorem hiddenUnit_same_models : SameModels hiddenUnit forcedUnit := by
+  intro a
+  constructor
+  ¬∑ exact ImplicationCache.learn_common_clause [(0, true)] 1 (by decide) (by decide) a
+  ¬∑ exact subsumesCNF_sound (show subsumesCNF forcedUnit hiddenUnit = true by decide) a
+
+example : subsumesCNF hiddenUnit forcedUnit = false := by decide
+
+#print axioms mutual_subsumption_sound
+#print axioms hiddenUnit_same_models
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+/-- A merge found after sound learning also applies to the original residuals. -/
+theorem merge_via_learned_subsumption (a b la lb : CNF)
+    (ha : Entails a la) (hb : Entails b lb)
+    (ab : subsumesCNF (a ++ la) (b ++ lb) = true)
+    (ba : subsumesCNF (b ++ lb) (a ++ la) = true) :
+    SameModels a b := by
+  intro x
+  exact (learn_preserves_models a la ha x).symm.trans
+    ((mutual_subsumption_sound ab ba x).trans (learn_preserves_models b lb hb x))
+
+theorem hiddenUnit_merge_after_learning : SameModels hiddenUnit forcedUnit := by
+  apply merge_via_learned_subsumption hiddenUnit forcedUnit forcedUnit []
+  ¬∑ exact ImplicationCache.learn_common_clause [(0, true)] 1 (by decide) (by decide)
+  ¬∑ intro a ha c hc
+    simp at hc
+  ¬∑ decide
+  ¬∑ decide
+
+#print axioms merge_via_learned_subsumption
+#print axioms hiddenUnit_merge_after_learning
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.ConflictCaching
+
+open ResidualSubsumption
+
+/-- Learning only positive subclauses cannot shorten a bare long disjunction.
+    A variable omitted from the proposed clause witnesses the failed entailment. -/
+theorem positive_clause_cannot_drop_variable (original proposed : List Nat)
+    (v : Nat) (present : v ‚àà original) (omitted : v ‚àâ proposed) :
+    ¬¨ Entails [original.map (fun u => (u, true))]
+      [proposed.map (fun u => (u, true))] := by
+  intro entail
+  let a : Assignment := fun u => u == v
+  have hsat : Satisfies a [original.map (fun u => (u, true))] := by
+    intro c hc
+    have eq : c = original.map (fun u => (u, true)) := by simpa using hc
+    subst c
+    exact ‚ü®(v, true), List.mem_map.mpr ‚ü®v, present, rfl‚ü©, by simp [a]‚ü©
+  obtain ‚ü®l, hl, hv‚ü© := entail a hsat (proposed.map (fun u => (u, true))) (by simp)
+  change l ‚àà proposed.map (fun u => (u, true)) at hl
+  obtain ‚ü®u, hu, rfl‚ü© := List.mem_map.mp hl
+  have eq : u = v := by simpa [a] using hv
+  exact omitted (eq ‚ñ∏ hu)
+
+/-- Distinct insertions and first visits have additive budgets. This counts
+    progress events, so repeated failed probes need a separate cost argument. -/
+theorem distinct_progress_budget (learned misses clauseCap classCap : Nat)
+    (hLearned : learned ‚â§ clauseCap) (hMisses : misses ‚â§ classCap) :
+    learned + misses ‚â§ clauseCap + classCap :=
+  Nat.add_le_add hLearned hMisses
+
+#print axioms positive_clause_cannot_drop_variable
+#print axioms distinct_progress_budget
+
+end SatBoundary.ConflictCaching
+
+namespace SatBoundary.InputCache
+
+theorem mem_keys_iff (m : Nat) (bits : List Bool) :
+    bits ‚àà keys m ‚Üî bits.length = m := by
+  induction m generalizing bits with
+  | zero => cases bits <;> simp [keys]
+  | succ m ih =>
+    cases bits with
+    | nil => simp [keys, List.mem_map]
+    | cons bit rest =>
+      cases bit <;> simp [keys, List.mem_map, ih]
+
+/-- A collision-free, fixed-length key for every branch pattern needs at
+    least one bit per branched variable. -/
+theorem fixed_key_width_lower_bound (m k : Nat) (encode : List Bool ‚Üí List Bool)
+    (width : ‚àÄ bits ‚àà keys m, (encode bits).length = k)
+    (separate : ‚àÄ a ‚àà keys m, ‚àÄ b ‚àà keys m, encode a = encode b ‚Üí a = b) :
+    m ‚â§ k := by
+  have hd : ((keys m).map encode).Nodup := by
+    apply (List.pairwise_map).2
+    apply (List.pairwise_iff_getElem).2
+    intro i j hi hj hij eq
+    have hm := List.getElem_mem (l := keys m) (n := i) hi
+    have hn := List.getElem_mem (l := keys m) (n := j) hj
+    have hab := separate _ hm _ hn eq
+    exact (Nat.ne_of_lt hij) ((List.getElem_inj (h‚ÇÄ := hi) (h‚ÇÅ := hj) (keys_nodup m)).mp hab)
+  have hsub : (keys m).map encode ‚äÜ keys k := by
+    intro bits hb
+    obtain ‚ü®source, hs, rfl‚ü© := List.mem_map.mp hb
+    exact (mem_keys_iff k _).mpr (width source hs)
+  have hcount := hd.length_le_of_subset hsub
+  simp only [List.length_map, keys_length] at hcount
+  exact (Nat.pow_le_pow_iff_right (by decide : 1 < 2)).mp hcount
+
+#print axioms fixed_key_width_lower_bound
+
+end SatBoundary.InputCache
+
+namespace SatBoundary.AdaptiveOrdering
+
+/-- If every distinct pair occurs together in a clause, every assigned
+    variable remains on the boundary whenever some variable is unassigned. -/
+theorem dense_boundary (f : CNF) (assigned : Nat ‚Üí Bool)
+    (pairClause : ‚àÄ u v : Nat, u ‚â† v ‚Üí
+      ‚àÉ c ‚àà f, (u, true) ‚àà c ‚àß (v, true) ‚àà c)
+    (remaining : ‚àÉ v, assigned v = false) (u : Nat)
+    (hu : assigned u = true) : boundary f assigned u := by
+  obtain ‚ü®v, hv‚ü© := remaining
+  have different : u ‚â† v := by
+    intro h
+    subst v
+    rw [hu] at hv
+    contradiction
+  obtain ‚ü®c, hc, huc, hvc‚ü© := pairClause u v different
+  exact ‚ü®hu, c, hc, ‚ü®(u, true), huc, rfl‚ü©, ‚ü®(v, true), hvc, hv‚ü©‚ü©
+
+#print axioms dense_boundary
+
+end SatBoundary.AdaptiveOrdering
+
+namespace SatBoundary.AdaptiveOrdering
+
+open ResidualSubsumption
+
+/-- A variable that occurs only with one polarity can be set to satisfy
+    that polarity without losing an existing satisfying assignment. -/
+theorem set_pure_literal (f : CNF) (v : Nat) (polarity : Bool)
+    (pure : ‚àÄ c ‚àà f, ‚àÄ l ‚àà c, l.1 = v ‚Üí l.2 = polarity) :
+    (‚àÉ a, Satisfies a f) ‚Üî (‚àÉ a, Satisfies a f ‚àß a v = polarity) := by
+  constructor
+  ¬∑ rintro ‚ü®a, ha‚ü©
+    let b : Assignment := fun u => if u = v then polarity else a u
+    refine ‚ü®b, ?_, by simp [b]‚ü©
+    intro c hc
+    obtain ‚ü®l, hl, hv‚ü© := ha c hc
+    refine ‚ü®l, hl, ?_‚ü©
+    by_cases eq : l.1 = v
+    ¬∑ simpa [b, eq] using (pure c hc l hl eq).symm
+    ¬∑ simpa [b, eq] using hv
+  ¬∑ rintro ‚ü®a, h, _‚ü©
+    exact ‚ü®a, h‚ü©
+
+#print axioms set_pure_literal
+
+end SatBoundary.AdaptiveOrdering
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+def paddedConflict : CNF :=
+  ConflictCaching.binaryConflict.flatMap
+    (fun c => [c ++ [(2, true)], c ++ [(2, false)]])
+
+example : ‚àÄ v : Fin 3, ‚àÄ polarity : Bool,
+    paddedConflict.any (fun c => c.contains (v.val, polarity)) = true := by decide
+
+example : paddedConflict.all (fun c => c.length == 3) = true := by decide
+
+/-- Four resolution steps recover the binary conflict from eight ternary clauses. -/
+theorem learn_binary_conflict_from_padded :
+    Entails paddedConflict ConflictCaching.binaryConflict := by
+  intro a ha c hc
+  have extension (sign : Bool) : c ++ [(2, sign)] ‚àà paddedConflict := by
+    apply List.mem_flatMap.mpr
+    exact ‚ü®c, hc, by cases sign <;> simp‚ü©
+  exact learn_common_clause c 2 (extension true) (extension false) a ha c (by simp)
+
+#print axioms learn_binary_conflict_from_padded
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- An arbitrarily long hidden implication chain. Each link is represented
+    by two ternary clauses, with opposite signs on a shared guard. -/
+def hiddenChain (length guard : Nat) : CNF :=
+  [[(0, true)], [(length, false)]] ++
+    (List.range length).flatMap (fun i =>
+      [[(i, false), (i+1, true), (guard, true)],
+       [(i, false), (i+1, true), (guard, false)]])
+
+theorem hiddenChain_unsat (length guard : Nat) :
+    ¬¨ ‚àÉ a, Satisfies a (hiddenChain length guard) := by
+  rintro ‚ü®a, ha‚ü©
+  have start : a 0 = true := by simpa using ha [(0, true)] (by simp [hiddenChain])
+  have lastFalse : a length = false := by
+    simpa using ha [(length, false)] (by simp [hiddenChain])
+  have link (i : Nat) (hi : i < length) : a i = true ‚Üí a (i+1) = true := by
+    intro ht
+    have pos : [(i, false), (i+1, true)] ++ [(guard, true)] ‚àà hiddenChain length guard := by
+      apply List.mem_append_right
+      exact List.mem_flatMap.mpr ‚ü®i, List.mem_range.mpr hi, by simp‚ü©
+    have neg : [(i, false), (i+1, true)] ++ [(guard, false)] ‚àà hiddenChain length guard := by
+      apply List.mem_append_right
+      exact List.mem_flatMap.mpr ‚ü®i, List.mem_range.mpr hi, by simp‚ü©
+    have hc := learn_common_clause [(i, false), (i+1, true)] guard pos neg a ha
+    simpa [ht] using hc [(i, false), (i+1, true)] (by simp)
+  have reaches (i : Nat) (hi : i ‚â§ length) : a i = true := by
+    induction i with
+    | zero => exact start
+    | succ i ih => exact link i (by omega) (ih (by omega))
+  have lastTrue := reaches length (Nat.le_refl _)
+  rw [lastTrue] at lastFalse
+  contradiction
+
+#print axioms hiddenChain_unsat
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- Verify a found conflict path without trusting the order used to learn it. -/
+theorem learned_path_conflict {f learned : CNF} {source sink : Nat}
+    (sound : Entails f learned)
+    (start : [(source, true)] ‚àà f) (stop : [(sink, false)] ‚àà f)
+    (path : Path learned (source, true) (sink, true)) :
+    ¬¨ ‚àÉ a, Satisfies a f := by
+  rintro ‚ü®a, ha‚ü©
+  have hs : a source = true := by simpa using ha _ start
+  have ht : a sink = false := by simpa using ha _ stop
+  have reached := path_sound path a (sound a ha) hs
+  change a sink = true at reached
+  rw [ht] at reached
+  contradiction
+
+#print axioms learned_path_conflict
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+/-- Equal features force equal scores for any deterministic static ranker,
+    including a neural network and a degree heuristic. -/
+theorem matched_feature_scores {Edge Feature Score : Type}
+    (features : Edge ‚Üí Feature) (rank : Feature ‚Üí Score) {real decoy : Edge}
+    (matched : features real = features decoy) :
+    rank (features real) = rank (features decoy) :=
+  congrArg rank matched
+
+#print axioms matched_feature_scores
+
+end SatBoundary.ImplicationCache
+
+namespace SatBoundary.TaskBound
+
+private theorem mem_keys_of_length (key : List Bool) :
+    key ‚àà InputCache.keys key.length := by
+  induction key with
+  | nil => simp [InputCache.keys]
+  | cons bit tail ih =>
+    cases bit <;> simp [InputCache.keys, ih]
+
+/-- A surviving representative is uniquely determined, up to its residual, by its
+    values on a list covering the boundary. The list can include additional variables. -/
+theorem frontier_length_le (f : CNF) (assigned : Nat ‚Üí Bool)
+    (boundaryVars : List Nat) (parents : List Assignment)
+    (covers : ‚àÄ v, boundary f assigned v ‚Üí v ‚àà boundaryVars)
+    (live : ‚àÄ a ‚àà parents, survives f assigned a)
+    (distinct : (parents.map (residual f assigned)).Nodup) :
+    parents.length ‚â§ 2 ^ boundaryVars.length := by
+  let key (a : Assignment) := boundaryVars.map a
+  have keyDistinct : (parents.map key).Nodup := by
+    apply List.pairwise_map.mpr
+    apply List.Pairwise.imp_of_mem _ (List.pairwise_map.mp distinct)
+    intro a c ha hc different same
+    have agree : ‚àÄ v, boundary f assigned v ‚Üí a v = c v := by
+      intro v hv
+      exact List.map_inj_left.mp same v (covers v hv)
+    have equal := residual_eq_of_agree_on_boundary f assigned a c
+      (live a ha) (live c hc) agree
+    exact different equal
+  have subset : parents.map key ‚äÜ InputCache.keys boundaryVars.length := by
+    intro bits hbits
+    rcases List.mem_map.mp hbits with ‚ü®a, _, rfl‚ü©
+    simpa [key] using mem_keys_of_length (key a)
+  simpa [InputCache.keys_length] using keyDistinct.length_le_of_subset subset
+
+/-- The two children generated from every retained representative, before pruning. -/
+def children (v : Nat) (parents : List Assignment) : List Assignment :=
+  parents.flatMap fun a =>
+    [fun x => if x = v then false else a x, fun x => if x = v then true else a x]
+
+private theorem children_length (v : Nat) (parents : List Assignment) :
+    (children v parents).length = 2 * parents.length := by
+  induction parents with
+  | nil => simp [children]
+  | cons a rest ih =>
+    simp only [children, List.flatMap_cons, List.length_append, List.length_cons,
+      List.length_nil] at ih ‚ä¢
+    omega
+
+private theorem sum_le_length_mul (xs : List Nat) (cap : Nat)
+    (bounded : ‚àÄ x ‚àà xs, x ‚â§ cap) : xs.sum ‚â§ xs.length * cap := by
+  induction xs with
+  | nil => simp
+  | cons x rest ih =>
+    have head := bounded x (by simp)
+    have tail := ih (fun y hy => bounded y (by simp [hy]))
+    simp only [List.sum_cons, List.length_cons, Nat.add_mul, Nat.one_mul]
+    omega
+
+/-- Count the root and every generated child in a fixed variable order.
+    At each cut the retained assignments must survive and have pairwise distinct
+    residuals. The theorem allows early pruning, represented by empty frontiers. -/
+theorem fixed_order_task_bound (f : CNF) (order : List Nat) (b : Nat)
+    (parents : Fin order.length ‚Üí List Assignment)
+    (boundaryVars : Fin order.length ‚Üí List Nat)
+    (covers : ‚àÄ i v, boundary f (fun x => (order.take i.val).contains x) v ‚Üí
+      v ‚àà boundaryVars i)
+    (width : ‚àÄ i, (boundaryVars i).length ‚â§ b)
+    (live : ‚àÄ i a, a ‚àà parents i ‚Üí
+      survives f (fun x => (order.take i.val).contains x) a)
+    (distinct : ‚àÄ i,
+      ((parents i).map (residual f (fun x => (order.take i.val).contains x))).Nodup) :
+    1 + (List.ofFn fun i => (children order[i] (parents i)).length).sum ‚â§
+      1 + 2 * order.length * 2 ^ b := by
+  let counts := List.ofFn fun i => (children order[i] (parents i)).length
+  have bound := sum_le_length_mul counts (2 * 2 ^ b) (by
+    intro count hcount
+    rcases List.mem_ofFn.mp hcount with ‚ü®i, rfl‚ü©
+    rw [children_length]
+    apply Nat.mul_le_mul_left
+    exact Nat.le_trans (frontier_length_le f _ (boundaryVars i) (parents i)
+      (covers i) (live i) (distinct i)) (Nat.pow_le_pow_right (by decide) (width i)))
+  have size : counts.length = order.length := List.length_ofFn
+  rw [size] at bound
+  simpa only [counts, ‚Üê Nat.mul_assoc, Nat.mul_comm order.length 2] using
+    Nat.add_le_add_left bound 1
+
+#print axioms fixed_order_task_bound
+
+end SatBoundary.TaskBound
+
 endstream
 endobj
-82 0 obj
+84 0 obj
 <<
 /Type /Filespec
 /F (SatBoundary\056lean)
 /EF <<
-/F 81 0 R
+/F 83 0 R
 >>
 >>
 endobj
-83 0 obj
+85 0 obj
 <<
-/EmbeddedFiles 84 0 R
+/EmbeddedFiles 86 0 R
 >>
 endobj
-84 0 obj
+86 0 obj
 <<
-/Names [ (SatBoundary\056lean) 82 0 R ]
+/Names [ (SatBoundary\056lean) 84 0 R ]
 >>
 endobj
 xref
-0 85
+0 87
 0000000000 65535 f 
 0000000015 00000 n 
 0000000097 00000 n 
-0000000196 00000 n 
-0000000411 00000 n 
-0000000612 00000 n 
-0000000758 00000 n 
-0000001058 00000 n 
-0000001204 00000 n 
-0000001497 00000 n 
-0000001712 00000 n 
-0000001860 00000 n 
-0000002091 00000 n 
-0000002240 00000 n 
-0000002542 00000 n 
-0000002765 00000 n 
-0000002982 00000 n 
-0000003199 00000 n 
-0000003435 00000 n 
-0000003768 00000 n 
-0000003985 00000 n 
-0000004202 00000 n 
-0000004417 00000 n 
-0000006365 00000 n 
-0000006455 00000 n 
-0000006563 00000 n 
-0000006672 00000 n 
-0000006785 00000 n 
-0000006895 00000 n 
-0000006973 00000 n 
-0000008131 00000 n 
-0000008386 00000 n 
-0000037531 00000 n 
-0000038309 00000 n 
-0000038454 00000 n 
-0000038686 00000 n 
-0000038888 00000 n 
-0000039226 00000 n 
-0000039562 00000 n 
-0000039907 00000 n 
-0000040233 00000 n 
-0000040567 00000 n 
-0000040926 00000 n 
-0000041268 00000 n 
-0000041643 00000 n 
-0000041792 00000 n 
-0000042046 00000 n 
-0000044944 00000 n 
-0000047178 00000 n 
-0000047396 00000 n 
-0000047544 00000 n 
-0000047693 00000 n 
-0000050561 00000 n 
-0000050807 00000 n 
-0000050956 00000 n 
-0000051105 00000 n 
-0000051254 00000 n 
-0000051403 00000 n 
-0000051552 00000 n 
-0000051701 00000 n 
-0000054995 00000 n 
-0000055248 00000 n 
-0000055397 00000 n 
-0000055546 00000 n 
-0000055695 00000 n 
-0000055844 00000 n 
-0000055991 00000 n 
-0000056377 00000 n 
-0000056524 00000 n 
-0000059196 00000 n 
-0000059463 00000 n 
-0000059612 00000 n 
-0000059761 00000 n 
-0000059910 00000 n 
-0000060059 00000 n 
-0000060206 00000 n 
-0000060355 00000 n 
-0000060504 00000 n 
-0000060651 00000 n 
-0000060800 00000 n 
-0000063500 00000 n 
-0000063876 00000 n 
-0000090216 00000 n 
-0000090299 00000 n 
-0000090343 00000 n 
+0000000197 00000 n 
+0000000412 00000 n 
+0000000613 00000 n 
+0000000759 00000 n 
+0000001064 00000 n 
+0000001319 00000 n 
+0000001534 00000 n 
+0000001819 00000 n 
+0000001968 00000 n 
+0000002199 00000 n 
+0000002349 00000 n 
+0000002644 00000 n 
+0000002791 00000 n 
+0000002936 00000 n 
+0000003168 00000 n 
+0000003370 00000 n 
+0000003708 00000 n 
+0000004044 00000 n 
+0000004389 00000 n 
+0000004715 00000 n 
+0000005049 00000 n 
+0000005408 00000 n 
+0000005750 00000 n 
+0000006125 00000 n 
+0000006272 00000 n 
+0000009027 00000 n 
+0000009117 00000 n 
+0000009225 00000 n 
+0000009334 00000 n 
+0000009447 00000 n 
+0000009557 00000 n 
+0000009635 00000 n 
+0000010793 00000 n 
+0000011048 00000 n 
+0000040193 00000 n 
+0000040971 00000 n 
+0000041273 00000 n 
+0000041496 00000 n 
+0000041713 00000 n 
+0000041930 00000 n 
+0000042166 00000 n 
+0000042499 00000 n 
+0000042716 00000 n 
+0000042933 00000 n 
+0000043148 00000 n 
+0000045258 00000 n 
+0000047532 00000 n 
+0000047757 00000 n 
+0000047905 00000 n 
+0000048054 00000 n 
+0000048200 00000 n 
+0000051113 00000 n 
+0000051352 00000 n 
+0000051501 00000 n 
+0000051650 00000 n 
+0000051799 00000 n 
+0000051948 00000 n 
+0000052097 00000 n 
+0000055186 00000 n 
+0000055446 00000 n 
+0000055595 00000 n 
+0000055744 00000 n 
+0000055893 00000 n 
+0000056042 00000 n 
+0000056191 00000 n 
+0000056338 00000 n 
+0000056724 00000 n 
+0000056871 00000 n 
+0000059895 00000 n 
+0000060162 00000 n 
+0000060311 00000 n 
+0000060460 00000 n 
+0000060609 00000 n 
+0000060758 00000 n 
+0000060905 00000 n 
+0000061054 00000 n 
+0000061203 00000 n 
+0000061350 00000 n 
+0000061499 00000 n 
+0000064199 00000 n 
+0000064575 00000 n 
+0000109772 00000 n 
+0000109855 00000 n 
+0000109899 00000 n 
 trailer
 <<
-/Size 85
+/Size 87
 /Root 1 0 R
-/Info 80 0 R
-/ID [ <f715ea97b8136136c526a627c483ba7c> <f715ea97b8136136c526a627c483ba7c> ]
+/Info 82 0 R
+/ID [ <d163127ad017e465f8dd0010a0aa5488> <d163127ad017e465f8dd0010a0aa5488> ]
 >>
 startxref
-90405
+109961
 %%EOF
