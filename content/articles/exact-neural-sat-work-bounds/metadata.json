@@ -1,0 +1,53 @@
+{
+  "slug": "exact-neural-sat-work-bounds",
+  "title": "An Exact Neural Guided SAT Solver and Its Work Bounds",
+  "abstract": "We implement a DIMACS solver with adaptive neural ranking, unit propagation, and exact trie caching. The solver matched exhaustive search on 700 generated formulas under two policies. We also isolate the proof obligations for a neural-guided exact SAT solver with caching, propagation, and learned clauses. Lean checks that correct answers, polynomially many charged phases, polynomial work per phase, and a complete cost ledger imply a polynomial total-work bound for the abstract run. Earlier examples show that sound merging and useful learned rankings on restricted families do not provide those hypotheses for arbitrary CNF formulas.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/exact-neural-sat-work-bounds",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.pdf"
+    },
+    {
+      "label": "Manuscript (Word)",
+      "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.docx"
+    },
+    {
+      "label": "Lean proof and executable solver",
+      "href": "https://github.com/ilakkmanoharan/ilakk-manoharan/commit/de23034"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-05",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Boolean satisfiability",
+    "neural ranking",
+    "residual caching",
+    "DIMACS",
+    "Lean",
+    "P versus NP"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-05",
+      "summary": "Initial posting of the executable solver and conditional work analysis."
+    }
+  ]
+}

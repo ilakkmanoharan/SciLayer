@@ -115,7 +115,8 @@
         "record-positions-kimberling-left-right-filling-permutation",
         "parallel-sat-search-with-gpu-workers",
         "residual-compression-p-versus-np",
-        "certified-clause-learning-neural-sat"
+        "certified-clause-learning-neural-sat",
+        "exact-neural-sat-work-bounds"
       ]
     }
   ]
