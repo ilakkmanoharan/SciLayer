@@ -1,0 +1,62 @@
+{
+  "slug": "certified-clause-learning-neural-sat",
+  "title": "Certified Clause Learning and Neural Ranking in SAT Search",
+  "abstract": "We investigate an exact Boolean satisfiability (SAT) search that combines adaptive variable ordering, residual caching, clause learning, and neural ranking. Lean 4.33.1 checks rules for preserving satisfying assignments, transporting cached conflicts by variable substitution, learning clauses by resolution, and certifying conflicts with implication paths. A fixed-order example forces exponentially many residual classes, and a short-key counting result specifies the corresponding storage obstruction. We also give an executable neural-ranking experiment on gated implication chains. Degree-only ranking reduces the number of checked resolutions on three graphs with degree-distinct distractors. In a matched control with twenty seeds per size, its advantage disappears. These results identify sound operations, restricted resource bounds, and counterexamples to proposed shortcuts. A polynomial worst-case time bound for general SAT remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/certified-clause-learning-neural-sat",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.pdf"
+    },
+    {
+      "label": "Manuscript (Word)",
+      "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.docx"
+    },
+    {
+      "label": "Companion Lean source and experiments",
+      "href": "https://github.com/ilakkmanoharan/ilakk-manoharan/tree/d7c8f11/research/parallel-sat"
+    },
+    {
+      "label": "First paper in the series",
+      "href": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers"
+    },
+    {
+      "label": "Second paper in the series",
+      "href": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-05",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Boolean satisfiability",
+    "clause learning",
+    "residual caching",
+    "implication graphs",
+    "neural ranking",
+    "Lean",
+    "P versus NP"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-05",
+      "summary": "Initial SciLayer posting of the third SAT search technical note."
+    }
+  ]
+}
