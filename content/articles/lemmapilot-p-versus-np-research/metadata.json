@@ -1,0 +1,61 @@
+{
+  "slug": "lemmapilot-p-versus-np-research",
+  "title": "LemmaPilot and the P versus NP Problem",
+  "abstract": "A research synthesis tracing parallel SAT search, residual caching, certified learning, decomposition bounds, resolution, RUP, DRAT, and Tseitin cache collisions. It records the completed Lean-checked polynomial-time verifier adapter in the pinned Cook–Levin model and the two remaining hypotheses of the conditional equality theorem. Appendices index research notes, earlier editions and videos, theorem coverage, and Left to Solve credit status. P versus NP remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/lemmapilot-p-versus-np-research",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/lemmapilot-p-versus-np-research.pdf"
+    },
+    {
+      "label": "Research companion (ZIP)",
+      "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/research-companion.zip"
+    },
+    {
+      "label": "Left to Solve coverage audit",
+      "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/left-to-solve-gap-audit.md"
+    },
+    {
+      "label": "Write-up and video explainer",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#paper"
+    },
+    {
+      "label": "Lean code and reproducibility",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/2"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-05",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "P versus NP",
+    "Boolean satisfiability",
+    "Cook–Levin theorem",
+    "proof complexity",
+    "formal verification",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-05",
+      "summary": "Consolidated research preprint with Lean claims, source chronology, and public record audit."
+    }
+  ]
+}

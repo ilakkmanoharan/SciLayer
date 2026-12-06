@@ -117,7 +117,8 @@
         "residual-compression-p-versus-np",
         "certified-clause-learning-neural-sat",
         "exact-neural-sat-work-bounds",
-        "high-girth-tseitin-cache"
+        "high-girth-tseitin-cache",
+        "lemmapilot-p-versus-np-research"
       ]
     }
   ]
