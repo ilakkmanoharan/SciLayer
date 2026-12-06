@@ -1,0 +1,53 @@
+{
+  "slug": "lemmapilot-pnp-claim-register",
+  "title": "LemmaPilot’s P versus NP research",
+  "abstract": "A numbered synthesis of 23 LemmaPilot claims on P versus NP, separating Lean-checked theorems, conditional bounds, executable experiments, and open problems. It covers the TM2 verifier adapter, exact SAT search and scheduling, pigeonhole proof complexity, and Tseitin alignment and forest nullity.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/lemmapilot-pnp-claim-register",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf"
+    },
+    {
+      "label": "Numbered LemmaPilot project write-up",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#claim-register"
+    },
+    {
+      "label": "LemmaPilot source and reproducibility files",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/3"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-06",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "P versus NP",
+    "Lean",
+    "Boolean satisfiability",
+    "proof complexity",
+    "Tseitin formulas",
+    "reproducibility"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-06",
+      "summary": "Numbered research synthesis with formal status, hypotheses, and reproduction links."
+    }
+  ]
+}

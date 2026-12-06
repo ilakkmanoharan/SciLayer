@@ -119,7 +119,8 @@
         "exact-neural-sat-work-bounds",
         "high-girth-tseitin-cache",
         "lemmapilot-p-versus-np-research",
-        "recursive-gpu-splitting-3sat"
+        "recursive-gpu-splitting-3sat",
+        "lemmapilot-pnp-claim-register"
       ]
     }
   ]
