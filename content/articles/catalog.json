@@ -118,7 +118,8 @@
         "certified-clause-learning-neural-sat",
         "exact-neural-sat-work-bounds",
         "high-girth-tseitin-cache",
-        "lemmapilot-p-versus-np-research"
+        "lemmapilot-p-versus-np-research",
+        "recursive-gpu-splitting-3sat"
       ]
     }
   ]

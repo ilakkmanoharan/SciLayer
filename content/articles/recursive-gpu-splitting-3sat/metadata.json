@@ -1,0 +1,56 @@
+{
+  "slug": "recursive-gpu-splitting-3sat",
+  "title": "Recursive GPU splitting for 3-SAT",
+  "abstract": "We simulate recursive parallel task splitting for 3-SAT and compare fixed and occurrence-based branching with exact residual memoization on pigeonhole and random 3-CNFs. Lean verifies the full-expansion worker-capacity bound and a conditional total work bound that charges scheduling and cache comparisons. On a 93-clause pigeonhole fixture a binary trie preserves all cache hits and cuts cache overhead versus a linear scan, while uncached search uses less total charged work. A worst-case polynomial bound for general 3-SAT remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/recursive-gpu-splitting-3sat",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf"
+    },
+    {
+      "label": "Benchmark data (CSV)",
+      "href": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/memoized-results.csv"
+    },
+    {
+      "label": "Lean proofs and simulator",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/3"
+    },
+    {
+      "label": "Write-up and explainer",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#gpu-harness"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-05",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "3-SAT",
+    "parallel search",
+    "memoization",
+    "scheduling",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-05",
+      "summary": "Initial technical note with the full-expansion capacity bound and the conditional memoization and scheduling work bound."
+    }
+  ]
+}

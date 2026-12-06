@@ -19,6 +19,10 @@
     {
       "label": "First paper in the series",
       "href": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers"
+    },
+    {
+      "label": "Math Challenge companion note and author ORCID",
+      "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/math-challenge-research-note.md"
     }
   ],
   "journal": "SciLayer Systems",
