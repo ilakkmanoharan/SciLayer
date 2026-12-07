@@ -1,0 +1,52 @@
+{
+  "slug": "collatz-parity-fractals-lean-15-block-minimum",
+  "title": "From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
+  "abstract": "The binary parity tree of the shortcut Collatz map gives a Cantor-like model for its finite itineraries. We trace an attempt to use that model to exclude positive integers on persistently expanding branches. Odd-step density, repeated-block divisibility, and joint input and output congruences give successive restrictions. For four aligned five-step blocks, we prove in Lean 4.33.1 that the exact least starting value whose first fifteen blocks belong to this family is 53,348,784,896,091. Verification uses 1,024 independently checked subtree certificates and a soundness proof connecting the search to actual shortcut Collatz iterates. The finite theorem leaves both an all-depth exit bound and the Collatz conjecture open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/collatz-four-blocks",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-07",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "number theory",
+    "2-adic dynamics",
+    "formal verification",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-07",
+      "summary": "Initial publication of the Lean-verified finite four-block result."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf"
+    },
+    {
+      "label": "LemmaPilot proof and reproduction files",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/collatz-four-blocks"
+    },
+    {
+      "label": "Left to Solve team notes",
+      "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture/agent.txt"
+    }
+  ]
+}
