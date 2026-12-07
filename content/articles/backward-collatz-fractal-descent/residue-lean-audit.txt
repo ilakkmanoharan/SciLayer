@@ -1,3 +1,6 @@
+'ResidueDescent.plateauSurvives' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.plateauNoDescent' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.plateauRepresentative' depends on axioms: [propext, Quot.sound]
 'ResidueDescent.slowFrontierFirstDescent' does not depend on any axioms
 'ResidueDescent.boundedSurvivor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ResidueDescent.classCertificateIff' depends on axioms: [propext, Quot.sound]
