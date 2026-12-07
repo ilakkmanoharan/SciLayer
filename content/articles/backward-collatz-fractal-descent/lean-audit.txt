@@ -1,0 +1,9 @@
+'BackwardCollatz.firstFrontierWitness' does not depend on any axioms
+'BackwardCollatz.repeatedOddInverse' depends on axioms: [propext, Quot.sound]
+'BackwardCollatz.repeatedOddInverseValue' depends on axioms: [propext, Quot.sound]
+'BackwardCollatz.inverseBranches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackwardCollatz.treeIffReaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackwardCollatz.descentIffCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackwardCollatz.doublingRayResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackwardCollatz.doubleDoubleRayResidues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BackwardCollatz.oddBranchRefinesModulus' depends on axioms: [propext, Quot.sound]

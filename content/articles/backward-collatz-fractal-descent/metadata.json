@@ -1,0 +1,56 @@
+{
+  "slug": "backward-collatz-fractal-descent",
+  "title": "The Backward Collatz Fractal and the Problem of Descent",
+  "abstract": "We explore whether the geometry of a recursively drawn backward Collatz tree can explain why each positive integer greater than one eventually descends. The inverse rule has exact modular repetition, and an accelerated inverse word gives an explicit obstruction to recognizing arbitrary-depth branch legality from a fixed power-of-three residue. A separate elementary construction rules out a uniform bound on time to first descent. An exact-integer experiment found convergence for 4,096 consecutive starts above 2^73, with longest time to one 872 and latest first descent 171 standard steps. Lean 4.33.1 verifies the inverse rule, coverage–descent equivalence, several residue identities, and one exact orbit endpoint. Universal descent remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-07",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "inverse tree",
+    "discrete dynamics",
+    "number theory",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-07",
+      "summary": "Initial preprint with the inverse-tree analysis, Lean audit, and exact-integer scan."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf"
+    },
+    {
+      "label": "Lean and computational artifacts",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent"
+    },
+    {
+      "label": "Interactive tree and orbit simulation",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#backward-fractal"
+    },
+    {
+      "label": "LeftToSolve problem brief",
+      "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture/agent.txt"
+    }
+  ]
+}
