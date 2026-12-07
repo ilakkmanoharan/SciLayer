@@ -1,0 +1,126 @@
+{
+  "frontier": {
+    "count": 4096,
+    "certified": 4096,
+    "lag_histogram": {
+      "0": 4096
+    },
+    "latest": {
+      "start": "9444732965739290428095",
+      "bits": 74,
+      "first_descent": 105,
+      "exit_bound": 105,
+      "odd_count": 66,
+      "lag": 0
+    },
+    "widest_gap": {
+      "start": "9444732965739290427393",
+      "bits": 74,
+      "first_descent": 2,
+      "exit_bound": 2,
+      "odd_count": 1,
+      "lag": 0
+    }
+  },
+  "plateaus": {
+    "count": 256,
+    "certified": 256,
+    "lag_histogram": {
+      "0": 255,
+      "2": 1
+    },
+    "latest": {
+      "start": "837987995621412318723376562387865382967460363787024586107722590232610251879596686050117143635431464230626991136655378178359617675746660621652103062880255",
+      "bits": 508,
+      "first_descent": 2004,
+      "exit_bound": 2004,
+      "odd_count": 1264,
+      "lag": 0
+    },
+    "widest_gap": {
+      "start": "63",
+      "bits": 6,
+      "first_descent": 54,
+      "exit_bound": 56,
+      "odd_count": 35,
+      "lag": 2
+    }
+  },
+  "small": {
+    "count": 9999,
+    "certified": 9999,
+    "lag_histogram": {
+      "0": 9995,
+      "1": 1,
+      "2": 1,
+      "5": 1,
+      "6": 1
+    },
+    "latest": {
+      "start": "703",
+      "bits": 10,
+      "first_descent": 81,
+      "exit_bound": 81,
+      "odd_count": 51,
+      "lag": 0
+    },
+    "widest_gap": {
+      "start": "27",
+      "bits": 5,
+      "first_descent": 59,
+      "exit_bound": 65,
+      "odd_count": 40,
+      "lag": 6
+    }
+  },
+  "sample": [
+    {
+      "start": "3",
+      "bits": 2,
+      "first_descent": 4,
+      "exit_bound": 4,
+      "odd_count": 2,
+      "lag": 0
+    },
+    {
+      "start": "7",
+      "bits": 3,
+      "first_descent": 7,
+      "exit_bound": 7,
+      "odd_count": 4,
+      "lag": 0
+    },
+    {
+      "start": "9",
+      "bits": 4,
+      "first_descent": 2,
+      "exit_bound": 2,
+      "odd_count": 1,
+      "lag": 0
+    },
+    {
+      "start": "27",
+      "bits": 5,
+      "first_descent": 59,
+      "exit_bound": 65,
+      "odd_count": 40,
+      "lag": 6
+    },
+    {
+      "start": "9444732965739290427393",
+      "bits": 74,
+      "first_descent": 2,
+      "exit_bound": 2,
+      "odd_count": 1,
+      "lag": 0
+    },
+    {
+      "start": "340282366920938463463374607431768211455",
+      "bits": 128,
+      "first_descent": 468,
+      "exit_bound": 468,
+      "odd_count": 295,
+      "lag": 0
+    }
+  ]
+}

@@ -236,6 +236,188 @@ theorem plateauSurvives (m d : ℕ) (hm : 1 ≤ m)
   exact ⟨by omega, plateauRepresentative m d hl,
     fun k hk => plateauNoDescent m k (hk.trans hu)⟩
 
+def oddCount : ℕ → ℕ → ℕ
+  | 0, _ => 0
+  | k+1, n => oddCount k n + value k n % 2
+
+theorem evenScaled (x : ℕ) (h : x % 2 = 0) :
+    2*shortcut x = x := by
+  simp only [shortcut, if_pos h]
+  omega
+
+theorem oddScaled (n x : ℕ) (h : x % 2 ≠ 0) (hn : n ≤ x) :
+    n*(2*shortcut x) ≤ (3*n+1)*x := by
+  have hh : 2*shortcut x = 3*x+1 := by
+    simp only [shortcut, if_neg h]
+    omega
+  rw [hh]
+  calc
+    _ = 3*n*x+n := by ring
+    _ ≤ 3*n*x+x := Nat.add_le_add_left hn _
+    _ = _ := by ring
+
+theorem survivalEnvelope (n k : ℕ) (live : ∀ i < k, n ≤ value i n) :
+    2^k*n^(oddCount k n)*value k n ≤ (3*n+1)^(oddCount k n)*n := by
+  induction k with
+  | zero => simp [oddCount, value]
+  | succ k ih =>
+    let x := value k n
+    let a := oddCount k n
+    have prev : 2^k*n^a*x ≤ (3*n+1)^a*n :=
+      ih (fun i hi => live i (Nat.lt_trans hi (Nat.lt_succ_self k)))
+    change 2^(k+1)*n^(a+x%2)*shortcut x ≤ (3*n+1)^(a+x%2)*n
+    by_cases he : x%2 = 0
+    · rw [he, Nat.add_zero, pow_succ]
+      calc
+        _ = (2^k*n^a)*(2*shortcut x) := by ring
+        _ = 2^k*n^a*x := by rw [evenScaled x he]
+        _ ≤ _ := prev
+    · have ho : x%2 = 1 := by omega
+      rw [ho, pow_succ n, pow_succ (3*n+1), pow_succ 2]
+      calc
+        _ = (2^k*n^a)*(n*(2*shortcut x)) := by ring
+        _ ≤ (2^k*n^a)*((3*n+1)*x) := Nat.mul_le_mul_left _
+          (oddScaled n x he (live k (Nat.lt_succ_self k)))
+        _ = (3*n+1)*(2^k*n^a*x) := by ring
+        _ ≤ (3*n+1)*((3*n+1)^a*n) := Nat.mul_le_mul_left _ prev
+        _ = _ := by ring
+
+/-- On a surviving branch, the odd count of each prefix must meet this bound. -/
+theorem survivalOddBudget (n k : ℕ) (hn : 0 < n)
+    (live : ∀ i ≤ k, n ≤ value i n) :
+    2^k*n^(oddCount k n) ≤ (3*n+1)^(oddCount k n) := by
+  have h₁ := Nat.mul_le_mul_left (2^k*n^(oddCount k n)) (live k le_rfl)
+  have h₂ := survivalEnvelope n k (fun i hi => live i (Nat.le_of_lt hi))
+  exact Nat.le_of_mul_le_mul_right (h₁.trans h₂) hn
+
+theorem exitByOddBudget (n k : ℕ) (hn : 0 < n)
+    (budget : (3*n+1)^(oddCount k n) < 2^k*n^(oddCount k n)) :
+    ∃ j ≤ k, value j n < n := by
+  by_contra! h
+  exact (not_lt_of_ge (survivalOddBudget n k hn h)) budget
+
+/-- A representative's verified exit remains an exit at every deeper precision. -/
+theorem cannotKeepRepresentative (n depth : ℕ) (hn : 0 < n)
+    (budget : (3*n+1)^(oddCount depth n) < 2^depth*n^(oddCount depth n)) :
+    ∀ d ≥ depth, ¬ (∀ j ≤ d, n ≤ value j n) := by
+  obtain ⟨j, hj, h⟩ := exitByOddBudget n depth hn budget
+  intro d hd live
+  exact (not_lt_of_ge (live j (hj.trans hd))) h
+
+theorem oddCount_le (k n : ℕ) : oddCount k n ≤ k := by
+  induction k with
+  | zero => exact Nat.le_refl 0
+  | succ k ih =>
+    have hp := Nat.mod_lt (value k n) (by decide : 0 < 2)
+    simp only [oddCount]
+    omega
+
+theorem cycleAfterOne (h n c : ℕ) (hh : value h n = 1) :
+    value (h+2*c) n = 1 ∧ oddCount (h+2*c) n = oddCount h n+c := by
+  induction c with
+  | zero => simpa using hh
+  | succ c ih =>
+    obtain ⟨hv, hc⟩ := ih
+    rw [show h+2*(c+1) = (h+2*c)+2 by omega]
+    change shortcut (shortcut (value (h+2*c) n)) = 1 ∧
+      oddCount (h+2*c) n + value (h+2*c) n%2 +
+        shortcut (value (h+2*c) n)%2 = oddCount h n+(c+1)
+    rw [hv, hc]
+    change 1 = 1 ∧ oddCount h n+c+1+0 = oddCount h n+(c+1)
+    omega
+
+theorem sixOddFactor (n : ℕ) (hn : 2 ≤ n) :
+    (3*n+1)^6 < 2^11*n^6 := by
+  have hl : 2*(3*n+1) ≤ 7*n := by omega
+  have hp := Nat.pow_le_pow_left hl 6
+  rw [mul_pow, mul_pow] at hp
+  have hpos : 0 < n^6 := Nat.pow_pos (by omega)
+  have hr : (7:ℕ)^6*n^6 < 2^17*n^6 :=
+    Nat.mul_lt_mul_of_pos_right (by decide) hpos
+  have hd : 2^17*n^6 = 2^6*(2^11*n^6) := by ring
+  rw [hd] at hr
+  exact Nat.lt_of_mul_lt_mul_left (lt_of_le_of_lt hp hr)
+
+theorem budgetAfterOne (n h : ℕ) (hn : 2 ≤ n) (hh : value h n = 1) :
+    let k := 11*h
+    (3*n+1)^(oddCount k n) < 2^k*n^(oddCount k n) := by
+  let k := 11*h
+  let a := oddCount k n
+  have hhpos : 0 < h := by
+    by_contra! h0
+    have hz : h = 0 := by omega
+    subst h
+    change n = 1 at hh
+    omega
+  have hc := (cycleAfterOne h n (5*h) hh).2
+  rw [show h+2*(5*h)=k by dsimp [k]; omega] at hc
+  have ha : a ≤ 6*h := by
+    dsimp [a]
+    rw [hc]
+    have hp := oddCount_le h n
+    omega
+  have hg := Nat.pow_lt_pow_left (sixOddFactor n hn) hhpos.ne'
+  rw [← pow_mul, mul_pow, ← pow_mul, ← pow_mul] at hg
+  have hg' : (3*n+1)^(6*h) < 2^k*n^(6*h) := hg
+  have hsplit : a+(6*h-a)=6*h := Nat.add_sub_of_le ha
+  have hf : n^(6*h-a) ≤ (3*n+1)^(6*h-a) :=
+    Nat.pow_le_pow_left (by omega) _
+  change (3*n+1)^a < 2^k*n^a
+  by_contra! hbad
+  have hmul := Nat.mul_le_mul hbad hf
+  apply (Nat.lt_irrefl (2^k*n^(6*h)))
+  calc
+    2^k*n^(6*h) = (2^k*n^a)*n^(6*h-a) := by
+      rw [Nat.mul_assoc, ← pow_add, hsplit]
+    _ ≤ (3*n+1)^a*(3*n+1)^(6*h-a) := hmul
+    _ = (3*n+1)^(6*h) := by rw [← pow_add, hsplit]
+    _ < 2^k*n^(6*h) := hg'
+
+#print axioms budgetAfterOne
+
+theorem valuePositive (k n : ℕ) (hn : 0 < n) : 0 < value k n := by
+  induction k with
+  | zero => exact hn
+  | succ k ih =>
+    rw [value]
+    generalize value k n = x at ih ⊢
+    unfold shortcut
+    split <;> omega
+
+theorem universalBudgetIffReachesOne :
+    (∀ n > 1, ∃ k, (3*n+1)^(oddCount k n) < 2^k*n^(oddCount k n)) ↔
+    (∀ n > 0, ∃ k, value k n = 1) := by
+  constructor
+  · intro budget n
+    induction n using Nat.strong_induction_on with
+    | h n ih =>
+      intro hn
+      by_cases he : n = 1
+      · exact ⟨0, he⟩
+      · obtain ⟨k, hk⟩ := budget n (by omega)
+        obtain ⟨j, _, hdesc⟩ := exitByOddBudget n k hn hk
+        obtain ⟨t, ht⟩ := ih _ hdesc (valuePositive j n hn)
+        exact ⟨j+t, by rw [value_add, ht]⟩
+  · intro reaches n hn
+    obtain ⟨h, hh⟩ := reaches n (by omega)
+    exact ⟨11*h, budgetAfterOne n h (by omega) hh⟩
+
+#print axioms universalBudgetIffReachesOne
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 3000000 in
+theorem budgetExample27 :
+    oddCount 65 27 = 40 ∧ (3*27+1)^(oddCount 65 27) < 2^65*27^(oddCount 65 27) ∧
+      value 59 27 < 27 ∧ ∀ k : Fin 59, 27 ≤ value k.val 27 := by
+  decide +kernel
+
+#print axioms budgetExample27
+
+#print axioms survivalEnvelope
+#print axioms survivalOddBudget
+#print axioms exitByOddBudget
+#print axioms cannotKeepRepresentative
+
 #print axioms plateauSurvives
 #print axioms plateauNoDescent
 #print axioms plateauRepresentative

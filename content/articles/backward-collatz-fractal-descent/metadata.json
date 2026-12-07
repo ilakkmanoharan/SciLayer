@@ -1,9 +1,9 @@
 {
   "slug": "backward-collatz-fractal-descent",
   "title": "The Backward Collatz Fractal and the Problem of Descent",
-  "abstract": "We study the geometry of the backward Collatz tree and give a growing-precision sieve for strict descent. A successful finite parity prefix certifies an entire arithmetic progression when its least eligible member descends. A bounded infinite surviving branch would give a positive integer that never descends. Exact computation finds 283 certified classes for 4,096 frontier starts, with precision from 1 to 105 bits. Lean 4.33.1 checks the lifting law, certificate equivalence, bounded-survivor implication, and two frontier progressions. Universal descent remains open. Version 3 establishes, in Lean, surviving classes whose least representatives stay fixed for arbitrarily many refinements, excluding a uniform waiting time for representative growth.",
+  "abstract": "We study the geometry of the backward Collatz tree and give a growing-precision sieve for strict descent. A successful finite parity prefix certifies an entire arithmetic progression when its least eligible member descends. A bounded infinite surviving branch would give a positive integer that never descends. Exact computation finds 283 certified classes for 4,096 frontier starts, with precision from 1 to 105 bits. Lean 4.33.1 checks the lifting law, certificate equivalence, bounded-survivor implication, and two frontier progressions. Universal descent remains open. Version 3 establishes, in Lean, surviving classes whose least representatives stay fixed for arbitrarily many refinements, excluding a uniform waiting time for representative growth. Version 4 gives a Lean-verified exit bound from the representative and its odd-step count, and proves that universal success of this test is equivalent to universal convergence.",
   "articleType": "Technical Note",
-  "version": 3,
+  "version": 4,
   "status": "published_preprint",
   "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent",
@@ -25,7 +25,7 @@
       "affiliation": "Independent Researcher, Naperville, Illinois, USA"
     }
   ],
-  "manuscriptFile": "manuscript-v3.md",
+  "manuscriptFile": "manuscript-v4.md",
   "versions": [
     {
       "version": 1,
@@ -47,6 +47,13 @@
       "commit": "content-v3",
       "createdAt": "2026-12-07",
       "summary": "Adds the Lean-verified plateau theorem, a 256-case exact scan, and a comparison with observed first descent."
+    },
+    {
+      "version": 4,
+      "manuscriptFile": "manuscript-v4.md",
+      "commit": "content-v4",
+      "createdAt": "2026-12-07",
+      "summary": "Adds the representative-dependent exit test, the 11h bound after reaching 1, the formal equivalence, and exact experiments."
     }
   ],
   "repositoryLinks": [
