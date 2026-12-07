@@ -1,9 +1,9 @@
 {
   "slug": "backward-collatz-fractal-descent",
   "title": "The Backward Collatz Fractal and the Problem of Descent",
-  "abstract": "We explore whether the geometry of a recursively drawn backward Collatz tree can explain why each positive integer greater than one eventually descends. The inverse rule has exact modular repetition, and an accelerated inverse word gives an explicit obstruction to recognizing arbitrary-depth branch legality from a fixed power-of-three residue. A separate elementary construction rules out a uniform bound on time to first descent. An exact-integer experiment found convergence for 4,096 consecutive starts above 2^73, with longest time to one 872 and latest first descent 171 standard steps. Lean 4.33.1 verifies the inverse rule, coverage–descent equivalence, several residue identities, and one exact orbit endpoint. Universal descent remains open.",
+  "abstract": "We study the geometry of the backward Collatz tree and give a growing-precision sieve for strict descent. A successful finite parity prefix certifies an entire arithmetic progression when its least eligible member descends. A bounded infinite surviving branch would give a positive integer that never descends. Exact computation finds 283 certified classes for 4,096 frontier starts, with precision from 1 to 105 bits. Lean 4.33.1 checks the lifting law, certificate equivalence, bounded-survivor implication, and two frontier progressions. Universal descent remains open.",
   "articleType": "Technical Note",
-  "version": 1,
+  "version": 2,
   "status": "published_preprint",
   "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent",
@@ -25,7 +25,7 @@
       "affiliation": "Independent Researcher, Naperville, Illinois, USA"
     }
   ],
-  "manuscriptFile": "manuscript.md",
+  "manuscriptFile": "manuscript-v2.md",
   "versions": [
     {
       "version": 1,
@@ -33,6 +33,13 @@
       "commit": "content-v1",
       "createdAt": "2026-12-07",
       "summary": "Initial preprint with the inverse-tree analysis, Lean audit, and exact-integer scan."
+    },
+    {
+      "version": 2,
+      "manuscriptFile": "manuscript-v2.md",
+      "commit": "content-v2",
+      "createdAt": "2026-12-07",
+      "summary": "Adds growing-precision descent certificates, exact sieve data, and Lean-checked bounded-survivor and frontier results."
     }
   ],
   "repositoryLinks": [

@@ -1,0 +1,12 @@
+'ResidueDescent.slowFrontierFirstDescent' does not depend on any axioms
+'ResidueDescent.boundedSurvivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidueDescent.classCertificateIff' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.precisionComplete' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.shortcutStandardIterate' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.firstFrontierClass' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.slowFrontierClass' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.lift' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.affineLower' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.descentForcesContraction' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.descentLifts' depends on axioms: [propext, Quot.sound]
+'ResidueDescent.allOdd' depends on axioms: [propext, Quot.sound]

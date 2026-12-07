@@ -1,0 +1,183 @@
+{
+  "first": {
+    "start": "9444732965739290427393",
+    "shortcut_steps": 2,
+    "extra_bits": 0,
+    "precision_bits": 2,
+    "base": "5",
+    "multiplier": "3",
+    "offset": "1",
+    "threshold": "2"
+  },
+  "min_precision": 1,
+  "distinct_classes": 283,
+  "latest_shortcut_descent": {
+    "start": "9444732965739290428095",
+    "shortcut_steps": 105,
+    "extra_bits": 0,
+    "precision_bits": 105,
+    "base": "9444732965739290428095",
+    "multiplier": "30903154382632612361920641803529",
+    "offset": "87949516558700785573896714636361",
+    "threshold": "10"
+  },
+  "max_precision": {
+    "start": "9444732965739290428095",
+    "shortcut_steps": 105,
+    "extra_bits": 0,
+    "precision_bits": 105,
+    "base": "9444732965739290428095",
+    "multiplier": "30903154382632612361920641803529",
+    "offset": "87949516558700785573896714636361",
+    "threshold": "10"
+  },
+  "extra_bits_histogram": {
+    "0": 4096
+  },
+  "sieve": [
+    {
+      "depth": 1,
+      "surviving": 1,
+      "classes": 2,
+      "smallest_unresolved_start": 3
+    },
+    {
+      "depth": 2,
+      "surviving": 1,
+      "classes": 4,
+      "smallest_unresolved_start": 3
+    },
+    {
+      "depth": 3,
+      "surviving": 2,
+      "classes": 8,
+      "smallest_unresolved_start": 3
+    },
+    {
+      "depth": 4,
+      "surviving": 3,
+      "classes": 16,
+      "smallest_unresolved_start": 7
+    },
+    {
+      "depth": 5,
+      "surviving": 4,
+      "classes": 32,
+      "smallest_unresolved_start": 7
+    },
+    {
+      "depth": 6,
+      "surviving": 8,
+      "classes": 64,
+      "smallest_unresolved_start": 7
+    },
+    {
+      "depth": 7,
+      "surviving": 13,
+      "classes": 128,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 8,
+      "surviving": 19,
+      "classes": 256,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 9,
+      "surviving": 38,
+      "classes": 512,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 10,
+      "surviving": 64,
+      "classes": 1024,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 11,
+      "surviving": 128,
+      "classes": 2048,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 12,
+      "surviving": 226,
+      "classes": 4096,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 13,
+      "surviving": 367,
+      "classes": 8192,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 14,
+      "surviving": 734,
+      "classes": 16384,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 15,
+      "surviving": 1295,
+      "classes": 32768,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 16,
+      "surviving": 2114,
+      "classes": 65536,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 17,
+      "surviving": 4228,
+      "classes": 131072,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 18,
+      "surviving": 7495,
+      "classes": 262144,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 19,
+      "surviving": 14990,
+      "classes": 524288,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 20,
+      "surviving": 27328,
+      "classes": 1048576,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 21,
+      "surviving": 46611,
+      "classes": 2097152,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 22,
+      "surviving": 93222,
+      "classes": 4194304,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 23,
+      "surviving": 168807,
+      "classes": 8388608,
+      "smallest_unresolved_start": 27
+    },
+    {
+      "depth": 24,
+      "surviving": 286581,
+      "classes": 16777216,
+      "smallest_unresolved_start": 27
+    }
+  ]
+}
