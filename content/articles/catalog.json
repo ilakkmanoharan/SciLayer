@@ -122,6 +122,17 @@
         "recursive-gpu-splitting-3sat",
         "lemmapilot-pnp-claim-register"
       ]
+    },
+    {
+      "id": "collatz-dynamics",
+      "title": "Collatz and Discrete Dynamics",
+      "description": "Research on the geometry and arithmetic of Collatz iteration.",
+      "order": 11,
+      "articles": [
+        "backward-collatz-fractal-descent",
+        "three-dimensional-collatz-descent",
+        "collatz-geometric-descent-research-note"
+      ]
     }
   ]
 }

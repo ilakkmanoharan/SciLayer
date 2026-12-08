@@ -1,0 +1,51 @@
+{
+  "slug": "collatz-geometric-descent-research-note",
+  "title": "A Research Note on Geometric Descent for Collatz",
+  "abstract": "This note connects a geometric descent criterion to the existing Collatz conjecture and states the missing construction as an open research question.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-geometric-descent-research-note",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-07",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "number theory",
+    "discrete dynamics",
+    "geometric descent"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-07",
+      "summary": "Initial SciLayer release."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Companion paper",
+      "href": "https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent"
+    },
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+    },
+    {
+      "label": "Collatz conjecture on Left to Solve",
+      "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+    }
+  ]
+}

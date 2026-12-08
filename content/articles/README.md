@@ -111,6 +111,14 @@ Nine-layer cognitive stack, in roadmap order.
 
 ---
 
+## Collatz and Discrete Dynamics
+
+| Article | Slug |
+|---|---|
+| The Backward Collatz Fractal and the Problem of Descent | `backward-collatz-fractal-descent` |
+| Three Dimensional Geometry and Collatz Descent | `three-dimensional-collatz-descent` |
+| A Research Note on Geometric Descent for Collatz | `collatz-geometric-descent-research-note` |
+
 ## Adding a new article
 
 1. Create `content/articles/{slug}/metadata.json` and `manuscript.md`.

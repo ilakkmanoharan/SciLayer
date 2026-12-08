@@ -1,0 +1,51 @@
+{
+  "slug": "three-dimensional-collatz-descent",
+  "title": "Three Dimensional Geometry and Collatz Descent",
+  "abstract": "Can the repeated structure of the backward Collatz graph explain why every positive starting value should reach the same loop? We formulate this idea using a geometric representation of the Collatz map and prove that an everywhere-defined integer rank with eventual decrease would imply convergence. We show that unrestricted geometric representations and unrestricted ranks leave the full conjecture intact. Two elementary obstructions rule out fixed residue labels for recognizing inverse branches at arbitrary depth and a uniform time window for strict descent. These results specify what a three-dimensional approach must establish.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-dimensional-collatz-descent",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-07",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "number theory",
+    "discrete dynamics",
+    "geometric descent"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-07",
+      "summary": "Initial SciLayer release."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+    },
+    {
+      "label": "Companion research note",
+      "href": "https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note"
+    },
+    {
+      "label": "Earlier backward Collatz study",
+      "href": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent"
+    }
+  ]
+}
