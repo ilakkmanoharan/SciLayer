@@ -1,0 +1,52 @@
+{
+  "slug": "lemmapilot-proof-pieces",
+  "title": "LemmaPilot: Evolving Interfaces for Composable Proof Pieces",
+  "abstract": "LemmaPilot treats mathematical concepts, proofs, measurements, and lemmas as typed pieces. Lean checks placements of pieces and groups, and the system records their evolving interfaces and verification evidence. The Lonely Runner case study includes conditional window transfers, complete fixed-input endpoint search, and a shifted-strip subcase at clearance 1/19.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/lemmapilot-proof-pieces",
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/lemmapilot-proof-pieces/lemmapilot-proof-pieces.pdf"
+    },
+    {
+      "label": "LemmaPilot project write-up",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/lonely-runner#proof-pieces"
+    },
+    {
+      "label": "Lean code and fit receipts",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/4"
+    }
+  ],
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-09",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Lean",
+    "Lonely Runner",
+    "formal verification",
+    "proof reuse",
+    "reproducibility"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-09",
+      "summary": "First public preprint and Lean evidence links."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\title{LemmaPilot: Evolving Interfaces for Composable Proof Pieces}
+\author{Ilakkuvaselvi Manoharan\\\small Independent Researcher, Naperville, Illinois, USA\\\small ORCID \href{https://orcid.org/0009-0008-8073-5416}{0009-0008-8073-5416}\\\small Corresponding author: \href{mailto:ilakkmanoharan@gmail.com}{ilakkmanoharan@gmail.com}}
+\date{December 9, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A reusable mathematical argument can have several useful placements, and knowledge of those placements can change as a project grows. LemmaPilot represents concepts, proof fragments, measurements, and lemmas as pieces with typed input and output ports. A group of pieces exposes its own interface and participates in the same placement search. Each check contributes a dated observation to the records of the participating pieces. This paper describes a prototype and a Lean-checked modular-arithmetic example in which a single case split serves two distinct consumers, and a group admits both partial and complete attachments. A Lonely Runner case study reuses an existing clearance lemma, checks two ways to extract witnesses, and proves a subcase with three extra speeds from a 65-element set and an unrestricted fourth. An input-dependent endpoint criterion gives a complete search for each fixed integer tuple.
+\end{abstract}
+
+\section{Pieces and their boundaries}
+A researcher may begin with an isolated lemma and ask where it fits, or start with a partial derivation and look for a place to reuse the entire group. Both questions use the same boundary representation. Each basic piece declares named input ports, named output ports, and a Lean term for each output. A concept piece exposes a mathematical notion, a lemma piece provides an intermediate inference, a measurement piece provides a computed quantity or certified computational fact, and a proof piece supplies evidence for a conclusion. The kinds describe the role of the material. The port types govern placement.
+
+Let a shape be a finite directed acyclic graph of piece instances, with edges from output ports to input ports. A receiving port has at most one incoming edge. An output may feed multiple inputs. The shape exposes its unwired inputs and selected outputs, which form its boundary. Chain, fork, and join describe different edge patterns of the same representation. A shape can contain multiple patterns and instances of the same piece.
+
+The catalog stores one definition file per piece or group. A group contains a graph and a map from external output names to internal endpoints. The search engine can use the group as an operand and preserve its existing wiring. It assigns fresh instance prefixes when combining two operands and records their identities when it saves a checked result. This lets a user examine the placement of a single piece or the placement of a fragment with several internal steps.
+
+\section{Search, checking, and evidence}
+The current matcher compares the declared Lean type text of exposed outputs and open inputs across the two operands. For each matchable input it considers each compatible provider and the option to leave that input open. It discards assignments with zero new links or with a directed cycle. This enumeration supports multiple simultaneous attachments and preserves partial fits for later work. With $k$ matchable inputs and $m_i$ distinct providers for input $i$, the upper bound before cycle filtering is $\prod_{i=1}^{k}(1+m_i)-1$.
+
+The checker builds a Lean file in topological order. Write $\Gamma$ for the typed boundary inputs. An output of type $T$ is compiled as a definition with the boundary parameters $\Gamma$ and result type $T$. A wired input is supplied by applying its upstream definition to $\Gamma$. An unwired input is supplied by the corresponding boundary parameter. In topological order, each generated term therefore has access to its supplied inputs. Lean checks every generated definition and export, and LemmaPilot audits their reported axioms. A checked export with an open boundary has the force of a theorem under the listed premises. A checked export with no open boundary has no premises introduced by the wiring.
+
+Each check records the candidate graph, its boundary, the exact generated source and digest, and the checker outcome. A dated entry associated with each participating piece points to the receipt. As a piece gains new placements, its observation history grows. Historical source remains available for replay after an interface or proof changes. A receipt applies to the version checked and its Lean environment.
+
+\section{Modulus-four example}
+The example starts with the exact measurement $n\bmod 4 < 4$ for every $n\in\mathbb N$. The lemma piece combines the bound with arithmetic to derive that $n\bmod 4$ equals one of $0,1,2,3$. Together these pieces form the \texttt{case\_chain} group. Its only exported port is the universally quantified four-case split.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\hline
+Shape & Wiring & Export \\
+\hline
+Chain & Measurement $\to$ case split & Four residue cases \\
+Fork & Case split $\to$ square and parity branches & Two conclusions \\
+Diamond & Square and parity branches $\to$ conjunction & Joint conclusion \\
+\hline
+\end{tabular}
+\end{center}
+
+One branch proves that $(n^2)\bmod 4\in\{0,1\}$ by reducing multiplication modulo four and checking the four cases. This reproduces LemmaPilot's existing square-mod-four benchmark conclusion. The other branch derives $n\bmod 2\in\{0,1\}$ as a parity view. Each consumer attached independently to \texttt{case\_chain} and checked with an empty boundary. Combining the consumers produces a fork with two exported ports. Searching for where the fork fits against the conjunction proof produces three candidates. One wires the parity premise, one wires the square premise, and one wires both. Lean 4.33.1 checked all three. The first two are conditional. The third supplies the closed conclusion
+\[
+  \forall n\in\mathbb N,\quad (n^2\bmod 4\in\{0,1\})\ \land\ (n\bmod 2\in\{0,1\}).
+\]
+The generated closed assembly's audited declarations report at most \texttt{propext} and \texttt{Quot.sound}. The measurement declaration reports no axioms. The tracked observation receipts contain the generated Lean source and per-declaration diagnostics.
+
+
+\section{Lonely Runner case study}
+For a stationary observer, let clearance at time $t$ mean that all products
+$t v_i$ have sufficient distance from the integers. The existing
+\texttt{LargeSpeedSlack.extend} lemma starts with clearance $c$ at a
+nonnegative seed time, for retained speeds at most $M$. At target clearance
+$\delta<c$ and with new speed $V\ge M$, the separation condition
+$\delta M<(c-\delta)V$ gives a positive closed interval $[L,R]$ of strict
+clearance. This lemma was brought into the catalog with its original source.
+One consumer takes the left endpoint and another translates the result to
+distance on the unit circle. A separate grid consumer also takes a ceiling
+sampler. For $q>0$ with $1/q\le R-L$, the sampler returns
+$a=\lceil qL\rceil$, so $a/q\in[L,R]$. Thus every $q\ge 1/(R-L)$ supports a
+strict witness. The group search connects the window to both consumers and
+the sampler to the grid consumer. Both single placements and group
+placements passed Lean. The closed assembly still assumes the initial seed
+and separation margin in its exported theorem. The existing pair-sum
+rounding lemma, which accepts a different margin and designates a specific
+denominator, provides a separate route.
+
+\subsection{An exact reduction leaf and its short grids}
+We took the Left to Solve leaf
+\texttt{R2.H3.R1.H1.R1.H4.R2.H2.R1.H2} of the Lonely Runner conjecture
+\cite{lts}. It asks for clearance $1/19$ for speeds
+$m,m+1,\ldots,m+13,a,b,c,d$, where $m\ge1018$, the four additional speeds
+are positive integers, and $1/a+1/b+1/c+1/d\ge2/25$.
+A modular certificate for time $n/q$ consists of $q>0$ and the bounds
+$q\le19((nv)\bmod q)\le18q$ for every listed speed $v$.
+Lean checks that the certificate implies the circle-distance conclusion.
+
+For $q\le19$, a grid contains a witness exactly when $q$ divides none
+of the speeds. In that case the numerator $1$ already works. Fourteen
+consecutive speeds contain a multiple of each $q\le14$, leaving five
+denominators to test. This gives a sufficient condition for the exact leaf
+and a complete criterion within that range. For $m=1018$ with extras
+$1,2,3,19$, all five remaining denominators also fail. Lean checks that
+$2/35$ works for this example and for all $m=1018+35k$ with the same extras.
+The catalog records the successful modular-to-circle fit and the proof of
+short-grid failure in a joined assembly.
+
+A second join checks the leaf for the four fixed extras $1,2,3,19$ and
+every $m\ge1018$. The extras clear on $[1/18,1/17]$. Apply the ceiling
+sampler to the interval shifted by $\delta/m$ to choose a time
+$(k+\delta)/m$ within it. The interval width is $1/306\ge1/m$.
+The first block speed has phase $k+\delta$, and the added phase of
+the next thirteen speeds is at most $13/17\le1-2\delta$, so all
+fourteen fit in the same good lap band.
+
+More generally, for any proposed denominator cap $B$, take
+$m=1018\cdot B!$ with the same four extras. The tuple meets the hypotheses of
+the leaf. Each positive $q\le B$ divides its first speed, so that speed
+has zero clearance at every time $n/q$. Lean verifies the construction.
+A proof for the remaining cases needs an input-dependent denominator bound
+or a different existence argument. These results cover a subfamily and a
+search obstruction. The full reduction hypothesis and unrestricted
+conjecture remain open in this work.
+
+\clearpage
+\subsection{Three bounded extras and any fourth speed}
+The next assembly proves clearance $1/19$ for every $m\ge1018$ when
+$a,b,c\in\{1,\ldots,16\}$ and $d$ is an arbitrary positive integer.
+The three bounded speeds clear throughout the common strip $[1/19,9/152]$.
+The assembly supplies the existing block anchor and four cases for the fourth speed.
+\begin{itemize}
+\item If $19d\ge16(m+13)$, anchor the first block speed and preserve a
+right-sided window of length $1/[8(m+13)]$. The block's largest extra
+phase in that window is budgeted by $13(9/152)+1/8=17/19$. The fourth
+phase changes by at least $2/19$ and must meet a good band.
+\item If $d\ge200$ and $19d\le16(m+13)$, round within the common strip
+to locate the start of a fourth-speed good band. This band contains a
+subinterval of length $1/m$, so the block anchor can be placed inside it.
+\item For $1\le d<200$ and $d\ne18$, Lean checks rational interval
+certificates of width at least $1/1018$ by finite reduction.
+\item For $d=18$, the strip $[10/171,9/152]$ has width $1/1368$,
+which is enough when $m\ge1368$. For $1018\le m<1368$, four candidate grids
+suffice for a kernel-checked finite certificate, even with all speeds
+$1,\ldots,16$ present.
+\end{itemize}
+The completed fit is \texttt{bounded\_three\_any\_fourth}. Its
+mathematical restriction is on three of the extra speeds. Lean also
+checks that speeds 17, 18, and 19 cannot simultaneously clear within
+this common strip, so the same strip cannot cover all exact inputs.
+
+\subsection{The full common-strip family}
+The same geometry works with three extras drawn from the 65 integer speeds
+that clear all of $[1/19,9/152]$, and any positive fourth speed. For positive
+$v$, put $k=\lfloor(v-1)/19\rfloor$. Lean checks that clearance on the
+whole strip is equivalent to $v\le134$ and $9v\le8(19k+18)$.
+The phase starts at least $1/19$ above $k$. The inequality keeps its right
+endpoint at least $1/19$ below $k+1$. Conversely a phase clearing the whole
+strip cannot cross $k+1$, and its final clearance gives the upper bound.
+The set consists of $1$--$16$, $20$--$32$, $39$--$49$, $58$--$66$,
+$77$--$83$, $96$--$100$, $115$--$117$, and $134$.
+
+For fourth speed $18$ and $1018\le m<1368$, endpoint search generated
+one row for each start with the block and all 65 strip speeds together.
+Lean checked all 350 rows and the transfer to three selected extras.
+The completed fit is \texttt{full\_strip\_any\_fourth}.
+For example, with $m=1064$ and extras $39,58,77,18$, the search returns
+$1/342$. All four extras lie outside the earlier two ranges.
+
+\subsection{A shifted strip}
+The strip $[20/361,9/152]$ admits 104 certified speeds, including 39
+beyond the original set. For $0<v\le218$ let
+$k=\lfloor(20v-19)/361\rfloor$. If $9v\le8(19k+18)$, then $tv$ remains
+in the good part of lap $k$ throughout the new strip. For example,
+$19,38,57$ all qualify.
+
+The shifted assembly proves clearance for any three such extras and
+any positive fourth speed for all $m\ge3069$. The right endpoint
+and its phase budget are unchanged. The moderate fourth-speed
+rounding step uses $d\ge400$ to fit in the narrower strip. For
+$1\le d<400$, Lean checks that a good band of width at least $1/3069$
+is available in the strip. A separate endpoint fit checks the
+earlier start $m=1018$ with extras $19,38,57,17$ at time $1/323$.
+All four extras lie outside the original strip's 65-speed set.
+
+\subsection{Complete endpoint search for fixed inputs}
+For any nonempty list of positive integer speeds, any witness at radius
+$1/19$ picks one good lap band for each speed. The maximal left endpoint
+of those bands belongs to them all, including when their intersection is
+a single point. This endpoint has the form $(19k+1)/(19w)$ for one listed
+speed $w$. Integer speeds are periodic modulo one, so it is enough to
+test $0\le k<w$. Conversely, any such endpoint satisfying the modular
+inequalities is a witness. The Lean-checked fit
+\texttt{exact\_leaf\_endpoint\_search} specializes this criterion to
+the exact fourteen-speed block with four arbitrary positive integer extras.
+It gives a complete search per input, with at most $\sum_w w$ probes over
+the distinct speeds, and remains consistent with the absence of a uniform
+denominator cap over all inputs.
+
+The accompanying integer-arithmetic search found witnesses for 160 sampled
+tuples satisfying the reciprocal premise, including 80 with fewer than
+three extras at most 16. For example, the block beginning at 1018 with
+extras $1,20,37,100000$ has a Lean-checked witness at $77/380$. A proof of existence
+for every exact input remains open in this work.
+
+\section{Scope and related work}
+The modular example controls which premises appear at the boundary.
+The Lonely Runner case study shows how existing proofs can be reused and how
+a closed wiring graph can export a conditional theorem. Exact type-text matching
+misses some equivalent types, and the pairwise search can grow exponentially.
+Dependencies between separate port values require a richer interface.
+
+FormalGen \cite{formalgen} inspired the puzzle-piece analogy through its
+composition of formalized physical mechanisms. Here the focus is mathematical
+proof reuse, partial fits, and an evolving record of checked placements.
+
+\section*{Reproduction}
+From the LemmaPilot checkout, replay the shifted-strip assembly in a pinned
+Mathlib workspace with Lean 4.33.1:
+\begin{verbatim}
+python3 pilot.py pieces --catalog pieces/lonely-runner \
+  --lean-workspace /path/to/lean-workspace check shifted_fourth_assembly
+\end{verbatim}
+The observation receipts contain the generated Lean source and diagnostics.
+
+\begin{thebibliography}{2}
+\bibitem{formalgen}
+Lee Marom and Markus J. Buehler.
+FormalGen: Agentic formalization and verification of physical mechanisms for compositional design.
+\href{https://arxiv.org/abs/2611.41809}{arXiv:2611.41809}, 2026.
+\bibitem{lts}
+Left to Solve. Lonely runner conjecture, exact large-start reduction hypothesis.
+\href{https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture.R2.H3.R1.H1.R1.H4.R2.H2.R1.H2}{Problem and reduction record}, accessed December 9, 2026.
+\end{thebibliography}
+\end{document}
