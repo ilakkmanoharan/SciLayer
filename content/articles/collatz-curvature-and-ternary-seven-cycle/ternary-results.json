@@ -1,0 +1,84 @@
+{
+  "ceiling_4n_over_3": {
+    "limit": 1000000,
+    "explicit_transition_cap": 10000,
+    "capped_starts": [],
+    "cycles": [
+      {
+        "cycle": [
+          1,
+          2,
+          3
+        ],
+        "starts": 33210,
+        "starts_at_most_30000": 1076
+      },
+      {
+        "cycle": [
+          7,
+          10,
+          14,
+          19,
+          26,
+          35,
+          47,
+          63,
+          21
+        ],
+        "starts": 966790,
+        "starts_at_most_30000": 28924
+      }
+    ],
+    "short_cycle_search_depth": 12,
+    "cycles_up_to_depth": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        7,
+        10,
+        14,
+        19,
+        26,
+        35,
+        47,
+        63,
+        21
+      ]
+    ]
+  },
+  "seven_cycle_candidate": {
+    "limit": 1000000,
+    "explicit_transition_cap": 10000,
+    "capped_starts": [],
+    "cycles": [
+      {
+        "cycle": [
+          4,
+          8,
+          11,
+          15,
+          5,
+          7,
+          12
+        ],
+        "starts": 1000000,
+        "starts_at_most_30000": 30000
+      }
+    ],
+    "short_cycle_search_depth": 12,
+    "cycles_up_to_depth": [
+      [
+        4,
+        8,
+        11,
+        15,
+        5,
+        7,
+        12
+      ]
+    ]
+  }
+}

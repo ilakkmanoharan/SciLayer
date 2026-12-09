@@ -1,0 +1,60 @@
+{
+  "slug": "collatz-curvature-and-ternary-seven-cycle",
+  "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+  "abstract": "Can the geometry of a fractal explain why an integer map repeatedly returns to one loop? We measure the Euclidean curvature of a smooth graph interpolating the shortcut Collatz map and give a second interpolation with identical integer values and slopes whose curvature is zero at every integer. The parity tree has a separate, exact scale factor of 1/2 in the 2-adic metric. Integer simulations and explicit control maps distinguish these measurements from convergence. Reflection preserves the geometry of the full interpolated graph and the parity scaling, while placing an exact period-three cycle in the positive integers of the reflected rule. We then use a three-way refinement at scale 1/3 to design a ternary map and propose the **Ternary Seven-Cycle Conjecture**. Every tested start from 1 through 1,000,000 reached the seven-cycle 4,8,11,15,5,7,12. Exact enumeration of all residue words through length 12 found no other positive cycle in that period range. We prove the cycle, the scaling law, and arbitrarily long initial growth. Universal convergence remains open for both the classical Collatz map and the proposed ternary map.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-curvature-and-ternary-seven-cycle",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-09",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "fractal scaling",
+    "Euclidean curvature",
+    "generalized Collatz maps",
+    "integer dynamics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-09",
+      "summary": "Initial preprint with exact curvature formulas, arithmetic controls, and the ternary seven-cycle conjecture."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf"
+    },
+    {
+      "label": "Curvature and control-map simulation",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/measure_curve.py"
+    },
+    {
+      "label": "Ternary orbit and cycle enumeration",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/ternary_experiment.py"
+    },
+    {
+      "label": "Binary experiment results",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/binary-results.json"
+    },
+    {
+      "label": "Ternary experiment results",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/ternary-results.json"
+    }
+  ]
+}
