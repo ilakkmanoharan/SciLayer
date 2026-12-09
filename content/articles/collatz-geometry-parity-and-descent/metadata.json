@@ -1,0 +1,60 @@
+{
+  "slug": "collatz-geometry-parity-and-descent",
+  "title": "Collatz Geometry, Parity, and Descent",
+  "abstract": "This 31-page research preprint brings together the backward Collatz tree, a geometric rank criterion, growing-precision descent certificates, the exact Lean-verified minimum for fifteen aligned parity blocks, and partial results on the separate four-point parity-count target. It includes an archive of Left to Solve notes and an inventory of proofs and experiments. The Collatz conjecture remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-geometry-parity-and-descent",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-08",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "number theory",
+    "discrete dynamics",
+    "parity",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-08",
+      "summary": "Consolidates the Collatz manuscripts, partial results, and retained research notes."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Read the full paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf"
+    },
+    {
+      "label": "LemmaPilot research write-up",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#consolidated-paper"
+    },
+    {
+      "label": "Backward Collatz preprint and code",
+      "href": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent"
+    },
+    {
+      "label": "Four-block preprint and code",
+      "href": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
+    },
+    {
+      "label": "Collatz problem and public notes",
+      "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+    }
+  ]
+}

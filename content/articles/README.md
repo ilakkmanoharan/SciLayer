@@ -115,6 +115,7 @@ Nine-layer cognitive stack, in roadmap order.
 
 | Article | Slug |
 |---|---|
+| Collatz Geometry, Parity, and Descent | `collatz-geometry-parity-and-descent` |
 | The Backward Collatz Fractal and the Problem of Descent | `backward-collatz-fractal-descent` |
 | Three Dimensional Geometry and Collatz Descent | `three-dimensional-collatz-descent` |
 | A Research Note on Geometric Descent for Collatz | `collatz-geometric-descent-research-note` |
