@@ -1,0 +1,60 @@
+{
+  "slug": "seven-fractal-inspired-collatz-maps",
+  "title": "Seven Fractal-Inspired Collatz Maps",
+  "abstract": "We specify seven positive-integer maps inspired by the branch counts of self-similar fractals. Each map belongs to the relatively prime generalized Collatz family. For each rule we exhibit an exact cycle and conjecture that every positive starting integer eventually enters it. All seven million tested orbits, one million per rule, reached their respective cycles. An exhaustive check of 1,066,260 residue words rules out any other positive cycle of period at most six. We prove exact residue refinement and arbitrarily long initial growth for each rule and give a first-descent formulation of the universal-entry conjectures. A literature search found antecedents for the family and methods and no exact match for the seven coefficient sets in the sources examined.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/seven-fractal-inspired-collatz-maps",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-09",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "generalized Collatz maps",
+    "fractal scaling",
+    "integer dynamics",
+    "periodic orbits",
+    "exact computation"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-09",
+      "summary": "Initial preprint with exact rules and cycles, seven million orbit checks, and a prior-art comparison."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf"
+    },
+    {
+      "label": "Exact integer simulator",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/seven-fractal-inspired-collatz-maps/simulate.py"
+    },
+    {
+      "label": "Complete results (JSON)",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/seven-fractal-inspired-collatz-maps/results.json"
+    },
+    {
+      "label": "Original Ternary Seven-Cycle preprint",
+      "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
+    },
+    {
+      "label": "LemmaPilot write-up",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#seven-fractal-inspired-maps"
+    }
+  ]
+}

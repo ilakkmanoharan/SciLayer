@@ -1,0 +1,305 @@
+[
+  {
+    "name": "Sierpiński triangle",
+    "modulus": 3,
+    "multipliers": [
+      1,
+      4,
+      1
+    ],
+    "offsets": [
+      0,
+      8,
+      7
+    ],
+    "cycle": [
+      4,
+      8,
+      5
+    ],
+    "tested_through": 1000000,
+    "step_cap": 1000,
+    "max_entry_steps": 47,
+    "smallest_start_at_max": 610165,
+    "peak_through_entry": 20971512,
+    "smallest_start_at_peak": 885727,
+    "cycle_word_depth": 6,
+    "words_checked": 1092,
+    "positive_cycles_through_depth": [
+      [
+        4,
+        8,
+        5
+      ]
+    ],
+    "slope_product": 4,
+    "drift_threshold": 27
+  },
+  {
+    "name": "Koch curve",
+    "modulus": 4,
+    "multipliers": [
+      1,
+      1,
+      7,
+      5
+    ],
+    "offsets": [
+      0,
+      11,
+      2,
+      13
+    ],
+    "cycle": [
+      3,
+      7,
+      12
+    ],
+    "tested_through": 1000000,
+    "step_cap": 1000,
+    "max_entry_steps": 120,
+    "smallest_start_at_max": 912634,
+    "peak_through_entry": 3001562260,
+    "smallest_start_at_peak": 664095,
+    "cycle_word_depth": 6,
+    "words_checked": 5460,
+    "positive_cycles_through_depth": [
+      [
+        3,
+        7,
+        12
+      ]
+    ],
+    "slope_product": 35,
+    "drift_threshold": 256
+  },
+  {
+    "name": "Cantor dust",
+    "modulus": 4,
+    "multipliers": [
+      1,
+      1,
+      5,
+      5
+    ],
+    "offsets": [
+      0,
+      7,
+      14,
+      17
+    ],
+    "cycle": [
+      1,
+      2,
+      6,
+      11,
+      18,
+      26,
+      36,
+      9,
+      4
+    ],
+    "tested_through": 1000000,
+    "step_cap": 1000,
+    "max_entry_steps": 66,
+    "smallest_start_at_max": 633755,
+    "peak_through_entry": 34631233,
+    "smallest_start_at_peak": 974767,
+    "cycle_word_depth": 6,
+    "words_checked": 5460,
+    "positive_cycles_through_depth": [],
+    "slope_product": 25,
+    "drift_threshold": 256
+  },
+  {
+    "name": "Vicsek fractal",
+    "modulus": 5,
+    "multipliers": [
+      1,
+      7,
+      8,
+      9,
+      1
+    ],
+    "offsets": [
+      0,
+      23,
+      29,
+      13,
+      21
+    ],
+    "cycle": [
+      1,
+      6,
+      13,
+      26,
+      41,
+      62,
+      105,
+      21,
+      34,
+      11,
+      20,
+      4,
+      5
+    ],
+    "tested_through": 1000000,
+    "step_cap": 1000,
+    "max_entry_steps": 159,
+    "smallest_start_at_max": 982716,
+    "peak_through_entry": 15136643850474,
+    "smallest_start_at_peak": 787122,
+    "cycle_word_depth": 6,
+    "words_checked": 19530,
+    "positive_cycles_through_depth": [],
+    "slope_product": 504,
+    "drift_threshold": 3125
+  },
+  {
+    "name": "Hexaflake",
+    "modulus": 7,
+    "multipliers": [
+      1,
+      11,
+      1,
+      2,
+      8,
+      8,
+      5
+    ],
+    "offsets": [
+      0,
+      3,
+      40,
+      29,
+      52,
+      2,
+      33
+    ],
+    "cycle": [
+      1,
+      2,
+      6,
+      9,
+      7
+    ],
+    "tested_through": 1000000,
+    "step_cap": 1000,
+    "max_entry_steps": 64,
+    "smallest_start_at_max": 960453,
+    "peak_through_entry": 46516120,
+    "smallest_start_at_peak": 500179,
+    "cycle_word_depth": 6,
+    "words_checked": 137256,
+    "positive_cycles_through_depth": [
+      [
+        1,
+        2,
+        6,
+        9,
+        7
+      ]
+    ],
+    "slope_product": 7040,
+    "drift_threshold": 823543
+  },
+  {
+    "name": "Sierpiński carpet",
+    "modulus": 8,
+    "multipliers": [
+      1,
+      3,
+      1,
+      1,
+      11,
+      9,
+      5,
+      5
+    ],
+    "offsets": [
+      0,
+      53,
+      38,
+      53,
+      4,
+      3,
+      34,
+      5
+    ],
+    "cycle": [
+      1,
+      7,
+      5,
+      6,
+      8
+    ],
+    "tested_through": 1000000,
+    "step_cap": 1000,
+    "max_entry_steps": 39,
+    "smallest_start_at_max": 698204,
+    "peak_through_entry": 9075160,
+    "smallest_start_at_peak": 798164,
+    "cycle_word_depth": 6,
+    "words_checked": 299592,
+    "positive_cycles_through_depth": [
+      [
+        1,
+        7,
+        5,
+        6,
+        8
+      ]
+    ],
+    "slope_product": 7425,
+    "drift_threshold": 16777216
+  },
+  {
+    "name": "Three-of-four Cantor product",
+    "modulus": 9,
+    "multipliers": [
+      1,
+      2,
+      17,
+      2,
+      7,
+      10,
+      11,
+      16,
+      1
+    ],
+    "offsets": [
+      0,
+      25,
+      11,
+      48,
+      53,
+      13,
+      51,
+      14,
+      37
+    ],
+    "cycle": [
+      5,
+      7,
+      14,
+      17,
+      6,
+      13,
+      16,
+      30,
+      12,
+      8
+    ],
+    "tested_through": 1000000,
+    "step_cap": 1000,
+    "max_entry_steps": 75,
+    "smallest_start_at_max": 956383,
+    "peak_through_entry": 3815197509,
+    "smallest_start_at_peak": 739490,
+    "cycle_word_depth": 6,
+    "words_checked": 597870,
+    "positive_cycles_through_depth": [],
+    "slope_product": 837760,
+    "drift_threshold": 387420489
+  }
+]
