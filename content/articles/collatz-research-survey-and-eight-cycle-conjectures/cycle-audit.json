@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Ternary seven-cycle",
+    "period": 7,
+    "A": 1024,
+    "B": 4652,
+    "D": 2187
+  },
+  {
+    "name": "Sierpi\u0144ski triangle",
+    "period": 3,
+    "A": 4,
+    "B": 92,
+    "D": 27
+  },
+  {
+    "name": "Koch curve",
+    "period": 3,
+    "A": 25,
+    "B": 117,
+    "D": 64
+  },
+  {
+    "name": "Cantor dust",
+    "period": 9,
+    "A": 3125,
+    "B": 259019,
+    "D": 262144
+  },
+  {
+    "name": "Vicsek fractal",
+    "period": 13,
+    "A": 8470728,
+    "B": 1212232397,
+    "D": 1220703125
+  },
+  {
+    "name": "Hexaflake",
+    "period": 5,
+    "A": 55,
+    "B": 16752,
+    "D": 16807
+  },
+  {
+    "name": "Sierpi\u0144ski carpet",
+    "period": 5,
+    "A": 675,
+    "B": 32093,
+    "D": 32768
+  },
+  {
+    "name": "Three-of-four Cantor product",
+    "period": 10,
+    "A": 7884800,
+    "B": 17394498005,
+    "D": 3486784401
+  }
+]

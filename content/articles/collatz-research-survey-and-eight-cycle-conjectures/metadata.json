@@ -1,0 +1,61 @@
+{
+  "slug": "collatz-research-survey-and-eight-cycle-conjectures",
+  "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+  "abstract": "This survey records eight fractal-inspired integer cycle conjectures, their exact arithmetic rules, the observed cycles, and the eight Left to Solve proposals. It then synthesizes the author's Collatz work on continuous curvature, backward-tree geometry, finite parity certificates, a Lean-verified fifteen-block minimum, first-descent obstructions, and related parity-count problems. Each generalized rule sent all starts from 1 through 1,000,000 to its designated cycle in exact integer experiments. We give a common affine-return calculation for the eight cycles and a first-descent criterion for each conjecture. For classical Collatz, a surviving parity branch with bounded least eligible starts would supply a positive integer that never descends. Finite certificates, statistical drift, and geometric self-similarity leave that possibility unresolved.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-survey-and-eight-cycle-conjectures",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-09",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "generalized Collatz maps",
+    "parity trees",
+    "integer dynamics",
+    "Lean",
+    "first descent"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-09",
+      "summary": "Survey of eight cycle conjectures and the classical Collatz research record, with an exact affine-return audit."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf"
+    },
+    {
+      "label": "Exact cycle audit and results",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-survey-and-eight-cycle-conjectures"
+    },
+    {
+      "label": "Ternary Seven-Cycle preprint",
+      "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
+    },
+    {
+      "label": "Seven-map preprint",
+      "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
+    },
+    {
+      "label": "LemmaPilot research record",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#eight-cycle-survey"
+    }
+  ]
+}
