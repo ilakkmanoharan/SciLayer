@@ -129,6 +129,7 @@
       "description": "Research on the geometry and arithmetic of Collatz iteration.",
       "order": 11,
       "articles": [
+        "collatz-fractal-energy-first-descent",
         "collatz-geometry-parity-and-descent",
         "backward-collatz-fractal-descent",
         "three-dimensional-collatz-descent",

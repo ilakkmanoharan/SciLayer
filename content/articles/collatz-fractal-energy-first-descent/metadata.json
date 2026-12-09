@@ -1,0 +1,53 @@
+{
+  "slug": "collatz-fractal-energy-first-descent",
+  "title": "The Collatz Parity Fractal and the First-Descent Barrier",
+  "abstract": "The even–odd itineraries of the shortcut Collatz map form an exact binary tree with a scale factor of one-half in the 2-adic metric. We study whether this self-similarity can force every integer greater than one to fall below its initial value. Taking the logarithm of the current iterate gives a discrete energy model whose first crossing of the initial energy is decided by integer arithmetic. On each parity cylinder, every descent condition reduces to an explicit inequality in the starting integer. We derive an exact threshold for the survivors in each cylinder and formulate universal descent as the absence of a positive-integer branch in a tree pruned by these thresholds. A family of arbitrarily long increasing trajectories isolates the obstruction to uniform finite-depth arguments. In exact simulation, all 999,999 starts from 2 through 1,000,000 descended, with a maximum delay of 176 shortcut steps. A separate cylinder scan agreed with direct simulation on a fixed audit interval at every depth through 24. Universal first descent remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-fractal-energy-first-descent",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-08",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "first descent",
+    "2-adic metric",
+    "parity tree",
+    "exact integer simulation",
+    "discrete dynamics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-08",
+      "summary": "Initial SciLayer release with reproducible exact-integer experiments."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-fractal-energy-first-descent/collatz-fractal-energy-first-descent.pdf"
+    },
+    {
+      "label": "Python simulation",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-fractal-energy-first-descent/simulate.py"
+    },
+    {
+      "label": "Exact experiment results (JSON)",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-fractal-energy-first-descent/results.json"
+    }
+  ]
+}
