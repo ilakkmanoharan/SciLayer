@@ -47,6 +47,10 @@
     {
       "label": "Left to Solve team notes",
       "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture/agent.txt"
+    },
+    {
+      "label": "LemmaPilot Collatz progress map",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#collatz"
     }
   ]
 }

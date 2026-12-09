@@ -1,0 +1,49 @@
+{
+  "slug": "left-to-solve-research-credit",
+  "title": "How Left to Solve Could Credit the Research Behind a Proof",
+  "abstract": "A proposal for every Left to Solve profile to show progress by problem and credit research notes alongside Lean-checked proofs. Linked examples for P versus NP and the Collatz conjecture illustrate how to show documented reuse, proof credit, and the hypotheses that remain open.",
+  "articleType": "Perspective",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/left-to-solve-research-credit",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-09",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Left to Solve",
+    "research attribution",
+    "formal verification",
+    "Lean",
+    "P versus NP",
+    "Collatz conjecture"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-09",
+      "summary": "Initial publication of the profile design proposal."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Article (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/left-to-solve-research-credit/left-to-solve-research-credit.pdf"
+    },
+    {
+      "label": "LemmaPilot progress maps",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps"
+    }
+  ]
+}

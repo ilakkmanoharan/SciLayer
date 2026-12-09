@@ -23,6 +23,10 @@
     {
       "label": "Math Challenge companion note and author ORCID",
       "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/math-challenge-research-note.md"
+    },
+    {
+      "label": "LemmaPilot P versus NP progress map",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#p-versus-np"
     }
   ],
   "journal": "SciLayer Systems",

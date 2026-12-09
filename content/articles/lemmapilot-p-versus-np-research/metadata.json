@@ -27,6 +27,10 @@
     {
       "label": "Lean code and reproducibility",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/2"
+    },
+    {
+      "label": "LemmaPilot P versus NP progress map",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#p-versus-np"
     }
   ],
   "journal": "SciLayer Systems",
