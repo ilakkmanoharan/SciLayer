@@ -41,6 +41,10 @@
       "href": "https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf"
     },
     {
+      "label": "Zenodo archive and DOI",
+      "href": "https://doi.org/10.5281/zenodo.25027285"
+    },
+    {
       "label": "Simulator and exact results",
       "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps"
     },
