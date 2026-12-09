@@ -41,6 +41,10 @@
       "href": "https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf"
     },
     {
+      "label": "Zenodo archive and DOI",
+      "href": "https://doi.org/10.5281/zenodo.25014267"
+    },
+    {
       "label": "Curvature and control-map simulation",
       "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/measure_curve.py"
     },
