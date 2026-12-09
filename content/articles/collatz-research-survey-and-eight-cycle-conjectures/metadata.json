@@ -38,6 +38,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Zenodo DOI",
+      "href": "https://doi.org/10.5281/zenodo.25025763"
+    },
+    {
       "label": "Paper PDF",
       "href": "https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf"
     },
