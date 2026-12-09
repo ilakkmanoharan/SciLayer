@@ -41,6 +41,10 @@
       "href": "https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf"
     },
     {
+      "label": "Zenodo archive and DOI",
+      "href": "https://doi.org/10.5281/zenodo.25025064"
+    },
+    {
       "label": "Exact integer simulator",
       "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/seven-fractal-inspired-collatz-maps/simulate.py"
     },
