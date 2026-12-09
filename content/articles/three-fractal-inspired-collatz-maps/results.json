@@ -1,0 +1,155 @@
+[
+  {
+    "modulus": 6,
+    "multipliers": [
+      1,
+      4,
+      7,
+      2,
+      3,
+      7
+    ],
+    "quotient_offsets": [
+      0,
+      16,
+      5,
+      8,
+      3,
+      10
+    ],
+    "cycle": [
+      1,
+      16,
+      9,
+      10,
+      6
+    ],
+    "tested_through": 1000000,
+    "maximum_entry_time": 48,
+    "first_witness": 632822,
+    "accepted_words_lengths_1_to_4": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cycle_return_A_B_M": [
+      72,
+      7704,
+      7776
+    ]
+  },
+  {
+    "modulus": 7,
+    "multipliers": [
+      1,
+      2,
+      2,
+      1,
+      10,
+      5,
+      13
+    ],
+    "quotient_offsets": [
+      0,
+      15,
+      15,
+      14,
+      19,
+      12,
+      1
+    ],
+    "cycle": [
+      2,
+      15,
+      19,
+      22,
+      21,
+      3,
+      14
+    ],
+    "tested_through": 1000000,
+    "maximum_entry_time": 50,
+    "first_witness": 381128,
+    "accepted_words_lengths_1_to_4": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cycle_return_A_B_M": [
+      40,
+      1647006,
+      823543
+    ]
+  },
+  {
+    "modulus": 20,
+    "multipliers": [
+      1,
+      9,
+      31,
+      13,
+      32,
+      39,
+      6,
+      13,
+      7,
+      23,
+      1,
+      6,
+      16,
+      7,
+      39,
+      15,
+      3,
+      8,
+      7,
+      15
+    ],
+    "quotient_offsets": [
+      0,
+      18,
+      14,
+      8,
+      26,
+      33,
+      54,
+      53,
+      43,
+      10,
+      52,
+      13,
+      6,
+      58,
+      8,
+      46,
+      48,
+      37,
+      25,
+      21
+    ],
+    "cycle": [
+      46,
+      66,
+      72,
+      54,
+      86,
+      78
+    ],
+    "tested_through": 1000000,
+    "maximum_entry_time": 60,
+    "first_witness": 829163,
+    "accepted_words_lengths_1_to_4": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cycle_return_A_B_M": [
+      943488,
+      2900599552,
+      64000000
+    ]
+  }
+]

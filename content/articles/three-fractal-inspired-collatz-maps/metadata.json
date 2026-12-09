@@ -1,0 +1,52 @@
+{
+  "slug": "three-fractal-inspired-collatz-maps",
+  "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+  "abstract": "We propose three universal-entry conjectures for positive-integer maps with moduli 6, 7, and 20. The branch counts come from the pentaflake, Gosper curve, and Menger sponge. We give the exact rules and certify cycles of periods five, seven, and six. Direct integer simulation sends each of the first one million starts per map into its designated cycle. Enumeration of 172,774 residue words excludes all positive cycles of periods one through four. Each map admits arbitrarily long initial runs of strict growth. A targeted prior-art search located the established class and methods but no exact match for these three rules.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-09",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "generalized Collatz maps",
+    "fractal scaling",
+    "integer dynamics",
+    "periodic orbits",
+    "exact computation"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-09",
+      "summary": "Initial preprint with three exact cycle rules, three million orbit checks, and short-cycle exclusion."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf"
+    },
+    {
+      "label": "Simulator and exact results",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps"
+    },
+    {
+      "label": "LemmaPilot write-up",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#three-fractal-inspired-maps"
+    }
+  ]
+}
