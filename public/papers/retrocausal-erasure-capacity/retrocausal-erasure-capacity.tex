@@ -1,0 +1,187 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[cmex10]{amsmath}\usepackage{amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareMathSizes{10.95}{10.95}{7}{7}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\E}{\mathcal E}
+\title{A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise}
+\author{Ilakkuvaselvi Manoharan\\\normalsize\href{mailto:ilakkmanoharan@gmail.com}{ilakkmanoharan@gmail.com}}
+\date{December 9, 2026}
+\makeatletter
+\g@addto@macro\@author{\\\small Independent Researcher, Naperville, Illinois, USA\\\small \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\makeatother
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We consider the normalized postselected closed-timelike-curve model with equal budgets for two memoryless qubit erasure channels. The hypothetical backward link erases with probability $1/2$, and the ordinary forward link erases with probability $q$. We prove that the retrocausal quantum capacity is positive exactly when $q<1$. For $q<1$, we achieve a rate of at least $(1-q)/(2+4(1-q))$ qubits per backward use. The forward link distributes Bell pairs, and the backward link conveys pair labels and teleportation corrections through a classical erasure code. A subset codebook improves this rate by reducing the number of bits needed to identify surviving Bell pairs. For example, at $q=1/2$ the achievable rate increases from $0.125$ to approximately $0.15936$. An explicit evaluation of the Bell projection shows that loop normalization preserves the erasure probabilities for both protocols.
+\end{abstract}
+
+\section{Terrestrial thought experiment}
+
+Consider two stations on Earth whose surface separation is approximately $13{,}000\,\mathrm{km}$. The receiving station acts at time $t_0$, and the transmitting station acts at $t_1=t_0+604{,}800\,\mathrm{s}$ in a common time coordinate. The early station can send a quantum register to the late station during the intervening week. We ask how much quantum information the early station could recover if the late station also had access to a hypothetical channel directed from $t_1$ to $t_0$. The separation and interval specify the order and setting of the operations. Noise enters the model through erasure probabilities.
+
+With ordinary forward-causal dynamics, the early station's record has zero mutual information with a bit independently chosen at the late station. Indeed, if $\sigma_y$ is the subnormalized state for an early record $y$ just before the later choice, and $\mathcal T_x$ is the trace-preserving operation selected by that choice, then $P(y\mid x)=\Tr[\mathcal T_x(\sigma_y)]=\Tr(\sigma_y)$. This argument includes prior entanglement. The capacity considered below is conditional on the backward channel postulated by the model.
+
+Ji, Lloyd, and Wilde characterize retrocausal capacity in a normalized postselected closed-timelike-curve (P-CTC) model with noiseless forward assistance and pose the noisy-memory tradeoff in Eq.~(13) of Ref.~\cite{ji}. The present result treats flagged erasures and equal channel-use budgets. Bennett, DiVincenzo, and Smolin use surviving Bell pairs and teleportation in their analysis of the erasure channel with two-way classical assistance~\cite{erasure}. Here the classical coordination must fit within the backward channel budget, and its reliability must be checked under the normalized loop rule.
+
+\section{Channel model}
+
+For a qubit input define
+\[
+\E_p(X)=(1-p)X\oplus p\Tr(X)|e\rangle\langle e|,
+\]
+with the erasure flag orthogonal to the intact qubit space. For blocklength $n$, let $\mathcal N=\E_{1/2}^{\otimes n}$ map $A$ to $B$ in the backward direction, and $\mathcal L=\E_q^{\otimes n}$ map $C$ to $D$ in the forward direction. Erasures are independent across uses and links before loop normalization. The stations have local ancillas and the two specified links. They have no additional communication or preshared entanglement. Unused forward inputs may be filled with fixed states and their outputs discarded.
+
+The early decoder maps $B$ to $\widehat M C$. The late encoder maps $MD$ to $A$. To evaluate the protocol, prepare a normalized Bell state $\Phi_{A_0A'}$ with $A_0\cong A'\cong A$, apply $\mathcal N$ to $A_0$, and apply the decoder, forward link, and encoder in that order. Project $AA'$ onto $\Phi_{AA'}$, trace out those systems, and divide by the trace of the resulting operator~\cite[Supplemental Eqs.~(S13), (S33)]{ji}. An arbitrary reference system $R$ accompanies the input. Define $Q_{1/2,q}(1)$ as the supremum of asymptotic rates $k/n$ at which a $k$-qubit message can be recovered with vanishing worst-case infidelity, tested on pure states of $RM$ against the corresponding ideal state of $R\widehat M$.
+
+\section{Positivity threshold}
+
+\begin{theorem}
+For $0\le q<1$,
+\[
+Q_{1/2,q}(1)\ge\frac{1-q}{2+4(1-q)} >0.
+\]
+At $q=1$, $Q_{1/2,1}(1)=0$.
+\end{theorem}
+
+\begin{proof}
+Set $s=1-q>0$. Choose $0<\beta<s$ and $0<\alpha<1/[2(1+2\beta)]$. Put $m=\lfloor\alpha n\rfloor$ and $k=\lfloor\beta m\rfloor$. It suffices to consider $n$ large enough that $k\ge1$.
+
+\paragraph{Encoding and decoding.}
+The early station prepares $m$ Bell pairs. It retains one half of each pair in $K$ and sends the other halves through $m$ forward input slots. This preparation is independent of $B$. The late station reads the erasure flags. If at least $k$ pairs survive, it selects the first $k$ intact slots in a common ordering and performs the Bell measurements for standard teleportation of the message~\cite{teleport}. The classical payload consists of an $m$-bit mask identifying the selected slots and $2k$ bits of Bell outcomes. If fewer than $k$ pairs survive, the late station sends an all-zero payload reserved for failure. The payload is encoded into $n$ bits and the corresponding computational-basis states are sent through the backward channel. On successful classical decoding, the early station extracts the indicated halves from $K$ in the prescribed order and applies the Pauli corrections. For an erasure decoding failure or a failure payload, it outputs a fixed state of the correct dimension. The local operations include every branch.
+
+\paragraph{Loop normalization.}
+Combine the preparation, forward link, and late encoding into a trace-preserving map $\mathcal F_{M\to AK}$. Combine the early classical decoding and correction into a trace-preserving map $\mathcal G_{BK\to\widehat M}$. The early decoder can prepare the pairs and apply $\mathcal G$ locally while leaving the forward halves untouched by $\mathcal G$. Thus in the Bell-projection calculation, $\mathcal G$ commutes with the late encoding and with the closing projection, since it acts on separate systems. Write $\sigma_{RAK}=(\id_R\otimes\mathcal F)(\rho_{RM})$. With $d_A=\dim A$ and a common basis for all three copies of $A$,
+\begin{equation}
+\Tr_{AA'}\!\left[(\Phi_{AA'}\otimes I_{RA_0K})
+ (\sigma_{RAK}\otimes\Phi_{A_0A'})\right]
+ =d_A^{-2}\sigma_{RA_0K}.
+\label{eq:contraction}
+\end{equation}
+For example, on a matrix unit $|i\rangle\langle j|_A$ the partial trace on the left gives $d_A^{-2}|i\rangle\langle j|_{A_0}$, and linearity gives Eq.~\eqref{eq:contraction} with the reference and retained registers present. The channel $\mathcal N$ can be evaluated after this contraction because it acts on $A_0$ and the projection acts on $AA'$. The unnormalized output is therefore
+\[
+d_A^{-2}\bigl(\id_R\otimes[\mathcal G\circ
+       (\mathcal N\otimes\id_K)\circ\mathcal F]\bigr)(\rho_{RM}),
+\]
+where the $A$ output of $\mathcal F$ is identified with $A_0$ at the input to $\mathcal N$. Its trace is $d_A^{-2}$ on every normalized input. The calculation also applies with either link decomposed into erasure-pattern subchannels. Hence the normalized map is precisely the indicated channel composition, and the usual erasure probabilities apply to it.
+
+\paragraph{Reliability and rate.}
+The number of forward survivors is binomial with parameters $(m,s)$, so the probability of fewer than $k$ survivors tends to zero. On basis states the backward channel is a binary erasure channel with survival probability $1/2$. The payload length $b=m+2k$ satisfies $b/n\to\alpha(1+2\beta)<1/2$. For an $n\times b$ binary matrix chosen with independent uniform entries, conditional on any set of $u$ surviving rows, the probability that these rows lack full column rank is at most $(2^b-1)2^{-u}$. This follows by summing over nonzero binary vectors in their nullspace. Choose $\gamma$ strictly between $\alpha(1+2\beta)$ and $1/2$. The probability that $u<\gamma n$ tends to zero, while the rank bound tends to zero uniformly on $u\ge\gamma n$. Averaging over matrices gives a deterministic code with rank-failure probability $\epsilon_n\to0$. Whenever the surviving rows have full rank, every payload is decoded exactly.
+
+When both links meet these success conditions, teleportation implements the identity even for inputs entangled with $R$. The worst-case infidelity is therefore at most $\Pr[\operatorname{Bin}(m,s)<k]+\epsilon_n$, which tends to zero. The rate tends to $\alpha\beta$. Taking the supremum over $\alpha$ and then letting $\beta\uparrow s$ gives $s/[2(1+2s)]$.
+
+\paragraph{Completely erased forward link.}
+At $q=1$, $\mathcal L$ discards $C$ and prepares a fixed flag state on $D$. For any strategy in the stated model, the encoder therefore reduces to an ordinary channel from $M$ to $A$. The early decoder reduces to a channel from $B$ to $\widehat M$ by tracing out $C$. Equation~\eqref{eq:contraction}, now without $K$, reduces the normalized loop to the composition of those two channels with $\mathcal N$. Conversely, any ordinary code for $\mathcal N$ is available by ignoring the forward link. Its unassisted capacity per use is $\max\{0,1-2p\}$ for erasure probability $p$~\cite{erasure}, giving zero at $p=1/2$.
+\end{proof}
+
+\section{A stronger achievable rate}
+
+Write $s=1-q$ and use all $n$ forward slots for Bell pairs. Let $h_2$ denote binary entropy in bits, including its continuous values at 0 and 1. For $s>0$, define
+\[
+g_s(r)=h_2(r)-s h_2(r/s),\qquad 0\le r\le s.
+\]
+
+\begin{theorem}
+For $0<s\le1$,
+\[
+Q_{1/2,1-s}(1)\ge
+\sup\bigl\{r\in[0,s):\ 2r+g_s(r)<\tfrac12\bigr\}.
+\]
+\end{theorem}
+
+\begin{proof}
+Fix $0<r<s$ with $2r+g_s(r)<1/2$ and put $k=\lfloor rn\rfloor$. Choose $\eta$ with $g_s(r)<\eta<1/2-2r$. The stations fix a list of $L=\lceil2^{n\eta}\rceil$ subsets of $[n]$, each of size $k$. If the set $S$ of surviving forward slots contains a listed subset, the late station teleports through the first such subset and sends its index together with the $2k$ Bell outcome bits. Reserve index zero to signal failure. The total payload length is $\lceil\log_2(L+1)\rceil+2k$, which is below the backward classical erasure capacity times $n$ by a linear margin.
+
+To construct the list, draw its subsets independently and uniformly from the $k$-subsets of $[n]$. Conditional on a survivor set of size $j\ge k$, one draw is contained in that set with probability
+\[
+a_{n,j}=\frac{\binom{j}{k}}{\binom{n}{k}}.
+\]
+Choose $s'$ strictly between $r$ and $s$ and sufficiently close to $s$ that $g_{s'}(r)<\eta$. With probability tending to one, $j\ge j_0=\lfloor s'n\rfloor$. On this event $a_{n,j}\ge a_{n,j_0}$, and Stirling's formula gives $a_{n,j_0}=2^{-n(g_{s'}(r)+o(1))}$. The probability that the list misses the entire survivor set, averaged over the lists, is thus at most
+\[
+\Pr[|S|<j_0]+\exp(-L a_{n,j_0})\longrightarrow0.
+\]
+There is a deterministic list with failure probability tending to zero. The stations may fix it in the code description.
+
+Use the classical erasure code from the first proof to send the payload, now with the list index in place of the mask. The early station's pair preparation still does not depend on $B$, so Eq.~\eqref{eq:contraction} again gives the ordinary composition after normalization. The sum of the list failure probability and the classical decoding failure probability bounds the worst-case infidelity. The rate tends to $r$.
+\end{proof}
+
+The list exponent is also necessary within this fixed-list selection scheme. Conditional on $|S|=j$, the survivor set is uniform over the $j$-subsets. A union bound gives success probability at most $L a_{n,j}$. If $s<1$ and $(\log_2 L)/n$ stays below $g_s(r)$ by a positive margin, choose $s''>s$ sufficiently close to $s$ that the margin persists for $g_{s''}(r)$. With high probability $j\le\lceil s''n\rceil$, where $L a_{n,j}$ tends uniformly to zero. At $s=1$, a single subset suffices. This argument concerns the classical description of a fixed-size surviving subset.
+
+At $s=1$, the bound gives $1/4$. At $s=1/2$, solving $2r+g_s(r)=1/2$ gives approximately $0.15936$. When $2s+h_2(s)\le1/2$, taking $r$ up to $s$ gives the lower bound $s$.
+
+\section{An upper bound from noiseless forward assistance}
+
+Replacing the forward erasure channel with unrestricted noiseless forward memory can only enlarge the set of protocols. In that model the stations can simulate the forward erasures locally and obtain exactly the original loop map. Ji, Lloyd, and Wilde's quantum capacity formula and their erasure-channel evaluations~\cite[Eq.~(12) and supplemental Eqs.~(S215)--(S216)]{ji} therefore give
+\[
+Q_{1/2,q}(1)\le
+\tfrac12\bigl(I_{\max}(\mathcal E_{1/2})+I_{\mathrm{doe}}^\infty(\mathcal E_{1/2})\bigr)
+=\tfrac12\log_2 5.
+\]
+Here $I_{\max}=\log_2(5/2)$ and $I_{\mathrm{doe}}^\infty=1$. This upper bound permits feedback strategies in which the forward register depends on $B$. Those strategies need not have the input-independent Bell-projection weight used in the two constructions above.
+
+\section{Feedback and the converse}
+
+On a maximally entangled test of rank $K=2^k$, let $W_{U,V}$ be the trace and $T_{U,V}$ the target overlap of the branch output multiplied by $d_A^2$. The sets $U,V$ are the surviving forward and backward slots. The final fidelity is $F=\mathbb E T_{U,V}/\mathbb E W_{U,V}$, with expectation taken over unconditioned erasure patterns.
+
+If either link is completely erased, the loop opens and Eq.~\eqref{eq:contraction} gives $W_{U,V}=1$. Thus $\mathbb E W_{U,V}\ge c_n=2^{-n}+q^n-2^{-n}q^n$. On $v=|V|$ surviving backward qubits, the identity channel is dominated in completely positive order by $4^v$ times the maximally mixed replacement channel. Indeed, the normalized Choi projector is bounded by the identity. Replacement with the same flags opens the loop and leaves a constant output with overlap $K^{-2}$. Positivity of the Bell contraction gives $T_{U,V}\le4^v/K^2$, so $\mathbb E T_{U,V}\le(5/2)^n/K^2$. In particular,
+\[
+Q_{1/2,q}(1)\le\tfrac12\log_2\frac{5/2}{\max(q,1/2)}.
+\]
+
+Applying the same comparison to $u=|U|$ forward survivors costs $4^u$ and leaves an ordinary code through the backward branch. Its fidelity is at most $\min(1,4^v/K^2)$. Consequently, for $0<t\le2$,
+\[
+\mathbb E T_{U,V}\le(4-3q)^n\mathbb E\min(1,2^{2(v-k)})
+\le (4-3q)^n\left(\tfrac{1+2^t}{2}\right)^n 2^{-tk}.
+\]
+Dividing by $c_n$ gives a second rate bound,
+\[
+Q_{1/2,q}(1)\le\inf_{0<t\le2}
+\frac{\log_2[(4-3q)/\max(q,1/2)]+\log_2[(1+2^t)/2]}{t}.
+\]
+At $q=0.99$, taking $t=0.8$ gives approximately $0.6400$, improving the first bound $0.6682$.
+
+\paragraph{Joint branch constraint.}
+For fixed Kraus indices, expanding the surviving wires across the station cut expresses each output vector as a sum of at most $2^{u+v}$ product vectors across $R:\widehat M$. Cauchy--Schwarz then bounds its squared overlap with the normalized Bell vector by $\min(1,2^{u+v}/K)$ times its squared norm. Summation gives
+\[
+T_{U,V}\le\min(1,2^{u+v-k})W_{U,V}.
+\]
+At $q=1/2$, the factor $4^v$ tilts the backward binomial to survival parameter $4/5$, leaving the forward parameter at $1/2$. Thus the dominant window in the numerator estimate has $(u+v)/n$ near $1.3$, above $\tfrac12\log_2 5$. In this window the rank constraint allows $T_{U,V}=W_{U,V}$. In fact, for $1<k/n<\tfrac12\log_2 5$ fixed away from the endpoints, the scalar relaxation can assign $T=W=4^v/K^2$ in a small fixed window around those counts, use $W=1$ with $T=K^{-2}$ when either link is entirely erased, and set the remaining weights to zero. The normalized overlap then tends to one. This is a feasibility test for the scalar constraints.
+
+\paragraph{Shared encoders and decoders.}
+With flags fixed, write the unnormalized Choi matrices of the encoder and decoder as $P_U$ on $M C_U A_{[n]}$ and $D_V$ on $\widehat M C_{[n]} A_V$. Their output partial traces are $I_{M C_U}$ and $I_{A_V}$, respectively. Set $P_{U,V}=\Tr_{A_{V^c}}P_U$ and $D_{U,V}=\Tr_{C_{U^c}}D_V$. For fixed $U$, encoder marginals for different $V$ agree on their intersections and have the same positive extension $P_U$. For fixed $V$, decoder marginals for different $U$ have the corresponding property. Expanding the Bell contraction in the wire bases gives
+\begin{align*}
+K^2 T_{U,V}&=\Tr[P_{U,V}D_{U,V}^{\top}],\\
+K W_{U,V}&=\Tr[(\Tr_M P_{U,V})(\Tr_{\widehat M}D_{U,V})^{\top}].
+\end{align*}
+In the first line, identify $M$ and $\widehat M$. The target projects these indices together, whereas the trace sums them independently. The transpose is taken in the chosen wire bases.
+
+The separate extrema at $q=1/2$ are attainable under these shared-extension constraints. For $k\ge n$, sending the first $n$ message qubits and filling missing outputs with a fixed state gives $T_{U,V}=4^{v-k}$ and $W_{U,V}=1$. To attain the denominator floor, the early station reads a bit from the first surviving backward slot and broadcasts copies forward. The late station reads the first surviving forward slot and broadcasts the opposite bit backward. Each station uses a fixed bit if its incoming link is entirely erased. If both links have survivors, the closed diagonal contraction would require a bit equal to its own complement, so $W_{U,V}=0$. If either is completely erased, $W_{U,V}=1$. These protocols attain the separate extrema but give no simultaneous extremum.
+
+\section{Scope}
+
+The positive rate comes from flagged entanglement distribution on the forward link and classical transmission on the backward link. The protocol uses the backward link only on computational-basis states even though its output message is quantum. The bound gives an achievable rate and establishes the positivity threshold. The exact capacity at $q=1/2$ remains open here. The current interval is approximately $[0.15936,1.16096]$ qubits per backward use. A sharper converse must control the ratio for a common protocol, and the shared Choi constraints give a finite-block formulation of that task. Codex assisted with developing and checking the arguments and preparing the manuscript. The model assumes the backward link, so the theorem makes no prediction of early reception using ordinary terrestrial radio or quantum equipment.
+
+\begin{thebibliography}{9}
+\bibitem{ji}
+K. Ji, S. Lloyd, and M. M. Wilde,
+Retrocausal capacity of a quantum channel: Communicating through noisy closed timelike curves,
+Phys. Rev. Lett. \textbf{136}, 230801 (2026),
+\href{https://doi.org/10.1103/znyd-npk5}{doi:10.1103/znyd-npk5}.
+\href{https://arxiv.org/html/2509.08965v3}{Extended version and supplemental material}.
+\bibitem{erasure}
+C. H. Bennett, D. P. DiVincenzo, and J. A. Smolin,
+Capacities of quantum erasure channels,
+Phys. Rev. Lett. \textbf{78}, 3217--3220 (1997),
+\href{https://doi.org/10.1103/PhysRevLett.78.3217}{doi:10.1103/PhysRevLett.78.3217}.
+\bibitem{teleport}
+C. H. Bennett, G. Brassard, C. Cr\'epeau, R. Jozsa, A. Peres, and W. K. Wootters,
+Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels,
+Phys. Rev. Lett. \textbf{70}, 1895--1899 (1993),
+\href{https://doi.org/10.1103/PhysRevLett.70.1895}{doi:10.1103/PhysRevLett.70.1895}.
+\end{thebibliography}
+\end{document}

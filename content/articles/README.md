@@ -120,6 +120,12 @@ Nine-layer cognitive stack, in roadmap order.
 | Three Dimensional Geometry and Collatz Descent | `three-dimensional-collatz-descent` |
 | A Research Note on Geometric Descent for Collatz | `collatz-geometric-descent-research-note` |
 
+## Quantum Information
+
+| Article | Slug |
+|---|---|
+| A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise | `retrocausal-erasure-capacity` |
+
 ## Adding a new article
 
 1. Create `content/articles/{slug}/metadata.json` and `manuscript.md`.

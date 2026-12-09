@@ -135,6 +135,15 @@
         "three-dimensional-collatz-descent",
         "collatz-geometric-descent-research-note"
       ]
+    },
+    {
+      "id": "quantum-information",
+      "title": "Quantum Information",
+      "description": "Channel coding and causal models.",
+      "order": 12,
+      "articles": [
+        "retrocausal-erasure-capacity"
+      ]
     }
   ]
 }
