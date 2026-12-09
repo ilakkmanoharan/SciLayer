@@ -6,7 +6,7 @@
   "version": 1,
   "status": "published_preprint",
   "license": "CC-BY-4.0",
-  "githubUrl": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/collatz-four-blocks",
+  "githubUrl": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/collatz-four-blocks",
   "journal": "SciLayer Systems",
   "publishedAt": "2026-12-07",
   "views": 0,
@@ -42,7 +42,7 @@
     },
     {
       "label": "LemmaPilot proof and reproduction files",
-      "href": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/collatz-four-blocks"
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/collatz-four-blocks"
     },
     {
       "label": "Left to Solve team notes",

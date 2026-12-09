@@ -21,5 +21,5 @@ A complete search for each fixed integer tuple uses candidate times \((19k+1)/(1
 
 The public research PR contains the Lean files, piece definitions, observation receipts, and paper source.
 
-- [LemmaPilot code and evidence](https://github.com/ilakkmanoharan/LemmaPilot/pull/4)
+- [LemmaPilot code and evidence](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/pieces/lonely-runner)
 - [Lonely Runner project write-up](https://ilakk-manoharan.vercel.app/projects/lemmapilot/lonely-runner#proof-pieces)

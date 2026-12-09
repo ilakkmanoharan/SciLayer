@@ -6,7 +6,7 @@
   "version": 1,
   "status": "published_preprint",
   "license": "CC-BY-4.0",
-  "githubUrl": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/oeis-a026225",
+  "githubUrl": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/oeis-a026225",
   "repositoryLinks": [
     {
       "label": "Paper (PDF)",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Lean archive: LemmaPilot A026225 (GitHub)",
-      "href": "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/oeis-a026225"
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/oeis-a026225"
     },
     {
       "label": "LemmaPilot project page",

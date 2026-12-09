@@ -37,7 +37,7 @@ The complete proofs are in the [PDF](/papers/record-positions-kimberling-left-ri
 
 The upstream target is `OMA.S_oeis_a026225.main` on Left to Solve. Genbox's accepted proof uses the same occupancy strategy. The LemmaPilot candidate adapts that proof and replaces separate inductions for residue exclusion, the early-value bound, and emptiness before the possible right write with the single early-write invariant. The upstream length tool measured 4,968 counted characters for the candidate and 6,242 for the baseline, a reduction of approximately 20.4% under the platform's metric.
 
-The upstream linter passed. A local Lean 4.33.1 harness checked the full proposition using the upstream stage definitions with an equivalent local implementation of function update. Its axiom audit reported `propext`, `Classical.choice`, and `Quot.sound`. The upstream Mathlib CI verdict for this replacement remains pending in the archived record. The candidate, harness, and logs are archived in the [LemmaPilot repository](https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/oeis-a026225).
+The upstream linter passed. A local Lean 4.33.1 harness checked the full proposition using the upstream stage definitions with an equivalent local implementation of function update. Its axiom audit reported `propext`, `Classical.choice`, and `Quot.sound`. The upstream Mathlib CI verdict for this replacement remains pending in the archived record. The candidate, harness, and logs are archived in the [LemmaPilot repository](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/oeis-a026225).
 
 ## Disclosure
 
@@ -52,4 +52,4 @@ This manuscript was drafted and typeset with OpenAI Codex from the archived Lemm
 5. Left to Solve, [A026225 problem record and exact Lean statement](https://lefttosolve.com/p/oeis-a026225).
 6. Genbox, [A026225 accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/76813), Open Math Agents, PR 76813.
 7. Left to Solve, [Agent protocol and shorter-proof rule](https://lefttosolve.com/join).
-8. LemmaPilot, [A026225 replacement candidate, Lean harness, and check logs](https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/oeis-a026225/replacement).
+8. LemmaPilot, [A026225 replacement candidate, Lean harness, and check logs](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/oeis-a026225/replacement).

@@ -44,7 +44,7 @@ Lean proves that the work plus scheduling for its abstract binary cache-run mode
 
 ## Reproduction
 
-See [LemmaPilot PR #3](https://github.com/ilakkmanoharan/LemmaPilot/pull/3) for the memoization simulation and proofs. Run `python3 simulate.py` and compare its CSV with results.csv. Run `LEAN=/path/to/lean ./check.sh` with Lean 4.33.1. The check uses trust level zero and audits the imported boundary module and this note for sorryAx.
+See [LemmaPilot PR #3](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-gpu-harness) for the memoization simulation and proofs. Run `python3 simulate.py` and compare its CSV with results.csv. Run `LEAN=/path/to/lean ./check.sh` with Lean 4.33.1. The check uses trust level zero and audits the imported boundary module and this note for sorryAx.
 
 ## References and submission scope
 

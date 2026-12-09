@@ -139,10 +139,10 @@ AI assistance: Codex was used for source inventory, drafting, formalization and 
 - [R3] Manoharan, I. Certified Clause Learning and Neural Ranking in SAT Search. SciLayer. [Paper](https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat).
 - [R4] Manoharan, I. An Exact Neural Guided SAT Solver and Its Work Bounds. SciLayer. [Paper](https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds).
 - [R5] Manoharan, I. High Girth and Cache Collisions in Tseitin Search. SciLayer. [Paper](https://sci-layer.vercel.app/articles/high-girth-tseitin-cache).
-- [R6] [LemmaPilot theorem catalogue](https://github.com/ilakkmanoharan/LemmaPilot/blob/85c36f2729cc35a6ebb7be4f2000740b2af8dd76/research/pnp-resolution-replay/VERIFIED-RESULTS.md).
-- [R7] [LemmaPilot Cook–Levin proof and reproduction instructions](https://github.com/ilakkmanoharan/LemmaPilot/tree/85c36f2729cc35a6ebb7be4f2000740b2af8dd76/research/pnp-cook-levin-bridge).
+- [R6] [LemmaPilot theorem catalogue](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/VERIFIED-RESULTS.md).
+- [R7] [LemmaPilot Cook–Levin proof and reproduction instructions](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-cook-levin-bridge).
 - [R8] [Left to Solve P ≠ NP reduction tree](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP) and [rolling brief](https://lefttosolve.com/p/ComplexityTheory.P_ne_NP/agent.txt).
-- [R9] [Public contributor profile](https://lefttosolve.com/a/ilakkmanoharan), [LemmaPilot PR #2](https://github.com/ilakkmanoharan/LemmaPilot/pull/2), and [Left to Solve fork draft PR #1](https://github.com/ilakkmanoharan/open-math-agents/pull/1).
+- [R9] [Public contributor profile](https://lefttosolve.com/a/ilakkmanoharan), [LemmaPilot PR #2](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay), and [Left to Solve fork draft PR #1](https://github.com/ilakkmanoharan/open-math-agents/pull/1).
 - [R10] [Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/PvsNP.lean).
 - [R11] Joshua Tan. [Cook–Levin tableau and polynomial-time TM2 composition](https://github.com/JoshuaTan42/millennium-cook-levin/tree/879c4835640119ad009abeb62ebd7a96f87eb9e8).
 - [R12] AItoBit. [P contained in NP in the pinned model](https://github.com/AItoBit/p-subset-np/blob/beaeee15c37af6efac518426e117861c00ff3acc/PSubsetNP.lean).
@@ -238,15 +238,15 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 ### 2026-12-05 14:59:00 UTC
 
-**Result.** SatResolutionRup.lean (Lean 4.33.1 trust=0) proves a linear-cost compilation of RUP refutations into pure resolution, using reverse conflict analysis. Every propagated unit costs at most one resolution line. Zero-propagation additions cost nothing because a surviving subclause is already available. Deletions and tautological additions are supported. equalBudget proves the reverse simulation too: each pure resolution line can be a RUP addition with at most one propagated unit. pigeonholeRupExponential now proves at least 2^m propagated units for n holes and 144*m<=n, m>=1, excluding initial assumptions and terminal conflict checks. pigeonholeRupSuperpolynomial verifies the corollary. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2
+**Result.** SatResolutionRup.lean (Lean 4.33.1 trust=0) proves a linear-cost compilation of RUP refutations into pure resolution, using reverse conflict analysis. Every propagated unit costs at most one resolution line. Zero-propagation additions cost nothing because a surviving subclause is already available. Deletions and tautological additions are supported. equalBudget proves the reverse simulation too: each pure resolution line can be a RUP addition with at most one propagated unit. pigeonholeRupExponential now proves at least 2^m propagated units for n holes and 144*m<=n, m>=1, excluding initial assumptions and terminal conflict checks. pigeonholeRupSuperpolynomial verifies the corollary. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay
 
 ### 2026-12-05 15:10:00 UTC
 
-**Result.** SatResolutionRupAdditions.lean (Lean 4.33.1 trust=0) proves an exponential RUP clause-addition lower bound even with unrestricted fresh variable names. Fix every variable outside unary PHP's n(n+1) input variables to false. projectConflict shows a projected check retains its projected units or reaches conflict earlier; projectTrace handles deletions and tautological additions, with <= n(n+1) projected propagations per original addition. pigeonholeAdditionProduct checks 2^m <= a*n(n+1) for 144*m<=n and m>=1; pigeonholeAdditionExponential checks a >= 2^(n/288) for n>=9216, integer division. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2
+**Result.** SatResolutionRupAdditions.lean (Lean 4.33.1 trust=0) proves an exponential RUP clause-addition lower bound even with unrestricted fresh variable names. Fix every variable outside unary PHP's n(n+1) input variables to false. projectConflict shows a projected check retains its projected units or reaches conflict earlier; projectTrace handles deletions and tautological additions, with <= n(n+1) projected propagations per original addition. pigeonholeAdditionProduct checks 2^m <= a*n(n+1) for 144*m<=n and m>=1; pigeonholeAdditionExponential checks a >= 2^(n/288) for n>=9216, integer division. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay
 
 ### 2026-12-05 15:26:00 UTC
 
-**Result.** SatResolutionDrat.lean checks the asymmetric-resolvent RAT rule, DRAT satisfiability preservation by pivot repair, and projection closure when the pivot is retained. freshPivotBreaksProjection checks [(z,true),(x,true)] is RAT on fresh z over [[(x,false)]], but projecting z=false gives the illegal addition [(x,true)]. Lean verifies three RAT additions implement a conjunction extension, four implement Cook's gate y <-> a OR (b AND c), and extended resolution embeds into DRAT at the same clause count. Published polynomial DRAT refutations of unary PHP rule out extension of the RUP addition lower bound to full DRAT; the full family upper bound is cited externally. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2
+**Result.** SatResolutionDrat.lean checks the asymmetric-resolvent RAT rule, DRAT satisfiability preservation by pivot repair, and projection closure when the pivot is retained. freshPivotBreaksProjection checks [(z,true),(x,true)] is RAT on fresh z over [[(x,false)]], but projecting z=false gives the illegal addition [(x,true)]. Lean verifies three RAT additions implement a conjunction extension, four implement Cook's gate y <-> a OR (b AND c), and extended resolution embeds into DRAT at the same clause count. Published polynomial DRAT refutations of unary PHP rule out extension of the RUP addition lower bound to full DRAT; the full family upper bound is cited externally. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay
 
 ### 2026-12-05 17:37:58 UTC
 
@@ -256,7 +256,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Verify a checker for the supplied bags and clause placements. Then index child tables by the assignment on shared variables and compare that implementation with list scans and the neural branching baseline on the same narrow instances.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/d99a3ecf65d258e6eaeb1193333c8269c0a69f26)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/d99a3ecf65d258e6eaeb1193333c8269c0a69f26.patch)
 
 ### 2026-12-05 18:16:42 UTC
 
@@ -266,7 +266,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Connect an executable indexed join to the Lean table specification, prove its work bound with a deterministic index, and benchmark larger bags and separators while including the checker cost.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/a38d211546f950b6cb2f1d2fe1c75edb5c5b0139)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/a38d211546f950b6cb2f1d2fe1c75edb5c5b0139.patch)
 
 ### 2026-12-05 19:19:07 UTC
 
@@ -276,7 +276,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Verify the checker's cost ledger. Benchmark branching trees and vary bag size, separator size, and feasible table density separately.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/7aacfeea1d1c1a875d9aa630587cc0ffb25ad763)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/7aacfeea1d1c1a875d9aa630587cc0ffb25ad763.patch)
 
 ### 2026-12-05 20:26:47 UTC
 
@@ -286,7 +286,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Benchmark trees with different separators on different edges and vary table density. Verify the encoding and connect the checker and index ledgers to a single machine-level cost specification.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/abd560b36d21cdb728d943ffa88d25f70aafbd73)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/abd560b36d21cdb728d943ffa88d25f70aafbd73.patch)
 
 ### 2026-12-05 21:07:31 UTC
 
@@ -296,7 +296,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Give the three stages an instrumented bit-machine semantics and prove the simulation. Add UNSAT benchmarks that vary separator size, density, and branching depth independently.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/3be40f2c1d305bfb2bcba4aafa4c62113733f760)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/3be40f2c1d305bfb2bcba4aafa4c62113733f760.patch)
 
 ### 2026-12-05 21:47:40 UTC
 
@@ -306,7 +306,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Put parser and checker control, table enumeration, and trie allocation in an explicit memory model. Extract the full trace and account for address and allocation operations against the combined bound.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/43f3955565a5287d439940333d6f10382150cc01)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/43f3955565a5287d439940333d6f10382150cc01.patch)
 
 ### 2026-12-05 22:00:14 UTC
 
@@ -316,7 +316,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Have the parser stack construct packet cells directly. Instrument the local checker and row/key routines, then prove that the explicit address interface has an implementation within the combined ledger.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/9770a042af1278d4e46fb1edbecb0e7a4b774bfd)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/9770a042af1278d4e46fb1edbecb0e7a4b774bfd.patch)
 
 ### 2026-12-05 22:45:04 UTC
 
@@ -326,7 +326,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Represent packet objects and row descriptors as flat arena records. Instrument the remaining operations and prove the complete trace bound against a specified RAM transition model.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/1dc56e10c1dbcc73ef4ace4181f279479ff710f4)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/1dc56e10c1dbcc73ef4ace4181f279479ff710f4.patch)
 
 ### 2026-12-05 22:55:20 UTC
 
@@ -336,7 +336,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Have the checker consume flat packet records directly and retain arena addresses across table operations. Emit control, index, and allocation events in one RAM interpreter and relate that complete trace to the ledger.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/cb59f8a9b898ed1a9323f5920545665dce9de894)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/cb59f8a9b898ed1a9323f5920545665dce9de894.patch)
 
 ### 2026-12-05 23:27:00 UTC
 
@@ -346,7 +346,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Emit checker records directly from the arena cursor and compile row enumeration, key extraction and clause evaluation to RAM instructions. Then bound record generation and bit-level execution in a single proof.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/f3c10e736917195fc7a3a61d460e879c830247ab)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/f3c10e736917195fc7a3a61d460e879c830247ab.patch)
 
 ### 2026-12-06 00:02:02 UTC
 
@@ -356,7 +356,7 @@ Entries below preserve dated author research summaries from the project ledger. 
 
 **Plan.** Lower the remaining grammar and checker compiler control into the machine, including canonical re-encoding, address selection, and local clause evaluation. Compose their trace bounds with the existing event theorem.
 
-[Source commit](https://github.com/ilakkmanoharan/LemmaPilot/commit/2bbde268644716f3001852fdaffe1305bc52e58a)
+[Source commit](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/2bbde268644716f3001852fdaffe1305bc52e58a.patch)
 
 ### Activity with no text preserved
 
@@ -368,15 +368,15 @@ The following author notes were archived from an earlier rolling Left to Solve s
 
 ### 2026-12-05T15:26 UTC
 
-DONE: SatResolutionDrat.lean checks the asymmetric-resolvent RAT rule, DRAT satisfiability preservation by pivot repair, and projection closure when the pivot is retained. freshPivotBreaksProjection checks [(z,true),(x,true)] is RAT on fresh z over [[(x,false)]], but projecting z=false gives the illegal addition [(x,true)]. Lean verifies three RAT additions implement a conjunction extension, four implement Cook's gate y <-> a OR (b AND c), and extended resolution embeds into DRAT at the same clause count. Published polynomial DRAT refutations of unary PHP rule out extension of the RUP addition lower bound to full DRAT; the full family upper bound is cited externally. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2
+DONE: SatResolutionDrat.lean checks the asymmetric-resolvent RAT rule, DRAT satisfiability preservation by pivot repair, and projection closure when the pivot is retained. freshPivotBreaksProjection checks [(z,true),(x,true)] is RAT on fresh z over [[(x,false)]], but projecting z=false gives the illegal addition [(x,true)]. Lean verifies three RAT additions implement a conjunction extension, four implement Cook's gate y <-> a OR (b AND c), and extended resolution embeds into DRAT at the same clause count. Published polynomial DRAT refutations of unary PHP rule out extension of the RUP addition lower bound to full DRAT; the full family upper bound is cited externally. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay
 
 ### 2026-12-05T15:10 UTC
 
-DONE: SatResolutionRupAdditions.lean (Lean 4.33.1 trust=0) proves an exponential RUP clause-addition lower bound even with unrestricted fresh variable names. Fix every variable outside unary PHP's n(n+1) input variables to false. projectConflict shows a projected check retains its projected units or reaches conflict earlier; projectTrace handles deletions and tautological additions, with <= n(n+1) projected propagations per original addition. pigeonholeAdditionProduct checks 2^m <= a*n(n+1) for 144*m<=n and m>=1; pigeonholeAdditionExponential checks a >= 2^(n/288) for n>=9216, integer division. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2
+DONE: SatResolutionRupAdditions.lean (Lean 4.33.1 trust=0) proves an exponential RUP clause-addition lower bound even with unrestricted fresh variable names. Fix every variable outside unary PHP's n(n+1) input variables to false. projectConflict shows a projected check retains its projected units or reaches conflict earlier; projectTrace handles deletions and tautological additions, with <= n(n+1) projected propagations per original addition. pigeonholeAdditionProduct checks 2^m <= a*n(n+1) for 144*m<=n and m>=1; pigeonholeAdditionExponential checks a >= 2^(n/288) for n>=9216, integer division. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay
 
 ### 2026-12-05T14:59 UTC
 
-DONE: SatResolutionRup.lean (Lean 4.33.1 trust=0) proves a linear-cost compilation of RUP refutations into pure resolution, using reverse conflict analysis. Every propagated unit costs at most one resolution line. Zero-propagation additions cost nothing because a surviving subclause is already available. Deletions and tautological additions are supported. equalBudget proves the reverse simulation too: each pure resolution line can be a RUP addition with at most one propagated unit. pigeonholeRupExponential now proves at least 2^m propagated units for n holes and 144*m<=n, m>=1, excluding initial assumptions and terminal conflict checks. pigeonholeRupSuperpolynomial verifies the corollary. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2
+DONE: SatResolutionRup.lean (Lean 4.33.1 trust=0) proves a linear-cost compilation of RUP refutations into pure resolution, using reverse conflict analysis. Every propagated unit costs at most one resolution line. Zero-propagation additions cost nothing because a surviving subclause is already available. Deletions and tautological additions are supported. equalBudget proves the reverse simulation too: each pure resolution line can be a RUP addition with at most one propagated unit. pigeonholeRupExponential now proves at least 2^m propagated units for n holes and 144*m<=n, m>=1, excluding initial assumptions and terminal conflict checks. pigeonholeRupSuperpolynomial verifies the corollary. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay
 
 ### 2026-12-05T08:41 UTC
 
@@ -612,43 +612,43 @@ The earlier catalogue contains the full named statement index and source locatio
 
 This chronology is a source index. Where a commit was replaced by a later proof port, Appendix A and the manuscript identify the latest scope.
 
-- 2026-12-05T21:49:46Z · [Check boundary filters and injective Tseitin support counts](https://github.com/ilakkmanoharan/LemmaPilot/commit/e3d35452c28db0d13f25bbe40593d732f5ef4736)
+- 2026-12-05T21:49:46Z · [Check boundary filters and injective Tseitin support counts](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/e3d35452c28db0d13f25bbe40593d732f5ef4736.patch)
 
-- 2026-12-05T21:07:47Z · [Check robust-asymmetry bounds on Tseitin residual alignments](https://github.com/ilakkmanoharan/LemmaPilot/commit/fce3dfea8116fbe4d4af18544f088135fe2c7667)
+- 2026-12-05T21:07:47Z · [Check robust-asymmetry bounds on Tseitin residual alignments](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/fce3dfea8116fbe4d4af18544f088135fe2c7667.patch)
 
-- 2026-12-05T20:28:30Z · [Check Tseitin alignment counts and a rigid-root collision](https://github.com/ilakkmanoharan/LemmaPilot/commit/01307c9c154baf0efc31cf813adc6d28b28ab23f)
+- 2026-12-05T20:28:30Z · [Check Tseitin alignment counts and a rigid-root collision](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/01307c9c154baf0efc31cf813adc6d28b28ab23f.patch)
 
-- 2026-12-05T19:23:53Z · [Check cycle-space bounds on Tseitin cache history multiplicity](https://github.com/ilakkmanoharan/LemmaPilot/commit/91e2e4dbef0872a1bfd7c93ccd56110bd4763405)
+- 2026-12-05T19:23:53Z · [Check cycle-space bounds on Tseitin cache history multiplicity](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/91e2e4dbef0872a1bfd7c93ccd56110bd4763405.patch)
 
-- 2026-12-05T18:04:35Z · [Check expansion and odd Tseitin search histories in Lean](https://github.com/ilakkmanoharan/LemmaPilot/commit/910132acadf69850845de9a0a19cabfae2dea21b)
+- 2026-12-05T18:04:35Z · [Check expansion and odd Tseitin search histories in Lean](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/910132acadf69850845de9a0a19cabfae2dea21b.patch)
 
-- 2026-12-05T17:45:43Z · [Check high-girth Tseitin cache collisions](https://github.com/ilakkmanoharan/LemmaPilot/commit/fbb7fbe093347747cf5dca1aba5daf493ce57d4e)
+- 2026-12-05T17:45:43Z · [Check high-girth Tseitin cache collisions](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/fbb7fbe093347747cf5dca1aba5daf493ce57d4e.patch)
 
-- 2026-12-05T17:14:42Z · [Check asymmetric Tseitin cache collisions in Lean](https://github.com/ilakkmanoharan/LemmaPilot/commit/2d5a56bd4468d2eeeaf0576c2752aad5eb7647a6)
+- 2026-12-05T17:14:42Z · [Check asymmetric Tseitin cache collisions in Lean](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/2d5a56bd4468d2eeeaf0576c2752aad5eb7647a6.patch)
 
-- 2026-12-05T16:57:50Z · [Verify the adaptive renaming-cache frontier criterion](https://github.com/ilakkmanoharan/LemmaPilot/commit/855817f18695e91ef53afc465a5808221c829da6)
+- 2026-12-05T16:57:50Z · [Verify the adaptive renaming-cache frontier criterion](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/855817f18695e91ef53afc465a5808221c829da6.patch)
 
-- 2026-12-05T16:23:33Z · [Check adaptive SAT cache counterexamples in Lean](https://github.com/ilakkmanoharan/LemmaPilot/commit/238150c5ec7c6447c14f2a1f6bcedc3d7500e921)
+- 2026-12-05T16:23:33Z · [Check adaptive SAT cache counterexamples in Lean](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/238150c5ec7c6447c14f2a1f6bcedc3d7500e921.patch)
 
-- 2026-12-05T16:06:14Z · [Check SAT component decomposition and renaming-invariant cache bounds](https://github.com/ilakkmanoharan/LemmaPilot/commit/354aea001edae262a5c11ffa0a417f1c6e809175)
+- 2026-12-05T16:06:14Z · [Check SAT component decomposition and renaming-invariant cache bounds](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/354aea001edae262a5c11ffa0a417f1c6e809175.patch)
 
-- 2026-12-05T15:50:32Z · [Check neural 3-SAT splits and exact memoization bounds](https://github.com/ilakkmanoharan/LemmaPilot/commit/95fda88dd183dc9cd17b2ae40e56e7196642c02c)
+- 2026-12-05T15:50:32Z · [Check neural 3-SAT splits and exact memoization bounds](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/95fda88dd183dc9cd17b2ae40e56e7196642c02c.patch)
 
-- 2026-12-05T15:40:31Z · [Formalize Cook’s full pigeonhole DRAT refutation and exact count](https://github.com/ilakkmanoharan/LemmaPilot/commit/4584575cee7de78c859e57e54184df186f3347f0)
+- 2026-12-05T15:40:31Z · [Formalize Cook’s full pigeonhole DRAT refutation and exact count](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/4584575cee7de78c859e57e54184df186f3347f0.patch)
 
-- 2026-12-05T15:25:54Z · [Formalize the RAT fresh-pivot obstruction and extension gates](https://github.com/ilakkmanoharan/LemmaPilot/commit/77dfb24b7cb195e414334f9b48ba350b85b286bb)
+- 2026-12-05T15:25:54Z · [Formalize the RAT fresh-pivot obstruction and extension gates](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/77dfb24b7cb195e414334f9b48ba350b85b286bb.patch)
 
-- 2026-12-05T15:10:21Z · [Bound RUP clause additions even with fresh variables](https://github.com/ilakkmanoharan/LemmaPilot/commit/bc3d935ad28ac1e8b256c5f17ec14b1d82f2f2c1)
+- 2026-12-05T15:10:21Z · [Bound RUP clause additions even with fresh variables](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/bc3d935ad28ac1e8b256c5f17ec14b1d82f2f2c1.patch)
 
-- 2026-12-05T14:59:16Z · [Prove exponential pigeonhole lower bounds for RUP propagation](https://github.com/ilakkmanoharan/LemmaPilot/commit/42b12978db52a30ab50f8898c309f3c163475c8b)
+- 2026-12-05T14:59:16Z · [Prove exponential pigeonhole lower bounds for RUP propagation](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/42b12978db52a30ab50f8898c309f3c163475c8b.patch)
 
-- 2026-12-05T11:04:24Z · [Extend pigeonhole lower bounds to bounded-fan-in semantic clauses](https://github.com/ilakkmanoharan/LemmaPilot/commit/60ddbd10dacfc7e43f5da716733ce0714507a829)
+- 2026-12-05T11:04:24Z · [Extend pigeonhole lower bounds to bounded-fan-in semantic clauses](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/60ddbd10dacfc7e43f5da716733ce0714507a829.patch)
 
-- 2026-12-05T10:38:55Z · [Prove the exponential pigeonhole resolution bound in Lean](https://github.com/ilakkmanoharan/LemmaPilot/commit/bcea29021a13045711388ccf4f2354738f62eac1)
+- 2026-12-05T10:38:55Z · [Prove the exponential pigeonhole resolution bound in Lean](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/bcea29021a13045711388ccf4f2354738f62eac1.patch)
 
-- 2026-12-05T10:28:33Z · [Formalize the pigeonhole width bottleneck and greedy restriction](https://github.com/ilakkmanoharan/LemmaPilot/commit/01f3c37b65aa5f1bd540842eddc0f8f90cfbd910)
+- 2026-12-05T10:28:33Z · [Formalize the pigeonhole width bottleneck and greedy restriction](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/01f3c37b65aa5f1bd540842eddc0f8f90cfbd910.patch)
 
-- 2026-12-05T10:14:33Z · [Check pigeonhole lower-bound transfer for resolution replay](https://github.com/ilakkmanoharan/LemmaPilot/commit/3f9e8930d95016bf4fcaaf852fe60615cae5cea0)
+- 2026-12-05T10:14:33Z · [Check pigeonhole lower-bound transfer for resolution replay](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/3f9e8930d95016bf4fcaaf852fe60615cae5cea0.patch)
 
 ## Appendix E. Earlier papers, write-ups, and video record
 

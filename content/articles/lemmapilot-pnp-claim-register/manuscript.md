@@ -61,8 +61,8 @@ For Tseitin cores, the conditional lower bound separates the number of surviving
 
 ## 3. Reproduction and related work
 
-- [Pinned LemmaPilot research tree](https://github.com/ilakkmanoharan/LemmaPilot/tree/976fa28bb0f7f5009b1f2be19f96544b46733d45/research) contains the Lean sources, simulation scripts, and result tables.
-- [LemmaPilot PR #3](https://github.com/ilakkmanoharan/LemmaPilot/pull/3) contains the GPU harness and the cache and Tseitin follow-ups. Run `LEAN=/path/to/lean ./check-work.sh` from `research/pnp-gpu-harness` using Lean 4.33.1. The finite census is reproduced by `python3 tseitin_loss_fixture.py` with NetworkX.
+- [Pinned LemmaPilot research tree](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research) contains the Lean sources, simulation scripts, and result tables.
+- [LemmaPilot PR #3](https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-gpu-harness) contains the GPU harness and the cache and Tseitin follow-ups. Run `LEAN=/path/to/lean ./check-work.sh` from `research/pnp-gpu-harness` using Lean 4.33.1. The finite census is reproduced by `python3 tseitin_loss_fixture.py` with NetworkX.
 - [LemmaPilot project write-up](https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#claim-register) presents the numbered claims in the project’s research dossier.
 - [Earlier LemmaPilot research synthesis](https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research) records the earlier experiments, companion Lean modules, and sources.
 - [ipt01titus’s scan research](https://github.com/ipt01titus/open-math-agents/blob/babd90419d508c1f5e3e24904a27a55030c3f793/research/PNPScanHeadTravel.md) informed the connected scan-order experiment. The earlier synthesis credits Joshua Tan’s tableau formalization and AItoBit’s P ⊆ NP proof.
