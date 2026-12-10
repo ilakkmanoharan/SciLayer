@@ -9,3 +9,5 @@ For the owner's authored research, use **Ilakkuvaselvi Manoharan** as the byline
 ## Owner-directed preprint publication
 
 For approved direct publications, add the manuscript and metadata under `content/articles/<slug>/` and place the PDF under `public/papers/<slug>/`. Commit to the SciLayer repository, deploy through the production Vercel project, and verify the public article and PDF. Record the item as a published preprint and reserve peer-review claims for documented review outcomes.
+
+Use this direct GitHub-to-Vercel workflow for the owner’s requested publications unless the owner explicitly requests the SciLayer submission portal. Use verified public article URLs in Lemma Pilot and announcements. Reuse active sign-ins or approved credential helpers and keep credentials out of project files.

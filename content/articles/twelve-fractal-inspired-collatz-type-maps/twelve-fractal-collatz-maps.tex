@@ -1,0 +1,226 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{pdftitle={Twelve Fractal-Inspired Collatz-Type Maps},pdfauthor={Ilakkuvaselvi Manoharan},colorlinks=true,urlcolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\title{Twelve Fractal-Inspired Collatz-Type Maps\\[3pt]\large Cycle-entry conjectures and exact computational checks}
+\author{Ilakkuvaselvi Manoharan\\
+\small Independent Researcher, Naperville, Illinois, USA\\
+\small ORCID \href{https://orcid.org/0009-0008-8073-5416}{0009-0008-8073-5416}}
+\date{9 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We specify twelve maps on the positive integers by affine rules on residue classes. For each map, all starts from 1 through $10^6$ enter its designated cycle. Exact enumeration of residue words excludes every competing positive cycle of least period at most six, regardless of the size of its members. Each map admits arbitrarily long strictly increasing initial segments. We state a universal cycle-entry conjecture for each map. Six have designated cycles containing 1 and therefore give equivalent universal hitting-1 conjectures. For the other six, any member of the designated cycle disproves universal hitting of 1.
+\end{abstract}
+\section{The maps and classical Collatz}
+The classical Collatz map sends an even integer $n$ to $n/2$ and an odd integer $n$ to $3n+1$. The conjecture asserts that for every positive integer $n$, some iterate of $n$ equals 1. The resulting cycle through 1 is $1\to4\to2\to1$. Lagarias~\cite{lagarias} surveys the classical problem and generalized $3x+1$ maps.
+
+For the maps studied here, write $n=mq+r$ with $0\le r<m$ and set
+\[
+T(mq+r)=a_rq+b_r,\qquad x_0=n,\qquad x_{j+1}=T(x_j).
+\]
+In this notation the classical map uses $m=2$, $a=(1,6)$ and $b=(0,4)$. Our twelve tables all have $a_0=1$, $b_0=0$, positive multipliers and positive offsets for $r>0$. These conditions keep every positive orbit in the positive integers.
+
+The recursive constructions motivated the selected moduli. The Cantor products use products of the two retained counts, and the two named Cantor sets use retained counts of 11 and 13. The coefficients were selected computationally, and their originality remains unverified. The preceding eight-map survey~\cite{earlier} is the starting point for this twelve-map treatment. Only the twelve maps with full coefficient tables are classified here. The two additional candidates mentioned in an earlier count cannot be classified from these data.
+
+\clearpage
+\section{Cycle entry and hitting 1}
+Let $S$ denote a designated cycle and let $\tau_S(n)$ be the first time $j\ge0$ such that $T^j(n)\in S$. Define $h_1(n)$ using target $\{1\}$ instead. Use $+\infty$ if a target is never reached. If $1\in S$ and the orbit enters $S$, then
+\[
+\tau_S(n)\le h_1(n)\le \tau_S(n)+|S|-1.
+\]
+Universal cycle entry and universal hitting of 1 are equivalent for these maps. For each cycle omitting 1, starting at any of its members traps the orbit in the cycle and gives $h_1(n)=+\infty$. Universal cycle entry remains a meaningful conjecture for that map.
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Designated cycle contains 1 & Designated cycle omits 1\\
+\midrule
+Terdragon & Sierpiński pentagon\\
+Hilbert curve & Sierpiński hexagon\\
+Minkowski sausage & Two-by-five Cantor product\\
+Three-by-four Cantor product & Four-by-five Cantor product\\
+Thirteen-of-fifteen Cantor set & Eleven-of-thirteen Cantor set\\
+Three-by-five Cantor product & Four-by-four Cantor product\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Finite orbit audit}
+The C++ program checks every designated cycle edge and iterates each start from 1 through $10^6$ until the first cycle entry. It counts entry at time zero for starts on the cycle. The run uses a cap of 700 steps and an overflow guard. The table gives the largest observed entry time and the smallest start attaining it, counting applications of the original rule.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Map & $m$ & Period & Max. entry time & First start\\
+\midrule
+Terdragon & 3 & 4 & 58 & 949,669\\
+Hilbert curve & 4 & 3 & 40 & 397,305\\
+Sierpiński pentagon & 5 & 3 & 52 & 706,836\\
+Sierpiński hexagon & 6 & 11 & 38 & 667,701\\
+Minkowski sausage & 8 & 8 & 29 & 433,703\\
+Two-by-five Cantor product & 10 & 3 & 38 & 865,378\\
+Three-by-four Cantor product & 12 & 8 & 25 & 860,116\\
+Four-by-five Cantor product & 20 & 5 & 44 & 756,435\\
+Eleven-of-thirteen Cantor set & 11 & 5 & 46 & 952,412\\
+Thirteen-of-fifteen Cantor set & 13 & 10 & 26 & 909,603\\
+Three-by-five Cantor product & 15 & 5 & 42 & 582,879\\
+Four-by-four Cantor product & 16 & 3 & 36 & 887,006\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\section{Twelve explicit conjectures}
+For each rule, the tuples are indexed by residues $0,\ldots,m-1$. The repeated terminal entry closes the displayed cycle.
+\subsection*{Conjecture 1. Terdragon}
+The rule uses \(m=3\).
+\begin{align*}
+a&=(1,4,3),\\
+b&=(0,6,3),\\
+&1\to 6\to 2\to 3\to 1.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. Equivalently, every positive orbit reaches 1. A coprime expanding branch has \(r=1\) and \(a_{1}=4\).
+\subsection*{Conjecture 2. Hilbert curve}
+The rule uses \(m=4\).
+\begin{align*}
+a&=(1,5,4,4),\\
+b&=(0,3,4,4),\\
+&1\to 3\to 4\to 1.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. Equivalently, every positive orbit reaches 1. A coprime expanding branch has \(r=1\) and \(a_{1}=5\).
+\subsection*{Conjecture 3. Sierpiński pentagon}
+The rule uses \(m=5\).
+\begin{align*}
+a&=(1,9,3,3,1),\\
+b&=(0,8,7,4,9),\\
+&2\to 7\to 10\to 2.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. The start \(2\) never reaches 1 because it lies on the displayed cycle. A coprime expanding branch has \(r=1\) and \(a_{1}=9\).
+\subsection*{Conjecture 4. Sierpiński hexagon}
+The rule uses \(m=6\).
+\begin{align*}
+a&=(1,4,2,11,1,6),\\
+b&=(0,8,9,4,6,1),\\
+&2\to 9\to 15\to 26\to 17\to 13\to 16\to 8\to 11\to 7\to 12\to 2.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. The start \(2\) never reaches 1 because it lies on the displayed cycle. A coprime expanding branch has \(r=3\) and \(a_{3}=11\).
+\clearpage
+\subsection*{Conjecture 5. Minkowski sausage}
+The rule uses \(m=8\).
+\begin{align*}
+a&=(1,2,1,8,1,4,3,15),\\
+b&=(0,4,15,2,3,10,2,3),\\
+&1\to 4\to 3\to 2\to 15\to 18\to 17\to 8\to 1.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. Equivalently, every positive orbit reaches 1. A coprime expanding branch has \(r=7\) and \(a_{7}=15\).
+\subsection*{Conjecture 6. Two-by-five Cantor product}
+The rule uses \(m=10\).
+\begin{align*}
+a&=(1,13,10,8,4,1,6,4,8,1),\\
+b&=(0,17,16,1,20,9,17,12,11,14),\\
+&16\to 23\to 17\to 16.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. The start \(16\) never reaches 1 because it lies on the displayed cycle. A coprime expanding branch has \(r=1\) and \(a_{1}=13\).
+\subsection*{Conjecture 7. Three-by-four Cantor product}
+The rule uses \(m=12\).
+\begin{align*}
+a&=(1,1,8,12,17,5,4,3,10,5,1,5),\\
+b&=(0,9,1,1,8,16,3,5,17,8,3,1),\\
+&1\to 9\to 8\to 17\to 21\to 13\to 10\to 3\to 1.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. Equivalently, every positive orbit reaches 1. A coprime expanding branch has \(r=4\) and \(a_{4}=17\).
+\subsection*{Conjecture 8. Four-by-five Cantor product}
+The rule uses \(m=20\).
+\begin{align*}
+a&=(1,8,14,10,23,1,9,3,13,6,1,12,20,15,9,13,5,5,6,17),\\
+b&=(0,16,33,11,36,14,7,39,26,14,17,32,4,9,31,38,35,14,23,15),\\
+&16\to 35\to 51\to 56\to 45\to 16.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. The start \(16\) never reaches 1 because it lies on the displayed cycle. A coprime expanding branch has \(r=4\) and \(a_{4}=23\).
+\clearpage
+\subsection*{Conjecture 9. Eleven-of-thirteen Cantor set}
+The rule uses \(m=11\).
+\begin{align*}
+a&=(1,11,5,12,7,1,2,3,9,4,11),\\
+b&=(0,22,17,15,17,3,7,20,1,14,8),\\
+&3\to 15\to 24\to 27\to 5\to 3.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. The start \(3\) never reaches 1 because it lies on the displayed cycle. A coprime expanding branch has \(r=3\) and \(a_{3}=12\).
+\subsection*{Conjecture 10. Thirteen-of-fifteen Cantor set}
+The rule uses \(m=13\).
+\begin{align*}
+a&=(1,8,2,6,2,8,16,5,1,6,1,7,6),\\
+b&=(0,15,19,6,17,1,23,13,1,13,4,18,6),\\
+&1\to 15\to 21\to 2\to 19\to 39\to 3\to 6\to 23\to 5\to 1.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. Equivalently, every positive orbit reaches 1. A coprime expanding branch has \(r=6\) and \(a_{6}=16\).
+\subsection*{Conjecture 11. Three-by-five Cantor product}
+The rule uses \(m=15\).
+\begin{align*}
+a&=(1,4,5,5,14,3,11,29,5,12,3,3,11,6,7),\\
+b&=(0,11,11,25,2,19,12,19,9,1,12,17,13,7,26),\\
+&1\to 11\to 17\to 16\to 15\to 1.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. Equivalently, every positive orbit reaches 1. A coprime expanding branch has \(r=7\) and \(a_{7}=29\).
+\subsection*{Conjecture 12. Four-by-four Cantor product}
+The rule uses \(m=16\).
+\begin{align*}
+a&=(1,5,6,2,10,5,3,23,3,7,3,16,1,2,13,10),\\
+b&=(0,19,10,18,21,3,21,6,4,29,16,1,28,1,5,7),\\
+&4\to 21\to 8\to 4.
+\end{align*}
+For every positive integer \(n\), the orbit of \(n\) eventually enters the displayed cycle. The start \(4\) never reaches 1 because it lies on the displayed cycle. A coprime expanding branch has \(r=7\) and \(a_{7}=23\).
+
+\clearpage
+\section{Exact exclusion of short competing cycles}
+Set $c_r=mb_r-ra_r$. On residue $r$, the map is $(a_rx+c_r)/m$. Starting with $(A,B,D)=(1,0,1)$, appending $r$ to a residue word updates the affine composition by
+\[
+(A,B,D)\longmapsto(a_rA,\ a_rB+c_rD,\ mD).
+\]
+An orbit following the word returns to its initial state $n$ only if $(D-A)n=B$. If $D\ne A$, the unique candidate is $B/(D-A)$. The audit checks integrality and positivity and then replays the steps to verify every residue. If $D=A$ and $B\ne0$, there is no candidate. An identity case $D=A$, $B=0$ would halt the audit for separate analysis. The completed run encountered no such case.
+
+Every positive cycle of least period at most six produces a word in the enumeration. In total, the audit visits 109,396,320 nonempty words across the twelve maps. Each surviving candidate belonged to its designated cycle. Thus a map with designated period above six has no positive cycle of period at most six. The remaining maps have exactly their designated cycle within that bound. Longer competitors fall outside this test.
+
+For these data, $m\le20$, $a_r\le29$ and $|c_r|\le1331$. Composition through depth six gives $|A|\le29^6$, $D\le20^6$ and $|B|\le6\cdot1331\cdot29^5$, within signed 64-bit range. The code separately guards the orbit updates against overflow.
+
+\section{Arbitrarily long initial growth}
+Fix one of the listed branches with $a=a_r>m$ and $\gcd(a,m)=1$. Starts on that branch have the form $n=r+mq$. The condition that $aq+b_r$ also lie on the branch selects one class of $q$ modulo $m$. More generally, once $k$ branch visits have been imposed, the admissible starts form a class $n=n_0+m^kt$. The $k$-step iterate varies by $a^kt$ across this class. Since $a^k$ is invertible modulo $m$, imposing the next visit extends the congruence on the start to modulus $m^{k+1}$. Induction supplies an unbounded progression for any prescribed number of visits.
+
+On this branch $T(n)-n=((a-m)n+c_r)/m>0$ for sufficiently large $n$. Choosing a start beyond that threshold makes the entire prescribed segment strictly increasing. Choosing it also above every designated cycle member shows that cycle-entry times have no global finite upper bound.
+
+For a fixed start, permanent repetition of this branch would imply a fixed point. To see this, put $Z(n)=(a-m)n+c_r$. Each step on the branch satisfies $m Z(T(n))=aZ(n)$. After $k$ repetitions, coprimality gives $m^k\mid Z(n)$. Repetition for all $k$ forces $Z(n)=0$. The audit excludes positive fixed points in all twelve maps.
+
+\clearpage
+\section{An exact block formula for the Hilbert map}
+For illustration set $x=n+7$ and write $x=4^ku$ with $4\nmid u$. The Hilbert branch at residue 1 multiplies the shifted state by $5/4$. It acts exactly $k$ consecutive times, leaving shifted state $5^ku$. Write $s=u\bmod4$. If $s=3$, the next step divides the ordinary state by 4. If $s=1$ or 2, one step sends the ordinary state to a multiple of 4 and the following step divides by 4. Substitution in the coefficient table gives the shifted endpoint
+\[
+x'=\frac{5^k u+24-s}{4}.
+\]
+For fixed $k,s$, this affine return has slope $5^k/4^{k+1}$, which exceeds 1 when $k\ge7$. The shortcut classical map uses $(3n+1)/2$ on odd inputs and $n/2$ on even inputs. In shifted coordinates $x=n+1=2^ku$, with $u$ odd, $k$ odd shortcut steps followed by one even step give $x'=(3^ku+1)/2$. These formulas describe distinct recurrences with explicit growth and division blocks.
+
+\section{Open proof obligations}
+For each rule, universal cycle entry is equivalent to the conjunction of boundedness of every positive orbit and uniqueness of its positive cycle. A bounded positive orbit repeats a state and hence has a periodic tail. Conversely, universal entry implies boundedness, and an orbit starting on a second cycle could never enter the designated one. An unbounded orbit cannot repeat a state and therefore eventually leaves every finite set permanently.
+
+Another proof route would show that every $n>10^6$ has an iterate strictly smaller than $n$. The finite audit and strong induction would then establish universal cycle entry. The arbitrary-growth argument shows that no fixed time horizon can suffice for this descent argument. The finite computations and short-cycle exclusions leave all twelve universal cycle-entry assertions open.
+
+\section*{Reproducibility and disclosure}
+Compile and run the companion C++17 audit:
+\begin{verbatim}
+c++ -std=c++17 -O2 fractal-cycle-audit.cpp -o fractal-cycle-audit
+./fractal-cycle-audit
+\end{verbatim}
+The companion \texttt{successive-block-audit.py} supplies explicit examples for the shifted block calculations. OpenAI Codex assisted with drafting, typesetting, and rerunning the supplied computations.
+
+\begin{thebibliography}{9}
+\bibitem{lagarias}
+J. C. Lagarias, The $3x+1$ problem and its generalizations,
+\emph{American Mathematical Monthly} 92 (1985), 3--23.
+\href{https://doi.org/10.1080/00029890.1985.11971528}{doi:10.1080/00029890.1985.11971528}.
+\bibitem{earlier}
+I. Manoharan, \emph{Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures},
+Zenodo, 2026. \href{https://doi.org/10.5281/zenodo.25025763}{doi:10.5281/zenodo.25025763}.
+\end{thebibliography}
+\end{document}

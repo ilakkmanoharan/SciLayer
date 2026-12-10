@@ -1,0 +1,60 @@
+{
+  "slug": "twelve-fractal-inspired-collatz-type-maps",
+  "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+  "abstract": "We specify twelve residue-affine maps on the positive integers and state a universal cycle-entry conjecture for each. Every start from 1 through one million reaches its designated cycle. Exact residue-word enumeration excludes competing positive cycles of least period at most six. Every map admits arbitrarily long strictly increasing initial segments. Six cycles contain 1 and the other six give counterexamples to universal hitting of 1.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twelve-fractal-inspired-collatz-type-maps",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-09",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "generalized Collatz maps",
+    "fractal scaling",
+    "arithmetic dynamics",
+    "periodic orbits",
+    "exact computation"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-09",
+      "summary": "Preprint with twelve exact rules, cycle-entry conjectures, and reproducible finite audits."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/twelve-fractal-inspired-collatz-type-maps/twelve-fractal-collatz-maps.pdf"
+    },
+    {
+      "label": "Zenodo archive and DOI",
+      "href": "https://doi.org/10.5281/zenodo.25028717"
+    },
+    {
+      "label": "Collatz Conjecture Challenge listing",
+      "href": "https://ccchallenge.org/#Manoharan2026c"
+    },
+    {
+      "label": "Manuscript and reproducibility source",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twelve-fractal-inspired-collatz-type-maps"
+    },
+    {
+      "label": "Lemma Pilot write-up",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#twelve-fractal-collatz-maps"
+    }
+  ]
+}
