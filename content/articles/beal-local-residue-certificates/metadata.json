@@ -1,0 +1,51 @@
+{
+  "slug": "beal-local-residue-certificates",
+  "title": "Local Residue Certificates for Mixed Beal Signatures",
+  "abstract": "Lean 4 checks mod 16 conditions for mixed fourth-power signatures and finite residue filters modulo 31 and 67. Explicit pairwise coprime triples survive the combined sieve in every placement of exponents 3, 5, and 11. Two alternative certificates shorten existing quartic residue proofs.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-local-residue-certificates",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-10",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Beal conjecture",
+    "generalized Fermat equation",
+    "Lean 4",
+    "number theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-10",
+      "summary": "Initial preprint and Lean source archive."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/beal-local-residue-certificates/beal-local-residue-certificates.pdf"
+    },
+    {
+      "label": "Lean evidence and manuscript",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-local-residue-certificates"
+    },
+    {
+      "label": "Beal research graph",
+      "href": "https://sci-layer.vercel.app/papers/beal-research-graph.json"
+    }
+  ]
+}

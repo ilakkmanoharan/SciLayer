@@ -120,7 +120,9 @@
         "high-girth-tseitin-cache",
         "lemmapilot-p-versus-np-research",
         "recursive-gpu-splitting-3sat",
-        "lemmapilot-pnp-claim-register"
+        "lemmapilot-pnp-claim-register",
+        "beal-normalization-and-branch-interfaces",
+        "beal-local-residue-certificates"
       ]
     },
     {

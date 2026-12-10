@@ -1,0 +1,1640 @@
+{
+  "root": "target",
+  "nodes": [
+    {
+      "id": "target",
+      "status": "open",
+      "title": "Exact Beal conjecture",
+      "url": "https://lefttosolve.com/p/BealConjecture.beal_conjecture",
+      "declaration": "BealConjecture.beal_conjecture"
+    },
+    {
+      "id": "admissible_gt_two",
+      "status": "codespaces_lean_verified",
+      "title": "Normalized exponents exceed two",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.admissible_gt_two",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "exists_admissible_dvd",
+      "status": "codespaces_lean_verified",
+      "title": "Every admissible original exponent has a divisor equal to 4 or an odd prime",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.exists_admissible_dvd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "power_shadow",
+      "status": "codespaces_lean_verified",
+      "title": "Absorb the quotient of an exponent into the base",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.power_shadow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "prime_dvd_all_of_dvd_left_pair",
+      "status": "codespaces_lean_verified",
+      "title": "A common prime of the two left bases divides the right base",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.prime_dvd_all_of_dvd_left_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "prime_dvd_all_of_dvd_outer_pair",
+      "status": "codespaces_lean_verified",
+      "title": "A common prime of an outer pair divides the remaining base",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.prime_dvd_all_of_dvd_outer_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "common_exponent_shadow",
+      "status": "codespaces_lean_verified",
+      "title": "FLT at a common divisor of the exponents excludes the signature",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.common_exponent_shadow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "normalized_beal_iff",
+      "status": "codespaces_lean_verified",
+      "title": "Equivalent exact Beal problem for normalized exponents",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.normalized_beal_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "primitive_residues_every_modulus",
+      "status": "codespaces_lean_verified",
+      "title": "Pairwise-coprime positive representatives exist modulo every positive modulus",
+      "file": "LocalObstructions.lean",
+      "declaration": "BealResearch.primitive_residues_every_modulus",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "beal_of_signature_branches",
+      "status": "codespaces_lean_verified",
+      "title": "Assemble the exact target from three signature families",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.beal_of_signature_branches",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "repeated",
+      "status": "open",
+      "title": "Normalized signatures with a repeated exponent"
+    },
+    {
+      "id": "distinct_four",
+      "status": "open",
+      "title": "Distinct normalized signatures containing a fourth power"
+    },
+    {
+      "id": "distinct_odd_primes",
+      "status": "open",
+      "title": "Distinct odd-prime signatures"
+    },
+    {
+      "id": "3_5_7",
+      "status": "preprint_proof_claim_lean_open",
+      "title": "Unconditional exclusion of (3,5,7) with every placement"
+    },
+    {
+      "id": "3_4_11",
+      "status": "preprint_proof_claim_lean_open",
+      "title": "Unconditional exclusion of (3,4,11) with every placement"
+    },
+    {
+      "id": "3_5_11",
+      "status": "open",
+      "title": "Unconditional exclusion of (3,5,11) with every placement"
+    },
+    {
+      "id": "survey",
+      "status": "literature",
+      "title": "Wilcox and Grechuk survey of solved cases",
+      "url": "https://arxiv.org/abs/2412.11933"
+    },
+    {
+      "id": "darmon_granville",
+      "status": "literature",
+      "title": "Darmon–Granville fixed-signature finiteness",
+      "url": "https://doi.org/10.1112/blms/27.6.513"
+    },
+    {
+      "id": "siksek_stoll",
+      "status": "literature",
+      "title": "Siksek–Stoll on the signed (3,4,5) equation",
+      "url": "https://doi.org/10.1112/blms/bdr086"
+    },
+    {
+      "id": "baker_hypothesis",
+      "status": "open",
+      "title": "Baker's explicit abc inequality in Różański's formulation"
+    },
+    {
+      "id": "baker_paper",
+      "status": "conditional_preprint",
+      "title": "Różański's conditional Beal route and arithmetic replays",
+      "url": "https://hexagonmath.org/pdf/2612.00637v2"
+    },
+    {
+      "id": "baker_supplement",
+      "status": "external_formal_artifact",
+      "title": "Lean deduction and arithmetic replay supplement",
+      "url": "https://github.com/devalancer/beal-baker-supplement"
+    },
+    {
+      "id": "external_lean",
+      "status": "external_formal_artifact",
+      "title": "BealUnified Lean project and primitive core",
+      "url": "https://github.com/Th0rgal/beal-conjecture-lean"
+    },
+    {
+      "id": "external_receipt",
+      "status": "external_formal_artifact",
+      "title": "External receipt for partial and conditional Beal claims",
+      "url": "https://isitsolved.com/lean/receipts/fdcbc3173f75"
+    },
+    {
+      "id": "bounded_search",
+      "status": "remote_computation",
+      "title": "Exact finite search over distinct powered triples",
+      "file": "bounded_search.py",
+      "result": {
+        "limit": 100000000,
+        "powers": 616,
+        "pairs": 170066,
+        "witness": null,
+        "environment": "GitHub Codespaces"
+      }
+    },
+    {
+      "id": "notes",
+      "status": "research_note",
+      "title": "Assembly, placement, evidence, and dead end",
+      "file": "Research-notes.txt"
+    },
+    {
+      "id": "lts_frontier",
+      "status": "external_index",
+      "title": "Live Left to Solve reduction frontier snapshot",
+      "file": "lts-frontier.json"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R2.H1",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R2.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R2.H2",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R2.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.H1",
+      "status": "open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2_H3_R1.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2_H3_R1.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.H2",
+      "status": "open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2_H3_R1.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2_H3_R1.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R2.H4",
+      "status": "open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2.H4",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R2.H4",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R2.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1",
+      "status": "open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2",
+      "status": "open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H1_R1_H2_R1.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.H1",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H1_R1.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H1_R1.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.H2",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H1_R1.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H1_R1.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.H1",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H2_R1.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H2_R1.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.H2",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H2_R1.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H1_R1_H2_R1.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.H1",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H2_R1.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H2_R1.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.H2",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H2_R1.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H2_R1_H2_R1.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H1",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H3_R1_H2_R1.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H3_R1_H2_R1.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H2",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H3_R1_H2_R1.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H3_R1_H2_R1.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H1",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H4_R1_H2_R1.H1",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H4_R1_H2_R1.H1",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.lean"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H2",
+      "status": "literature_proved_lean_open",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H4_R1_H2_R1.H2",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H2_R2_H4_R1_H2_R1.H2",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.lean"
+    },
+    {
+      "id": "lts:892685",
+      "status": "wiki_verified",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1.main",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1.main",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/reductions/BealConjecture.beal_conjecture.R1.lean#L45-L69",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.lean"
+    },
+    {
+      "id": "lts:892369",
+      "status": "wiki_verified",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1.main",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1.main",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/reductions/BealConjecture.beal_conjecture.R1.H1.R1.lean#L170-L180",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R1.lean"
+    },
+    {
+      "id": "lts:892308",
+      "status": "wiki_verified",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1_H1_R1.main",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1_H1_R1.main",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/reductions/BealConjecture.beal_conjecture.R1.H1.R1.H1.R1.lean#L799-L835",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R1.H1.R1.lean"
+    },
+    {
+      "id": "lts:892261",
+      "status": "wiki_verified",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1_H1_R1_H3_R1.main",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1_H1_R1_H3_R1.main",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/reductions/BealConjecture.beal_conjecture.R1.H1.R1.H1.R1.H3.R1.lean#L1245-L1251",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R1.H1.R1.H3.R1.lean"
+    },
+    {
+      "id": "lts:892311",
+      "status": "wiki_verified",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1_H2_R1.main",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R1_H1_R1_H2_R1.main",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/reductions/BealConjecture.beal_conjecture.R1.H1.R1.H2.R1.lean#L57-L60",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R1.H2.R1.lean"
+    },
+    {
+      "id": "local_17_leaf_barrier",
+      "status": "research_argument",
+      "title": "Every finite modulus suite admits a compatible primitive residue solution for some prime in the progression",
+      "file": "Research-notes.txt"
+    },
+    {
+      "id": "bennett_ellenberg_ng",
+      "status": "literature",
+      "title": "Bennett–Ellenberg–Ng, Theorem 1 on primitive quartic–square equations",
+      "url": "https://doi.org/10.1142/S1793042110002971"
+    },
+    {
+      "id": "fourth_power_pair_of_four_two",
+      "status": "codespaces_lean_verified",
+      "title": "Transfer quartic–square exclusion to two fourth powers",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.fourth_power_pair_of_four_two",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "flt_lean",
+      "status": "external_formal_artifact",
+      "title": "Anthropic's external Lean proof of the Mathlib FLT statement",
+      "declaration": "flt_mathlib",
+      "url": "https://github.com/anthropics/fermats-last-theorem"
+    },
+    {
+      "id": "darmon_merel_progression",
+      "status": "literature",
+      "title": "Darmon–Merel exclusion of nontrivial primitive arithmetic progressions of equal powers",
+      "url": "https://www.math.mcgill.ca/darmon/pub/Articles/Research/18.Merel/paper.pdf"
+    },
+    {
+      "id": "ribet_weighted_flt",
+      "status": "literature",
+      "title": "Ribet, Theorem 3 on prime powers with a power-of-two coefficient",
+      "url": "https://arxiv.org/abs/math/9508208"
+    },
+    {
+      "id": "lts:10003",
+      "status": "wiki_verified",
+      "title": "OMA.BealWeightedFermatLocalH1.two_factor",
+      "declaration": "OMA.BealWeightedFermatLocalH1.two_factor",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/proofs/BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H1.lean#L21-L32",
+      "source": "proofs/BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H1.lean"
+    },
+    {
+      "id": "lts:10005",
+      "status": "wiki_verified",
+      "title": "OMA.BealWeightedFermatLocalH1.sq_mod_eight_of_odd",
+      "declaration": "OMA.BealWeightedFermatLocalH1.sq_mod_eight_of_odd",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/proofs/BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H1.lean#L90-L93",
+      "source": "proofs/BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H1.lean"
+    },
+    {
+      "id": "lts:893913",
+      "status": "wiki_verified",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R3_H3_R2.flt_first_case_four",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R3_H3_R2.flt_first_case_four",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/reductions/BealConjecture.beal_conjecture.R3.H3.R2.lean#L446-L451",
+      "source": "reductions/BealConjecture.beal_conjecture.R3.H3.R2.lean"
+    },
+    {
+      "id": "lts:893912",
+      "status": "wiki_verified",
+      "title": "OMA.R_BealConjecture_beal_conjecture_R3_H3_R2.flt_first_case_two",
+      "declaration": "OMA.R_BealConjecture_beal_conjecture_R3_H3_R2.flt_first_case_two",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/4f38022c6c237c63e73c0904b82354516aa0bb48/reductions/BealConjecture.beal_conjecture.R3.H3.R2.lean#L438-L443",
+      "source": "reductions/BealConjecture.beal_conjecture.R3.H3.R2.lean"
+    },
+    {
+      "id": "bcdt_modularity",
+      "status": "literature",
+      "title": "Breuil–Conrad–Diamond–Taylor modularity over ℚ",
+      "url": "https://doi.org/10.1090/S0894-0347-01-00370-8"
+    },
+    {
+      "id": "darmon_merel_cubic",
+      "status": "literature",
+      "title": "Darmon–Merel cubic-right exclusion with modularity supplied",
+      "url": "https://www.math.mcgill.ca/darmon/pub/Articles/Research/18.Merel/paper.pdf"
+    },
+    {
+      "id": "chocian_357",
+      "status": "preprint",
+      "title": "Chocian computer-assisted signed (3,5,7) proof",
+      "url": "https://arxiv.org/abs/2609.26996"
+    },
+    {
+      "id": "jaswal_357",
+      "status": "preprint",
+      "title": "Jaswal signed (3,5,7) route from field classification",
+      "url": "https://manvirjaswal.github.io/papers/x5-y3-z7/"
+    },
+    {
+      "id": "jaswal_2311",
+      "status": "preprint",
+      "title": "Jaswal primitive solution classification for (2,3,11)",
+      "url": "https://manvirjaswal.github.io/papers/x2-y3-zn/"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R2.H3",
+      "status": "preprint_proof_claim_lean_open",
+      "title": "Signed (3,3,p) parent hypothesis",
+      "source": "reductions/BealConjecture.beal_conjecture.R1.H1.R2.lean"
+    },
+    {
+      "id": "jaswal_33n",
+      "status": "preprint",
+      "title": "Jaswal's claimed full primitive (3,3,n) exclusion",
+      "url": "https://manvirjaswal.github.io/papers/x3-y3-zn/"
+    },
+    {
+      "id": "square_progression_of_darmon_merel",
+      "status": "codespaces_lean_verified",
+      "title": "Lift the square bases into the Darmon–Merel exclusion",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.square_progression_of_darmon_merel",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "absorb_two_power_coefficient",
+      "status": "codespaces_lean_verified",
+      "title": "Absorb a factor 2^p into the base of a weighted Fermat equation",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.absorb_two_power_coefficient",
+      "axioms": [
+        "propext"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "darmon_merel_square",
+      "status": "literature",
+      "title": "Darmon–Merel primitive equal-power sum with square right side",
+      "url": "https://www.math.mcgill.ca/darmon/pub/Articles/Research/18.Merel/paper.pdf"
+    },
+    {
+      "id": "signature_3_5_11_mod31",
+      "status": "codespaces_lean_verified",
+      "title": "For (3,5,11), the right base cannot be 10 or 21 modulo 31",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.signature_3_5_11_mod31",
+      "axioms": [
+        "propext"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "signature_3_5_4_mod31",
+      "status": "codespaces_lean_verified",
+      "title": "For (3,5,4), the right base cannot be 3 or 28 modulo 31",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.signature_3_5_4_mod31",
+      "axioms": [
+        "propext"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "signature_3_11_5_mod67",
+      "status": "codespaces_lean_verified",
+      "title": "For (3,11,5), six right-base residues are impossible modulo 67",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.signature_3_11_5_mod67",
+      "axioms": [
+        "propext"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "signature_3_5_11_cubic_residue_of_mod31_zero",
+      "status": "codespaces_lean_verified",
+      "title": "For (3,5,11) with 31 dividing the right base, the primitive cubic residue is ±1 modulo 31",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.signature_3_5_11_cubic_residue_of_mod31_zero",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "signature_5_11_3_quintic_residue_of_mod31_zero",
+      "status": "codespaces_lean_verified",
+      "title": "For (5,11,3) with 31 dividing the right base, the primitive quintic residue is ±1, ±5 or ±6 modulo 31",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.signature_5_11_3_quintic_residue_of_mod31_zero",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "quartic_placements_of_signed",
+      "status": "codespaces_lean_verified",
+      "title": "Transport a signed quartic exclusion to every positive placement of its two odd exponents",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.quartic_placements_of_signed",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "fourth_right_of_equal_power_square",
+      "status": "codespaces_lean_verified",
+      "title": "Reduce a fourth-power right side and equal left exponents to the square-right theorem",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.fourth_right_of_equal_power_square",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "fourth_left_of_equal_power_square",
+      "status": "codespaces_lean_verified",
+      "title": "Reduce a fourth-power summand and equal odd exponents to the signed square-right theorem",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.fourth_left_of_equal_power_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "fourth_mod16",
+      "status": "codespaces_lean_verified",
+      "title": "A fourth power modulo 16 equals its base parity",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.fourth_mod16",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "high_even_base_power_mod16",
+      "status": "codespaces_lean_verified",
+      "title": "An even base to exponent at least four gives residue zero modulo 16",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.high_even_base_power_mod16",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "odd_power_reflects_unit_sign_mod16",
+      "status": "codespaces_lean_verified",
+      "title": "Odd powers reflect the residues +1 and −1 modulo 16 on odd bases",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.odd_power_reflects_unit_sign_mod16",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "fourth_right_odd_base_mod16_of_left_even",
+      "status": "codespaces_lean_verified",
+      "title": "A fourth-power right side forces the odd summand base to be 1 modulo 16 in the high even-power branch",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.fourth_right_odd_base_mod16_of_left_even",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "fourth_left_odd_base_mod16_of_right_even",
+      "status": "codespaces_lean_verified",
+      "title": "A fourth-power summand forces the other summand base to be −1 modulo 16 in the high even right-power branch",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.fourth_left_odd_base_mod16_of_right_even",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "common_prime_iff_gcd_gt_one",
+      "status": "codespaces_lean_verified",
+      "title": "A common prime exists exactly when the Finset gcd exceeds one",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.common_prime_iff_gcd_gt_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "pairwise_of_primitive_power_sum",
+      "status": "codespaces_lean_verified",
+      "title": "Primitive positive power sums have pairwise-coprime bases",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.pairwise_of_primitive_power_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "primitive_exclusion_iff_beal",
+      "status": "codespaces_lean_verified",
+      "title": "Exclusion of normalized pairwise-coprime solutions is equivalent to exact Beal",
+      "file": "BealPieces.lean",
+      "declaration": "BealResearch.primitive_exclusion_iff_beal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1",
+      "verification": "exact_definition_replay",
+      "target_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    {
+      "id": "signature_3_5_11_all_placements_pass_combined_sieve",
+      "status": "codespaces_lean_verified",
+      "title": "All three (3,5,11) placements admit primitive unit-residue witnesses modulo 16×31×67",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.signature_3_5_11_all_placements_pass_combined_sieve",
+      "axioms": [],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "odd_power_reflects_square_one_mod16",
+      "status": "codespaces_lean_verified",
+      "title": "Odd powers reflect the four square-one residues modulo 16",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.odd_power_reflects_square_one_mod16",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "cubic_mod16_of_two_mod_four",
+      "status": "codespaces_lean_verified",
+      "title": "The cube of a base congruent to 2 modulo 4 has residue 8 modulo 16",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.cubic_mod16_of_two_mod_four",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "mixed_fourth_cubic_mod16_of_two_mod_four",
+      "status": "codespaces_lean_verified",
+      "title": "Cubic residue 8 forces the other odd base to be 9 or 7 modulo 16 depending on placement",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.mixed_fourth_cubic_mod16_of_two_mod_four",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "odd_base_power_period_mod16",
+      "status": "codespaces_lean_verified",
+      "title": "Powers of an odd base modulo 16 depend only on the exponent modulo 4",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.odd_base_power_period_mod16",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "mixed_fourth_mod16_of_even_fourth_base",
+      "status": "codespaces_lean_verified",
+      "title": "Exact relation between the odd base residues when the fourth-power base is even",
+      "file": "SignatureFilters.lean",
+      "declaration": "BealResearch.mixed_fourth_mod16_of_even_fourth_base",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "positive_placements_of_signed",
+      "status": "codespaces_lean_verified",
+      "title": "Transfer a signed primitive exclusion to all positive placements when at least two exponents are odd",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.positive_placements_of_signed",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "mihailescu_catalan",
+      "status": "literature",
+      "title": "Mihăilescu’s theorem classifies consecutive nontrivial integer powers",
+      "url": "https://doi.org/10.1515/CRLL.2004.048"
+    },
+    {
+      "id": "all_bases_gt_one_of_catalan",
+      "status": "codespaces_lean_verified",
+      "title": "Remove unit bases from any positive Beal equation using Mihăilescu’s result",
+      "file": "DiophantineBridges.lean",
+      "declaration": "BealResearch.all_bases_gt_one_of_catalan",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "lean_version": "4.33.1"
+    },
+    {
+      "id": "quartic_residue_replacement_mod_5",
+      "status": "codespaces_arithmetic_verified",
+      "title": "Shorter Beal quartic residue proof modulo 5",
+      "file": "submissions/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean",
+      "declaration": "OMA.solution",
+      "upstream_claim": "BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2",
+      "verification": "kernel check with the unused prime predicate generalized",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "original_proof_length": 436,
+      "replacement_proof_length": 413,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "submission_status": "open_awaiting_upstream_batch_verdict",
+      "verdict_checked_on": "2026-12-10",
+      "merge_commit": null,
+      "points_confirmed": 0,
+      "shortest_proof_credit_confirmed": false
+    },
+    {
+      "id": "quartic_residue_replacement_mod_13",
+      "status": "codespaces_arithmetic_verified",
+      "title": "Shorter Beal quartic residue proof modulo 13",
+      "file": "submissions/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H3.lean",
+      "declaration": "OMA.solution",
+      "upstream_claim": "BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H3",
+      "verification": "kernel check with the unused prime predicate generalized",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "original_proof_length": 463,
+      "replacement_proof_length": 428,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "submission_status": "open_awaiting_upstream_batch_verdict",
+      "verdict_checked_on": "2026-12-10",
+      "merge_commit": null,
+      "points_confirmed": 0,
+      "shortest_proof_credit_confirmed": false
+    },
+    {
+      "id": "beal-normalization-and-branch-interfaces",
+      "status": "preprint",
+      "title": "Primitive Normalization and Branch Interfaces for the Beal Conjecture",
+      "url": "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces"
+    },
+    {
+      "id": "beal-local-residue-certificates",
+      "status": "preprint",
+      "title": "Local Residue Certificates for Mixed Beal Signatures",
+      "url": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+    }
+  ],
+  "edges": [
+    {
+      "source": "admissible_gt_two",
+      "relation": "used_by_lean",
+      "target": "normalized_beal_iff"
+    },
+    {
+      "source": "exists_admissible_dvd",
+      "relation": "used_by_lean",
+      "target": "normalized_beal_iff"
+    },
+    {
+      "source": "power_shadow",
+      "relation": "same_algebraic_step",
+      "target": "normalized_beal_iff"
+    },
+    {
+      "source": "normalized_beal_iff",
+      "relation": "used_by_lean",
+      "target": "beal_of_signature_branches"
+    },
+    {
+      "source": "repeated",
+      "relation": "required_by",
+      "target": "beal_of_signature_branches"
+    },
+    {
+      "source": "distinct_four",
+      "relation": "required_by",
+      "target": "beal_of_signature_branches"
+    },
+    {
+      "source": "distinct_odd_primes",
+      "relation": "required_by",
+      "target": "beal_of_signature_branches"
+    },
+    {
+      "source": "beal_of_signature_branches",
+      "relation": "would_prove_given_inputs",
+      "target": "target"
+    },
+    {
+      "source": "3_5_7",
+      "relation": "instance_of",
+      "target": "distinct_odd_primes"
+    },
+    {
+      "source": "baker_paper",
+      "relation": "studies_under_explicit_hypothesis",
+      "target": "3_5_7"
+    },
+    {
+      "source": "darmon_granville",
+      "relation": "implies_finiteness_for",
+      "target": "3_5_7"
+    },
+    {
+      "source": "3_4_11",
+      "relation": "instance_of",
+      "target": "distinct_four"
+    },
+    {
+      "source": "baker_paper",
+      "relation": "studies_under_explicit_hypothesis",
+      "target": "3_4_11"
+    },
+    {
+      "source": "darmon_granville",
+      "relation": "implies_finiteness_for",
+      "target": "3_4_11"
+    },
+    {
+      "source": "3_5_11",
+      "relation": "instance_of",
+      "target": "distinct_odd_primes"
+    },
+    {
+      "source": "baker_paper",
+      "relation": "studies_under_explicit_hypothesis",
+      "target": "3_5_11"
+    },
+    {
+      "source": "darmon_granville",
+      "relation": "implies_finiteness_for",
+      "target": "3_5_11"
+    },
+    {
+      "source": "common_exponent_shadow",
+      "relation": "treats_common_exponent_cases_given_flt",
+      "target": "repeated"
+    },
+    {
+      "source": "siksek_stoll",
+      "relation": "treats_signed_special_case_of",
+      "target": "distinct_four"
+    },
+    {
+      "source": "survey",
+      "relation": "catalogues_signature_results_for",
+      "target": "target"
+    },
+    {
+      "source": "baker_hypothesis",
+      "relation": "assumed_by",
+      "target": "baker_paper"
+    },
+    {
+      "source": "baker_supplement",
+      "relation": "formalizes_part_of",
+      "target": "baker_paper"
+    },
+    {
+      "source": "baker_paper",
+      "relation": "conditional_route_to",
+      "target": "target"
+    },
+    {
+      "source": "external_lean",
+      "relation": "contains_related_normalization_for",
+      "target": "normalized_beal_iff"
+    },
+    {
+      "source": "external_receipt",
+      "relation": "covers_partial_and_conditional_results_for",
+      "target": "target"
+    },
+    {
+      "source": "primitive_residues_every_modulus",
+      "relation": "discussed_in",
+      "target": "notes"
+    },
+    {
+      "source": "prime_dvd_all_of_dvd_left_pair",
+      "relation": "discussed_in",
+      "target": "notes"
+    },
+    {
+      "source": "prime_dvd_all_of_dvd_outer_pair",
+      "relation": "discussed_in",
+      "target": "notes"
+    },
+    {
+      "source": "bounded_search",
+      "relation": "finite_check_of",
+      "target": "target"
+    },
+    {
+      "source": "notes",
+      "relation": "documents",
+      "target": "target"
+    },
+    {
+      "source": "lts_frontier",
+      "relation": "indexes_current_path_to",
+      "target": "target"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H4",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H1",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H2",
+      "relation": "required_by_indexed_path",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "lts:892685",
+      "relation": "checked_reduction_to",
+      "target": "target"
+    },
+    {
+      "source": "lts:892369",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "lts:892308",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "lts:892261",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "lts:892311",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "local_17_leaf_barrier",
+      "relation": "congruence_barrier_for",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.H1"
+    },
+    {
+      "source": "bennett_ellenberg_ng",
+      "relation": "supplies_mathematical_input_to",
+      "target": "fourth_power_pair_of_four_two"
+    },
+    {
+      "source": "fourth_power_pair_of_four_two",
+      "relation": "implies_given_published_input",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.H1"
+    },
+    {
+      "source": "fourth_power_pair_of_four_two",
+      "relation": "implies_given_published_input",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H1.R1.H2"
+    },
+    {
+      "source": "fourth_power_pair_of_four_two",
+      "relation": "implies_given_published_input",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.H1"
+    },
+    {
+      "source": "fourth_power_pair_of_four_two",
+      "relation": "implies_given_published_input",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H1.R1.H2.R1.H2"
+    },
+    {
+      "source": "fourth_power_pair_of_four_two",
+      "relation": "implies_given_published_input",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.H1"
+    },
+    {
+      "source": "fourth_power_pair_of_four_two",
+      "relation": "implies_given_published_input",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H2.R1.H2.R1.H2"
+    },
+    {
+      "source": "flt_lean",
+      "relation": "supplies_external_lean_theorem_for",
+      "target": "BealConjecture.beal_conjecture.R1.H1.R2.H1"
+    },
+    {
+      "source": "flt_lean",
+      "relation": "can_supply_flt_input_to",
+      "target": "common_exponent_shadow"
+    },
+    {
+      "source": "darmon_merel_progression",
+      "relation": "implies_via_research_notes",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H1"
+    },
+    {
+      "source": "darmon_merel_progression",
+      "relation": "implies_via_research_notes",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H2"
+    },
+    {
+      "source": "ribet_weighted_flt",
+      "relation": "implies_via_research_notes",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H1"
+    },
+    {
+      "source": "ribet_weighted_flt",
+      "relation": "implies_via_research_notes",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H2"
+    },
+    {
+      "source": "lts:10003",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "lts:10005",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "lts:893913",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "lts:893912",
+      "relation": "checked_piece_indexed_in",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "bcdt_modularity",
+      "relation": "supplies_modularity_input_to",
+      "target": "darmon_merel_cubic"
+    },
+    {
+      "source": "darmon_merel_cubic",
+      "relation": "implies_via_research_notes",
+      "target": "BealConjecture.beal_conjecture.R1.H1.R2.H2"
+    },
+    {
+      "source": "chocian_357",
+      "relation": "claims_exclusion_of",
+      "target": "3_5_7"
+    },
+    {
+      "source": "jaswal_357",
+      "relation": "claims_exclusion_of",
+      "target": "3_5_7"
+    },
+    {
+      "source": "jaswal_2311",
+      "relation": "implies_given_preprint_classification",
+      "target": "3_4_11"
+    },
+    {
+      "source": "jaswal_33n",
+      "relation": "claims_exclusion_implying",
+      "target": "BealConjecture.beal_conjecture.R1.H1.R2.H3"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H3",
+      "relation": "would_bypass_two_open_leaves_of",
+      "target": "lts_frontier"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.H1",
+      "relation": "sufficient_joint_hypothesis_for",
+      "target": "BealConjecture.beal_conjecture.R1.H1.R2.H3"
+    },
+    {
+      "source": "BealConjecture.beal_conjecture.R1.H1.R2.H3.R1.H2",
+      "relation": "sufficient_joint_hypothesis_for",
+      "target": "BealConjecture.beal_conjecture.R1.H1.R2.H3"
+    },
+    {
+      "source": "darmon_merel_progression",
+      "relation": "used_in_same_literature_bridge",
+      "target": "square_progression_of_darmon_merel"
+    },
+    {
+      "source": "square_progression_of_darmon_merel",
+      "relation": "formalizes_reduction_step_for",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H1"
+    },
+    {
+      "source": "square_progression_of_darmon_merel",
+      "relation": "formalizes_reduction_step_for",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H3.R1.H2.R1.H2"
+    },
+    {
+      "source": "ribet_weighted_flt",
+      "relation": "used_in_same_literature_bridge",
+      "target": "absorb_two_power_coefficient"
+    },
+    {
+      "source": "absorb_two_power_coefficient",
+      "relation": "formalizes_reduction_step_for",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H1"
+    },
+    {
+      "source": "absorb_two_power_coefficient",
+      "relation": "formalizes_reduction_step_for",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H2"
+    },
+    {
+      "source": "darmon_merel_square",
+      "relation": "covers_equal_exponents_at_least_five_in",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1"
+    },
+    {
+      "source": "jaswal_33n",
+      "relation": "covers_two_cubes_if_preprint_input_is_supplied_in",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1"
+    },
+    {
+      "source": "darmon_merel_square",
+      "relation": "covers_equal_exponents_at_least_five_in",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2"
+    },
+    {
+      "source": "jaswal_33n",
+      "relation": "covers_two_cubes_if_preprint_input_is_supplied_in",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2"
+    },
+    {
+      "source": "signature_3_5_11_mod31",
+      "relation": "gives_necessary_residue_conditions_for",
+      "target": "3_5_11"
+    },
+    {
+      "source": "signature_3_5_4_mod31",
+      "relation": "gives_necessary_residue_conditions_for",
+      "target": "distinct_four"
+    },
+    {
+      "source": "signature_3_11_5_mod67",
+      "relation": "gives_necessary_residue_conditions_for",
+      "target": "3_5_11"
+    },
+    {
+      "source": "signature_3_5_11_cubic_residue_of_mod31_zero",
+      "relation": "gives_necessary_residue_conditions_for",
+      "target": "3_5_11"
+    },
+    {
+      "source": "signature_5_11_3_quintic_residue_of_mod31_zero",
+      "relation": "gives_necessary_residue_conditions_for",
+      "target": "3_5_11"
+    },
+    {
+      "source": "quartic_placements_of_signed",
+      "relation": "transfers_signed_exclusions_into",
+      "target": "distinct_four"
+    },
+    {
+      "source": "siksek_stoll",
+      "relation": "supplies_mathematical_input_to",
+      "target": "quartic_placements_of_signed"
+    },
+    {
+      "source": "darmon_merel_square",
+      "relation": "supplies_mathematical_input_to",
+      "target": "fourth_right_of_equal_power_square"
+    },
+    {
+      "source": "fourth_right_of_equal_power_square",
+      "relation": "treats_equal_exponent_subcase_of",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1"
+    },
+    {
+      "source": "darmon_merel_square",
+      "relation": "supplies_mathematical_input_to",
+      "target": "fourth_left_of_equal_power_square"
+    },
+    {
+      "source": "fourth_left_of_equal_power_square",
+      "relation": "treats_equal_exponent_subcase_of",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2"
+    },
+    {
+      "source": "fourth_mod16",
+      "relation": "used_by_lean",
+      "target": "high_even_base_power_mod16"
+    },
+    {
+      "source": "fourth_mod16",
+      "relation": "used_by_lean",
+      "target": "odd_power_reflects_unit_sign_mod16"
+    },
+    {
+      "source": "fourth_mod16",
+      "relation": "used_by_lean",
+      "target": "fourth_right_odd_base_mod16_of_left_even"
+    },
+    {
+      "source": "fourth_mod16",
+      "relation": "used_by_lean",
+      "target": "fourth_left_odd_base_mod16_of_right_even"
+    },
+    {
+      "source": "high_even_base_power_mod16",
+      "relation": "used_by_lean",
+      "target": "fourth_right_odd_base_mod16_of_left_even"
+    },
+    {
+      "source": "high_even_base_power_mod16",
+      "relation": "used_by_lean",
+      "target": "fourth_left_odd_base_mod16_of_right_even"
+    },
+    {
+      "source": "odd_power_reflects_unit_sign_mod16",
+      "relation": "used_by_lean",
+      "target": "fourth_right_odd_base_mod16_of_left_even"
+    },
+    {
+      "source": "odd_power_reflects_unit_sign_mod16",
+      "relation": "used_by_lean",
+      "target": "fourth_left_odd_base_mod16_of_right_even"
+    },
+    {
+      "source": "fourth_right_odd_base_mod16_of_left_even",
+      "relation": "strengthens_residue_conditions_in",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1"
+    },
+    {
+      "source": "fourth_left_odd_base_mod16_of_right_even",
+      "relation": "strengthens_residue_conditions_in",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2"
+    },
+    {
+      "source": "common_prime_iff_gcd_gt_one",
+      "relation": "used_by_lean",
+      "target": "normalized_beal_iff"
+    },
+    {
+      "source": "common_prime_iff_gcd_gt_one",
+      "relation": "used_by_lean",
+      "target": "pairwise_of_primitive_power_sum"
+    },
+    {
+      "source": "prime_dvd_all_of_dvd_left_pair",
+      "relation": "used_by_lean",
+      "target": "pairwise_of_primitive_power_sum"
+    },
+    {
+      "source": "prime_dvd_all_of_dvd_outer_pair",
+      "relation": "used_by_lean",
+      "target": "pairwise_of_primitive_power_sum"
+    },
+    {
+      "source": "pairwise_of_primitive_power_sum",
+      "relation": "used_by_lean",
+      "target": "primitive_exclusion_iff_beal"
+    },
+    {
+      "source": "normalized_beal_iff",
+      "relation": "used_by_lean",
+      "target": "primitive_exclusion_iff_beal"
+    },
+    {
+      "source": "primitive_exclusion_iff_beal",
+      "relation": "equivalent_to",
+      "target": "target"
+    },
+    {
+      "source": "signature_3_5_11_all_placements_pass_combined_sieve",
+      "relation": "shows_limits_of_combined_residue_sieve_for",
+      "target": "3_5_11"
+    },
+    {
+      "source": "odd_power_reflects_square_one_mod16",
+      "relation": "used_by_lean",
+      "target": "mixed_fourth_cubic_mod16_of_two_mod_four"
+    },
+    {
+      "source": "cubic_mod16_of_two_mod_four",
+      "relation": "used_by_lean",
+      "target": "mixed_fourth_cubic_mod16_of_two_mod_four"
+    },
+    {
+      "source": "mixed_fourth_cubic_mod16_of_two_mod_four",
+      "relation": "strengthens_even_cubic_subcase_of",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1"
+    },
+    {
+      "source": "mixed_fourth_cubic_mod16_of_two_mod_four",
+      "relation": "strengthens_even_cubic_subcase_of",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2"
+    },
+    {
+      "source": "fourth_mod16",
+      "relation": "used_by_lean",
+      "target": "odd_base_power_period_mod16"
+    },
+    {
+      "source": "odd_base_power_period_mod16",
+      "relation": "used_by_lean",
+      "target": "odd_power_reflects_square_one_mod16"
+    },
+    {
+      "source": "odd_base_power_period_mod16",
+      "relation": "used_by_lean",
+      "target": "mixed_fourth_mod16_of_even_fourth_base"
+    },
+    {
+      "source": "fourth_mod16",
+      "relation": "used_by_lean",
+      "target": "mixed_fourth_mod16_of_even_fourth_base"
+    },
+    {
+      "source": "mixed_fourth_mod16_of_even_fourth_base",
+      "relation": "strengthens_even_fourth_base_subcase_of",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1"
+    },
+    {
+      "source": "mixed_fourth_mod16_of_even_fourth_base",
+      "relation": "strengthens_even_fourth_base_subcase_of",
+      "target": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H2"
+    },
+    {
+      "source": "positive_placements_of_signed",
+      "relation": "used_by_lean",
+      "target": "quartic_placements_of_signed"
+    },
+    {
+      "source": "positive_placements_of_signed",
+      "relation": "transfers_signed_exclusions_into",
+      "target": "distinct_odd_primes"
+    },
+    {
+      "source": "chocian_357",
+      "relation": "claims_signed_input_for",
+      "target": "positive_placements_of_signed"
+    },
+    {
+      "source": "jaswal_357",
+      "relation": "claims_signed_input_for",
+      "target": "positive_placements_of_signed"
+    },
+    {
+      "source": "mihailescu_catalan",
+      "relation": "supplies_mathematical_input_to",
+      "target": "all_bases_gt_one_of_catalan"
+    },
+    {
+      "source": "all_bases_gt_one_of_catalan",
+      "relation": "reduces_to_bases_above_one_in",
+      "target": "target"
+    },
+    {
+      "source": "quartic_residue_replacement_mod_5",
+      "relation": "replaces_known_reduction_proof",
+      "target": "target"
+    },
+    {
+      "source": "quartic_residue_replacement_mod_13",
+      "relation": "replaces_known_reduction_proof",
+      "target": "target"
+    },
+    {
+      "source": "normalized_beal_iff",
+      "relation": "documented_in",
+      "target": "beal-normalization-and-branch-interfaces"
+    },
+    {
+      "source": "primitive_exclusion_iff_beal",
+      "relation": "documented_in",
+      "target": "beal-normalization-and-branch-interfaces"
+    },
+    {
+      "source": "beal_of_signature_branches",
+      "relation": "documented_in",
+      "target": "beal-normalization-and-branch-interfaces"
+    },
+    {
+      "source": "positive_placements_of_signed",
+      "relation": "documented_in",
+      "target": "beal-normalization-and-branch-interfaces"
+    },
+    {
+      "source": "all_bases_gt_one_of_catalan",
+      "relation": "documented_in",
+      "target": "beal-normalization-and-branch-interfaces"
+    },
+    {
+      "source": "mixed_fourth_mod16_of_even_fourth_base",
+      "relation": "documented_in",
+      "target": "beal-local-residue-certificates"
+    },
+    {
+      "source": "signature_3_5_11_all_placements_pass_combined_sieve",
+      "relation": "documented_in",
+      "target": "beal-local-residue-certificates"
+    },
+    {
+      "source": "primitive_residues_every_modulus",
+      "relation": "documented_in",
+      "target": "beal-local-residue-certificates"
+    },
+    {
+      "source": "quartic_residue_replacement_mod_5",
+      "relation": "documented_in",
+      "target": "beal-local-residue-certificates"
+    },
+    {
+      "source": "quartic_residue_replacement_mod_13",
+      "relation": "documented_in",
+      "target": "beal-local-residue-certificates"
+    }
+  ]
+}
