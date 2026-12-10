@@ -1,0 +1,51 @@
+{
+  "slug": "19-of-39-cantor-cycle-entry",
+  "title": "The 19-of-39 Cantor Cycle-Entry Conjecture",
+  "abstract": "We define a residue-affine map on the positive integers and ask whether every orbit enters its designated cycle of period 12. Exact enumeration excludes competing positive cycles of least period at most 6. Every start through one million reaches the designated cycle. Universal entry remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/19-of-39-cantor-cycle-entry",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-10",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "generalized Collatz maps",
+    "arithmetic dynamics",
+    "periodic orbits",
+    "exact computation"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-10",
+      "summary": "Exact rule, cycle-entry conjecture, and reproducible bounded audits."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/19-of-39-cantor-cycle-entry/19-of-39-cantor-cycle-entry.pdf"
+    },
+    {
+      "label": "Manuscript and reproducibility source",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/19-of-39-cantor-cycle-entry"
+    },
+    {
+      "label": "LemmaPilot write-up",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#cantor-cycle-entry-conjectures"
+    }
+  ]
+}
