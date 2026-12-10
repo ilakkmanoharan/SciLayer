@@ -1,0 +1,47 @@
+{
+  "slug": "twenty-nine-fractal-cycle-conjectures",
+  "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+  "abstract": "This paper consolidates 29 conjectures for residue-affine maps on the positive integers. Each conjecture asks whether every positive orbit enters a specified cycle. We give the complete rules and ordered cycles, link the original proposals, and describe separate checks for cycle existence, bounded-start orbit entry, and exclusion of competing short cycles. The first-descent formulation isolates the remaining arithmetic question. All 29 universal claims remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twenty-nine-fractal-cycle-conjectures",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-10",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "generalized Collatz maps",
+    "arithmetic dynamics",
+    "fractal-inspired conjectures",
+    "cycle entry"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-10",
+      "summary": "Consolidated catalogue of 29 exact rules, cycles, and source audits."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/twenty-nine-fractal-cycle-conjectures/twenty-nine-fractal-cycle-conjectures.pdf"
+    },
+    {
+      "label": "Machine-readable rules and exact checker",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twenty-nine-fractal-cycle-conjectures"
+    }
+  ]
+}
