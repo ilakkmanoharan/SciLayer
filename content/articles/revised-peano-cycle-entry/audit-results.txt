@@ -1,0 +1,14 @@
+Arrowhead | bound 14 | words 7174452
+cycle 1 5 3
+cycle 40 70 120
+basin 1 count 999820
+basin 40 count 180
+longest entry 116 from 856342
+Quadratic Koch | bound 10 | words 12207030
+cycle 1 7 12 15 3 5
+basin 1 count 1000000
+longest entry 50 from 715111
+Revised Peano | bound 8 | words 48427560
+cycle 2 13 10 22 17 11 18
+basin 2 count 1000000
+longest entry 45 from 713463
