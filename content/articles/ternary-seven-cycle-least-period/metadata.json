@@ -1,0 +1,46 @@
+{
+  "slug": "ternary-seven-cycle-least-period",
+  "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+  "abstract": "Lean verifies that the ternary Collatz-type orbit starting at 4 first returns at step seven. We give the exact computation, the formal statement, and reproducibility details.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ternary-seven-cycle-least-period",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-10",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz-type dynamics",
+    "Lean",
+    "least period"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-10",
+      "summary": "Initial formalization note"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ternary-seven-cycle-least-period/ternary-seven-cycle-least-period.pdf"
+    },
+    {
+      "label": "Pinned Lean source",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/tree/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle"
+    }
+  ]
+}

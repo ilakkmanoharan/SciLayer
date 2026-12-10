@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks,pdfauthor={Ilakkuvaselvi Manoharan},pdftitle={A Lean Formalization of the Ternary Seven-Cycle's Least Period}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\Large\bfseries A Lean Formalization of the Ternary Seven-Cycle's Least Period\par}
+\vspace{0.8em}
+\textbf{Ilakkuvaselvi Manoharan}\\
+Independent Researcher, Naperville, Illinois, USA\\
+\href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}\\
+December 10, 2026 $\cdot$ Research preprint
+\end{center}
+\textbf{Abstract.} We formalize the least period of the distinguished cycle of the ternary Collatz-type map introduced in \emph{Collatz Curvature and the Ternary Seven-Cycle Conjecture}. Starting at 4, the orbit first returns to 4 at step seven. Lean checks this by finite exact arithmetic.
+\section*{Map and theorem}
+For a natural number $n$, set
+\[
+G(n)=\begin{cases}
+n/3 & n\equiv0\pmod3,\\
+(4n+8)/3 & n\equiv1\pmod3,\\
+(4n+1)/3 & n\equiv2\pmod3.
+\end{cases}
+\]
+Each division is exact on its branch. Define $G^0(n)=n$ and $G^{k+1}(n)=G(G^k(n))$.
+ 
+\textbf{Theorem.} $G^7(4)=4$ and $G^k(4)\ne4$ for every integer $k$ with $0<k<7$.
+
+\textbf{Proof.} Applying the branches gives
+$4\to8\to11\to15\to5\to7\to12\to4$.
+The six intermediate values differ from 4, exhausting the earlier positive return times.
+\section*{Lean verification}
+The declaration is \texttt{LemmaPilot.Collatz.ternary\_least\_period}.
+
+
+Lean checks the return by \texttt{decide}, derives the six possible values of $k$ by \texttt{omega}, and checks each inequality by \texttt{decide}. The trace theorem has no axiom dependencies. The least-period theorem depends on \texttt{propext} and \texttt{Quot.sound}. GitHub Codespaces reproduced the check with Lean 4.33.1.
+
+In the pinned source directory, run:
+\begin{verbatim}
+lean -o CollatzMaps.olean CollatzMaps.lean
+LEAN_PATH=. lean TernarySevenCycle.lean
+\end{verbatim}
+Universal entry of positive seeds into the cycle remains open.
+
+\textbf{References and source.}
+\href{https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle}{Original preprint, Section 5} $\cdot$
+\href{https://github.com/ilakkmanoharan/LemmaPilot/tree/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle}{Pinned Lean source (b317a9e)}.
+\end{document}
