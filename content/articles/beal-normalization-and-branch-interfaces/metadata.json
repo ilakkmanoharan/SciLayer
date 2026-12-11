@@ -50,6 +50,10 @@
     {
       "label": "Zenodo archival DOI",
       "href": "https://doi.org/10.5281/zenodo.25076495"
+    },
+    {
+      "label": "alphaXiv AI Track",
+      "href": "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces"
     }
   ]
 }
