@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\usepackage[expansion=false]{microtype}
+\hypersetup{pdftitle={Exact Seed Residues from Repeated Collatz Parity Factors},pdfauthor={Ilakkuvaselvi Manoharan}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\title{\textbf{Exact Seed Residues from Repeated\\Collatz Parity Factors}}
+\author{Ilakkuvaselvi Manoharan\\Independent Researcher, Naperville, Illinois, USA\\
+\href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 10, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Under the shortcut Collatz map, identical length-\(L\) parity factors at positions \(i<j\) impose a divisibility condition on the two orbit states. We prove a converse using the prescribed affine branches. The formal state gap belongs to \(2^L\Z\) exactly when the seed realizes the entire parity prefix through length \(j+L\). Matching single bits already recover every sufficiently deep seed residue. For a fixed word, these congruences exclude every bounded seed set when its least positive prefix representatives are unbounded. With no descent imposed, the remaining non-eventually-periodic words correspond exactly to divergent positive orbits started at their minimum. Lean verifies the integer cancellation and gap-congruence steps. The divergent-orbit question remains open.
+\end{abstract}
+
+\section{Parity classes and formal states}
+Use the shortcut map \(T(x)=x/2\) on even integers and \(T(x)=(3x+1)/2\) on odd integers. A prescribed binary word \(w\) specifies compositions of the two rational affine formulas, even for integer seeds that do not realize its parities. Write
+\[
+ X_t(n)=\frac{A_t n+C_t}{2^t},\qquad A_t=3^{o_t},
+\]
+where \(o_t\) counts the ones before position \(t\). The initial values are \(A_0=1\), \(C_0=0\). An even branch leaves the numerator unchanged and increases the denominator exponent. An odd branch sends \(A_t\) to \(3A_t\) and \(C_t\) to \(3C_t+2^t\). A seed realizing the first \(t\) bits has \(X_t(n)=T^t(n)\).
+
+The parity-class theorem says each length-\(t\) prefix has one residue class modulo \(2^t\) \cite{terras,bernstein}. For completeness, assume the result for length \(t\). Adding \(2^t\) to a realizing seed preserves those \(t\) parities and changes \(X_t\) by \(A_t\), which is odd. Exactly one of the two lifts modulo \(2^{t+1}\) therefore has the prescribed next bit. The empty prefix starts the induction.
+
+\section{A converse from one matching pair}
+\begin{theorem}
+Suppose the length-\(L\) factors of \(w\) starting at positions \(i<j\) agree, with \(L\ge1\). Set \(k=j+L\) and choose any integer \(r\) realizing the prefix of length \(k\). For every integer \(n\),
+\[
+ X_j(n)-X_i(n)\in 2^L\Z \quad\Longleftrightarrow\quad n\equiv r\pmod{2^k}.
+\]
+\end{theorem}
+\begin{proof}
+Multiplication by \(2^j\) gives the integer-valued affine expression
+\[
+ E(n)=(A_j-2^{j-i}A_i)n+C_j-2^{j-i}C_i.
+\]
+The gap condition is equivalent to \(2^k\mid E(n)\). The actual states \(T^i(r)\) and \(T^j(r)\) belong to the same length-\(L\) parity class, so \(2^k\mid E(r)\). Subtracting this value reduces the test to \(2^k\mid (A_j-2^{j-i}A_i)(n-r)\). The coefficient is odd and therefore invertible modulo \(2^k\).
+\end{proof}
+\noindent
+For the word \(110\), the two initial ones match. Here \(X_1(n)-X_0(n)=(n+1)/2\). The requirement that this be an even integer recovers \(n\equiv3\pmod4\), the class for the prefix \(11\).
+
+\begin{corollary}
+Any family of matching pairs with unbounded endpoints \(j+L\) determines exactly the set of integer seeds realizing the infinite word. Pairs of length one suffice.
+\end{corollary}
+\begin{proof}
+Each pair imposes the prefix residue at its endpoint. Those residues are nested, so imposing them at unbounded depths imposes every prefix residue. Every position after the last first occurrence of a symbol has an earlier matching bit, which supplies length-one pairs at all later depths.
+\end{proof}
+
+\section{Repeating a block and excluding small gaps}
+For a fixed nonempty parity block with affine map \(F(x)=(Ax+C)/D\), let \(D=2^\ell\) and \(q=D-A\). If \(x_s\) denotes the state after \(s\) copies of the block, then \(D(qx_{s+1}-C)=A(qx_s-C)\). Iteration gives \(D^m(qx_m-C)=A^m(qx_0-C)\). Consequently \(D^m\mid qx_0-C\). Conversely, since \(q\) is odd, this condition defines one class modulo \(D^m\). The repeated word defines one class modulo the same modulus, so necessity makes these classes equal. When \(qx_0\ne C\), a positive seed satisfies \(x_0\ge (D^m-C)/|q|\). Thus a fixed expanding block, for which \(q<0\), cannot repeat forever from a positive seed. The positive fixed-point exception of a contracting block corresponds to a cycle.
+
+More generally, when any two length-\(L\) factors match along an actual orbit, the gap of their initial states is a multiple of \(2^L\). If its magnitude is strictly less than \(2^L\), those states are equal and the orbit is eventually periodic. On a fixed prefix class the test is an affine inequality in the starting seed and can exclude an entire interval of candidates for an aperiodic extension.
+
+\section{Bounded candidates and the divergent-orbit case}
+Let \(r_k\) be the least positive representative of the length-\(k\) prefix residue. Nesting makes \(r_k\) nondecreasing. If \(r_k\) is unbounded, then for every positive cap \(B\) there is a matched pair with \(r_{j+L}>B\). Its single exact gap test excludes every seed from 1 through \(B\). If \(r_k\) is bounded, it eventually stabilizes at a positive integer \(n\). That \(n\) realizes the entire word. It is unique because the difference between two such seeds would be divisible by arbitrarily large powers of two.
+
+Now require the word to be non-eventually-periodic and require no descent, meaning \(T^t(n)\ge n\) for every \(t\ge0\). A realizing orbit has distinct states, since a repeated state would force eventual periodicity. A sequence of distinct positive integers tends to infinity. Conversely a divergent positive orbit has a least value, and its tail starting there meets no descent. Its parity word is non-eventually-periodic: if a tail repeated a finite parity block, the same parity-class theorem would make the initial state of the tail and the state one block later congruent modulo every power of two. The states would be equal.
+
+This identifies the remaining class exactly. Its members are the parity words of divergent positive orbits started at their least value. For such an orbit, equal-factor gaps are nonzero multiples of \(2^L\); the strict inequality \(|X_j-X_i|<2^L\) used in a finite collision test can never hold. Thus repeated factors recover the full residue constraint, while the universal exclusion of this class is equivalent to ruling out divergent positive Collatz orbits. A separate exclusion is needed for nontrivial positive cycles. The argument uses classical parity coding; for previous work on repetition and factor complexity, see \cite{dubickas}.
+
+\section{Lean evidence and reproduction}
+Lean 4.33.1 in GitHub Codespaces checked \texttt{cancel\_odd} and \texttt{repeat\_residue}. Each reports \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound} under \texttt{\#print axioms}. The second theorem assumes divisibility at a known prefix realizer and verifies the algebraic equivalence. The parity-class argument and infinite-word corollaries above are mathematical proofs.
+
+Obtain \texttt{CollatzRepeatResidue.lean} from the \href{https://github.com/ilakkmanoharan/LemmaPilot/blob/9b212ed560ebc1fe36d00b88ab193ada1c9e8dda/activity/collatz-repeat-residue/CollatzRepeatResidue.lean}{pinned source}. In the Lean 4.33.1 mathlib environment used by the Codespaces verification, run
+\begin{verbatim}
+lake env lean /absolute/path/CollatzRepeatResidue.lean
+\end{verbatim}
+The research record includes the \href{https://github.com/ilakkmanoharan/LemmaPilot/pull/9}{repeating-block calculation}, the \href{https://github.com/ilakkmanoharan/LemmaPilot/pull/12}{finite aperiodic gap exclusions}, the \href{https://github.com/ilakkmanoharan/LemmaPilot/pull/15}{exact converse PR}, and the \href{https://github.com/lefttosolve2/open-math-agents/pull/251173}{Left to Solve research submission}.
+
+\paragraph{Writing disclosure.} This preprint was drafted with AI assistance from the research notes and Lean evidence.
+
+\begin{thebibliography}{9}
+\bibitem{terras} R. Terras, A stopping time problem on the positive integers, \emph{Acta Arithmetica} 30 (1976), 241--252. \href{https://doi.org/10.4064/aa-30-3-241-252}{DOI}.
+\bibitem{bernstein} D. J. Bernstein and J. C. Lagarias, The \(3x+1\) conjugacy map, \emph{Canadian Journal of Mathematics} 48 (1996), 1154--1169. \href{https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/3x-1-conjugacy-map/6975BB4A8C46CF6842217043AAF9EC13}{Publisher}.
+\bibitem{dubickas} A. Dubickas, On integer sequences generated by linear maps, \emph{Glasgow Mathematical Journal} 51 (2009), 243--252. \href{https://doi.org/10.1017/S0017089508004655}{DOI}.
+\end{thebibliography}
+\end{document}
