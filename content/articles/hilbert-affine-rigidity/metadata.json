@@ -1,0 +1,56 @@
+{
+  "slug": "hilbert-affine-rigidity",
+  "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
+  "abstract": "We study the Hilbert fractal-inspired residue-affine map and isolate orbits with seven growing steps per block. Their normalized return is a rational ceiling iteration restricted to three correction digits. A fixed rational affine map between two positive infinite trajectories must be the identity. Three time shifts of one surviving orbit cannot form an arithmetic progression, and four equally spaced normalized starts have a finite gap divisibility obstruction. Subset-sum arguments bound the seed of a hypothetical survivor and the separation of two distinct survivors. Lean verifies the supporting arithmetic and finite certificates. Individual fixed-seven survival and universal cycle entry remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/hilbert-affine-rigidity",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-10",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz-type dynamics",
+    "Hilbert map",
+    "Lean",
+    "rational-base dynamics",
+    "affine rigidity"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "orcid": "0009-0008-8073-5416"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-10",
+      "summary": "Initial preprint with exact statements, proofs, and audited Lean evidence"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/hilbert-affine-rigidity/hilbert-affine-rigidity.pdf"
+    },
+    {
+      "label": "Pinned Lean source",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean"
+    },
+    {
+      "label": "Lean axiom audit",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/AXIOMS.md"
+    },
+    {
+      "label": "Left to Solve supporting research",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+    }
+  ]
+}

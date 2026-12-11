@@ -1,0 +1,344 @@
+\documentclass[11pt]{article}
+\IfFileExists{lmodern.sty}{\usepackage[T1]{fontenc}\usepackage{lmodern}}{}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array,booktabs,tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map},
+  pdfauthor={Ilakkuvaselvi Manoharan},
+  pdfsubject={Number theory and arithmetic dynamics},
+  pdfkeywords={Collatz-type map, Hilbert curve, affine rigidity, residue lifting, Lean}
+}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Npos}{\mathbb{Z}_{>0}}
+\newcommand{\digits}{\{21,22,23\}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title{Affine Rigidity and Survivor Exclusions for the\\ Hilbert Collatz-Type Map}
+\author{Ilakkuvaselvi Manoharan\\
+  \small Independent Researcher, Naperville, Illinois, USA\\
+  \small \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 10, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study a Collatz-type map with designated cycle \(1\to3\to4\to1\).
+Exact residue lifting gives an exponential upper bound on the density of starts surviving a finite block horizon without strict descent or cycle entry. When every block has seven growing steps, the map reduces to the integer recurrence \(65536u_{i+1}=78125u_i+d_i\), where \(d_i\in\{21,22,23\}\). We prove that two positive infinite solutions related at each index by a fixed rational affine transformation must coincide, and that three distinct states from one such solution cannot be equally spaced. Any infinite solution starts at \(u_0\ge 10^{11989}\), and distinct solutions have starting gap at least \(10^{5990}\). A competing cycle of the original map has period at least \(1493\). We give paper proofs and identify the arithmetic declarations checked by Lean 4.33.1. Universal cycle entry and the existence of a single infinite seven-growth solution remain open.
+\end{abstract}
+
+\section{The map and its blocks}
+
+Write \(n=4q+r\) with \(0\le r<4\). The Hilbert Collatz-type map \(H\colon\Npos\to\Npos\), introduced in \cite{fractals} and proposed as a cycle-entry problem in \cite{proposal}, is
+\[
+H(4q+r)=
+\begin{cases}
+q & r=0,\\
+5q+3 & r=1,\\
+4q+4 & r=2,3.
+\end{cases}
+\]
+Its designated cycle \(C=\{1,3,4\}\) is traversed as \(1\to3\to4\to1\). The question is whether every positive start enters \(C\). This question concerns \(H\), which has a different definition from the classical Collatz map. The parity coding of the classical system \cite{bernstein} is a precedent for representing iteration by nested congruence classes.
+
+Use shifted coordinates \(x=n+7\) and \(\alpha=5/4\). At a block start uniquely write \(x=4^k u\), where \(4\nmid u\), and let \(s=u\bmod 4\in\{1,2,3\}\). A block is the \(k\) successive applications of the \(r=1\) branch, the \(r=2\) or \(r=3\) step if needed, and one application of the \(r=0\) branch. In shifted coordinates the \(r=1\) branch multiplies by \(\alpha\), so the state after the growing steps is \(y=5^k u\equiv s\bmod4\). For \(s=3\), \(y-7\) is already divisible by four. For \(s=1,2\) the intermediate unshifted state becomes \(y-4-s\), also divisible by four. Dividing and shifting back gives the common block formula
+\begin{equation}
+x^+=\frac{\alpha^k x+24-s}{4}.
+\label{eq:block}
+\end{equation}
+In particular, for \(x=4^k(s+4t)\) the endpoint is
+\begin{equation}
+x^+=5^k t+\frac{5^k s+24-s}{4}.
+\label{eq:parblock}
+\end{equation}
+
+\begin{lemma}[Residue class of a prefix]\label{lem:prefix}
+For a specified \(B\)-block word \((k_0,s_0),\ldots,(k_{B-1},s_{B-1})\), write \(K_B=\sum_{i<B}k_i\). Its shifted positive starts \(x\ge8\) form a single residue class modulo \(4^{B+K_B}\), restricted to \(x\ge8\). This class has natural density \(4^{-B-K_B}\).
+\end{lemma}
+\begin{proof}
+The empty word has the unrestricted class. For the induction, a realized prefix has starts \(x=r+4^{B+K_B}t\) and endpoint \(y+5^{K_B}t\), by composing \eqref{eq:block}. Here \(r\) is the least strictly positive representative and \(y\) is the integer endpoint given by the affine block formulas at this representative. We may apply these formulas to all sufficiently large \(t\), which gives the actual orbits. A child block \((k,s)\) requires \(y+5^{K_B}t\equiv 4^k s\bmod 4^{k+1}\). Since \(5^{K_B}\) is coprime to the modulus, this determines one residue class for \(t\). Substituting that class into the start and endpoint formulas proves the induction. For any positive state in the resulting class with \(x\ge8\), the same stepwise congruences enforce the given block word. A single class modulo \(4^{B+K_B}\) has the stated density.
+\end{proof}
+
+Say that a start survives \(B\) blocks if it completes them without either entering \(C\) or falling strictly below its original unshifted start. Including the last block endpoint is part of this definition.
+
+\begin{theorem}[Finite-horizon survivor density]\label{thm:density}
+For \(B\ge1\) the upper natural density of starts surviving \(B\) blocks is at most \(\frac12(3/128)^B\). The set of starts surviving all block horizons has natural density zero.
+\end{theorem}
+\begin{proof}
+For a survivor with \(x_0\ge500\), every block start stays at least \(500\). Formula \eqref{eq:block} gives \(x_{i+1}\le(\alpha^{k_i}/4)(523/500)x_i\). If \(K_B\le6B\), then
+\[
+\frac{x_B}{x_0}\le
+  \left(\frac{\alpha^6}{4}\frac{523}{500}\right)^B
+  =\left(\frac{8171875}{8192000}\right)^B<1,
+\]
+contradicting survival. Thus \(K_B\ge6B+1\).
+
+By Lemma \ref{lem:prefix}, a word has weight equal to the product of weights \(4^{-k-1}\) for its individual letters \((k,s)\). The total one-letter weight is \(3\sum_{k\ge0}4^{-k-1}=1\), and the corresponding sum weighted by \(2^k\) is \(3/2\). At each fixed \(B\), the word classes are disjoint and their weights sum to one. To pass from finite sums to any union of classes, take finite collections whose weights approach one and bound the density omitted by their complements. The total weight with \(K_B\ge6B+1\) is thus at most
+\[
+  2^{-6B-1}\left(\frac32\right)^B
+   =\frac12\left(\frac{3}{128}\right)^B.
+\]
+The starts with \(x_0<500\) form a finite set. Taking \(B\to\infty\) proves the density-zero conclusion.
+\end{proof}
+
+The density bound leaves open whether a particular start survives every block horizon. The following two mechanisms exclude explicit families of infinite words.
+
+\begin{proposition}[Repeated words and positive lifts]\label{prop:pointwise}
+Suppose an infinite block word has two occurrences of a length-\(L\) word at indices \(i<j\), followed by a first disagreement between their suffixes, and let \(G\) be the sum of growing counts in the matching word. Every positive start realizing the word through that disagreement satisfies
+\[
+ x_0>\frac{4^{L+G}}{\alpha^{K_j}}.
+\]
+For words with exactly seven growing steps per block, take \(Q=4^8\), \(P=5^7\). If \(r_B\in[1,Q^B]\) is the least positive representative for the first \(B\) blocks, then \(r_{B+1}=r_B+Q^B q_B\) with \(0\le q_B<Q\). Infinitely many positive \(q_B\) exclude any fixed positive start.
+\end{proposition}
+\begin{proof}
+The agreeing occurrences give \(x_i\equiv x_j\bmod 4^{L+G}\) by Lemma \ref{lem:prefix}. Determinism and the disagreement give \(x_i\ne x_j\). On the other hand, \eqref{eq:block} and \(x_i\ge8\) imply \(x_{i+1}\le\alpha^{k_i}x_i\), so \(|x_j-x_i|<\max(x_i,x_j)\le \alpha^{K_j}x_0\). The first bound follows.
+
+For the lifting statement, write the endpoint along the prefix class \(x=r_B+Q^B t\) as \(y_B+P^B t\). An appended exit \(s\) forces \(y_B+P^B t\equiv4^7s\bmod Q\), determining \(q_B=t\bmod Q\). The chosen representatives are nondecreasing. Any fixed positive start belonging to every prefix class must equal the representative once \(Q^B\) exceeds it. This proves the exclusion and also shows that eventual stabilization is equivalent to an integer realizing the word.
+\end{proof}
+
+For example, take every \(k_i=7\) and let \(s_i=3-\tau(i)\), where \(\tau(i)\) is the parity of the number of ones in the binary expansion of \(i\). For every power of two \(L\), the first \(L\) letters match those at offset \(3L\), and the suffixes disagree at relative index \(2L\). Proposition \ref{prop:pointwise} forces \(x_0>(4^8/\alpha^{21})^L\), which tends to infinity. A different example uses the marker \(1\) to begin each record, a binary encoding of its increasing record number in symbols \(2,3\), an arbitrary letter from \(\{2,3\}\), and one final letter chosen from \(\{2,3\}\) to give the larger lift digit. The two possible lift digits are distinct, and the larger is positive. Thus no fixed start realizes the resulting word. A repeated word containing two markers must match a whole record, including the unique binary tag, and hence the two starts would coincide. Repeats at distinct positions \(i<j\) have length \(O(\log(j+2))\), too short to make the repeated-word estimate unbounded. Every finite prefix of both examples admits arbitrarily large starts. These starts survive the finite prefix, since the seven growing steps, the intermediate exit when present, and the net block return stay above their initial start.
+
+\section{The fixed-seven recurrence}
+
+Suppose each block has \(k=7\). At its start write \(x_i=4^7u_i\) and define
+\[
+ P=5^7=78125,\qquad Q=4^8=65536,\qquad
+ h=P-Q=12589,\qquad \lambda=P/Q.
+\]
+When the endpoint is divisible by \(4^7\), \eqref{eq:block} becomes
+\begin{equation}
+Q u_{i+1}=P u_i+d_i,\qquad d_i=24-(u_i\bmod 4)\in\digits.
+\label{eq:seven}
+\end{equation}
+Conversely, a positive integer trajectory satisfying the equality with \(d_i\in\digits\) has \(u_i\bmod4=24-d_i\ne0\) by reduction modulo four, so it is an exactly seven-growth trajectory. We call an infinite positive integer solution a fixed-seven survivor. The two equivalent one-step formulations are restricted ceiling iteration \(u_{i+1}=\lceil Pu_i/Q\rceil\), with \(u_i\bmod Q\in\{13431,42797,60882\}\), and, on writing \(v_i=u_i+1\),
+\[
+ v_{i+1}=\lfloor Pv_i/Q\rfloor,\qquad (Pv_i)\bmod Q\in\{12566,12567,12568\}.
+\]
+Indeed, the inverse of \(P\) modulo \(Q\) is \(18085\), and \(Pu_i+d_i\equiv0\bmod Q\) yields the ceiling input classes. The floor remainder is \(h-d_i\). The restricted ceiling problem belongs to the class discussed by Dubickas and Mossinghoff \cite{zm} and by Andrieu, Eliahou, and Vivion \cite[Question~3.12]{normality}. Equidistribution modulo \(Q\) of the unrestricted ceiling orbit, if proved as in \cite[Conjecture~1.6]{normality}, would exclude a fixed-seven survivor.
+
+\begin{proposition}[A checked finite exclusion]\label{prop:finite}
+If \(u_0,\ldots,u_7\) are positive integers satisfying seven transitions of \eqref{eq:seven}, then
+\[
+u_0\ge5555832804030618800882513097847.
+\]
+Equivalently, the corresponding original start satisfies
+\[
+ n_0=4^7u_0-7\ge 91026764661237658433659094595125241.
+\]
+\end{proposition}
+\begin{proof}
+Composing \(B\) transitions gives \(Q^B u_B=P^B u_0+C_B\), where \(C_0=0\) and \(C_{B+1}=P C_B+Q^B d_B\). Generate the \(3^7=2187\) offsets at \(B=7\) by this recurrence. The checked inverse \(I=2590163480601456067600454736950925\) satisfies \(I P^7\equiv1\bmod Q^7\). For every one of the generated offsets \(C\), the finite certificate checks \((IC)\bmod Q^7\le Q^7-5555832804030618800882513097847\). Because \(u_0+IC\equiv0\bmod Q^7\), every smaller positive start would give a residue strictly between zero and \(Q^7\), a contradiction. The finite enumeration and implication are kernel checked in \cite{evidence}.
+\end{proof}
+
+\begin{proposition}[Complexity restriction]\label{prop:complex}
+For a fixed-seven survivor and all sufficiently large \(L\), the first \(63L+1\) windows of length \(L\) in its digit sequence are pairwise distinct. In particular no eventually periodic digit sequence occurs.
+\end{proposition}
+\begin{proof}
+The recurrence gives \(u_{i+1}>u_i\) and \(u_{i+1}+1\le\lambda(u_i+1)\). If two windows of length \(L\) match at \(i<j\), the composed recurrences imply \(Q^L\mid P^L(u_j-u_i)\). Coprimality gives \(Q^L\le u_j-u_i\). For \(j\le63L\) this would imply \(Q^L\le\lambda^{63L}(u_0+1)\), which fails for large \(L\) because the exact integer comparison \(P^{63}<Q^{64}\) gives \(\lambda^{63}<Q\).
+\end{proof}
+
+This is a numerical specialization of the factor-complexity phenomenon for integer sequences generated by rational ceiling iteration \cite{dubickas}.
+
+\section{Rigidity of positive infinite solutions}
+
+\begin{theorem}[Four equally spaced starts]\label{thm:four}
+Let four normalized starts lie in arithmetic progression with a common positive gap \(g_0\). If all four complete \(T\) transitions of \eqref{eq:seven}, then \(Q^T\mid g_0\). Four distinct fixed-seven survivors cannot have equally spaced starts.
+\end{theorem}
+\begin{proof}
+The second difference \(W\) of three adjacent states evolves by \(QW^+=PW+E\), with \(|E|\le4\) because the corrections lie in \(\digits\). If \(W=0\), integrality and \(4<Q\) imply \(W^+=E=0\). Applied to both adjacent triples this preserves the state progression and makes the four corrections an integer progression inside \(\digits\). These four corrections are therefore equal. It follows by subtraction that the gap evolves by \(Qg^+=Pg\). After \(T\) transitions \(Q^Tg_T=P^Tg_0\), proving the result by coprimality.
+\end{proof}
+
+\begin{theorem}[Affine rigidity]\label{thm:affine}
+Let \(u_i\) and \(v_i\) be fixed-seven survivors. If fixed rational numbers \(a,b\) satisfy \(v_i=a u_i+b\) for all \(i\ge0\), then \(a=1\) and \(b=0\).
+\end{theorem}
+\begin{proof}
+Both sequences strictly increase, so \(a>0\). Write their corrections as \(d_i,e_i\), respectively. Substitution gives \(e_i=a d_i-hb\). The corrections \(d_i\) cannot be constant. If every \(d_i=d\), the positive integers \(z_i=h u_i+d\) would satisfy \(Qz_{i+1}=Pz_i\), implying \(Q^T\mid z_0\) for all \(T\). Equivalently, the four sequences \(u_i+j z_i\) for \(j=0,1,2,3\) would satisfy \eqref{eq:seven} with correction \(d\), contradicting Theorem \ref{thm:four}.
+
+Choose two indices with distinct source corrections. Subtracting \(e_i=a d_i-hb\) at those indices shows that \(a\in\{1/2,1,2\}\), because nonzero differences between values from \(\digits\) have absolute value one or two. Write \(a=p/q\) in lowest terms. The number \(c=qb=qv_i-pu_i\) is an integer, and
+\[
+ q e_i=p d_i-hc.
+\]
+For the three possible slopes \(|p d_i-q e_i|\le25<h\), so \(c=0\). Since \(p d_i=q e_i\) and all corrections lie in \(\digits\), the ratios \(2\) and \(1/2\) are impossible. Thus \(p=q=1\) and \(b=0\).
+\end{proof}
+
+\begin{theorem}[No equally spaced time shifts]\label{thm:three}
+Three distinct states in one fixed-seven survivor cannot form an arithmetic progression.
+\end{theorem}
+\begin{proof}
+Suppose \(u_a+u_{a+k}=2u_{a+j}\) with \(0<j<k\). The second difference evolves as in Theorem \ref{thm:four}, so \(u_{a+t}+u_{a+t+k}=2u_{a+t+j}\) for all \(t\ge0\). The sequence \(u_i/\lambda^i\) is increasing by \eqref{eq:seven} and bounded above by \(u_0+1\) since \(u_{i+1}+1\le\lambda(u_i+1)\). It therefore converges to a positive limit. Dividing the midpoint relation by \(\lambda^{a+t}\) and taking \(t\to\infty\) gives \(1+\lambda^k=2\lambda^j\). This implies \(Q^k+P^k=2P^jQ^{k-j}\), which is impossible modulo \(Q\).
+\end{proof}
+
+Theorems \ref{thm:affine} and \ref{thm:three} rule out obtaining four equally spaced survivors by fixed affine transformations or by collecting tail states of one survivor. The constant-correction construction in the proof of Theorem \ref{thm:affine} would give such an obstruction, so it identifies a special case in which the four-seed argument applies without any further assumptions.
+
+\section{Lower bounds by subset-sum collisions}
+
+\begin{lemma}[Finite linear relations]\label{lem:subset}
+Let \(w_i\) be a strictly increasing sequence of positive integers satisfying \(Qw_{i+1}=Pw_i+f_i\). Suppose \(|f_i-c|\le R\) for some fixed integer \(c\) and all \(i\). For every \(m\ge1\) with \(mR<Q\), the \(2^m\) subsets of the first \(m\) terms have distinct pairs consisting of their cardinality and sum.
+\end{lemma}
+\begin{proof}
+Suppose two distinct subsets have the same cardinality and sum. Let \(c_j\in\{-1,0,1\}\) be the difference of their indicator functions, and let \(F_i=\sum_{j=0}^{m-1}c_j w_{i+j}\). Then \(F_0=0\), \(\sum_j c_j=0\), and
+\[
+ QF_{i+1}=PF_i+\sum_{j=0}^{m-1}c_j(f_{i+j}-c).
+\]
+The sum on the right after \(PF_i\) has absolute value at most \(mR<Q\). If \(F_i=0\), divisibility by \(Q\) forces \(F_{i+1}=0\). Thus every \(F_i\) vanishes.
+
+Let \(r\) be the largest \(j\) with \(c_j\ne0\). For each \(j\), composing \(j\) steps gives \(Q^j w_{i+j}=P^j w_i+C_{i,j}\), where \(C_{i,j}\) is bounded independently of \(i\) because the corrections are bounded. Consequently
+\[
+ Q^r F_i=Ww_i+\sum_{j=0}^{r}c_j Q^{r-j} C_{i,j},
+ \qquad W=\sum_{j=0}^{r}c_jP^jQ^{r-j}.
+\]
+We have \(W\equiv c_rP^r\bmod Q\) and \(c_r=\pm1\), so \(W\ne0\). Since \(F_i=0\), the bounded second sum would bound \(w_i\), contradicting growth of the strictly increasing integer sequence.
+\end{proof}
+
+\begin{theorem}[Survivor seed and pair gap]\label{thm:gap}
+Every fixed-seven survivor has normalized start \(u_0\ge10^{11989}\). If two distinct normalized starts \(u_0<v_0\) both survive, then \(v_0-u_0\ge10^{5990}\).
+\end{theorem}
+\begin{proof}
+For either case consider a positive sequence \(w_i\) satisfying the hypotheses of Lemma \ref{lem:subset} and \(w_{i+1}+1\le\lambda(w_i+1)\). The number of possible pairs of cardinality and sum for the first \(m\) terms is at most \((m+1)(m w_{m-1}+1)\). The growth bound shows that, if \(w_0+1\le10^A\), the ratio between this number of pairs and \(2^m\) is at most
+\begin{equation}
+ m(m+1)(3/5)^m\,10^A,
+\label{eq:count}
+\end{equation}
+using \(\lambda<6/5\). If \eqref{eq:count} is less than one, the pigeonhole principle contradicts Lemma \ref{lem:subset}.
+
+For the first result, let \(w_i=u_i\), so \(c=22\), \(R=1\), and use \(m=60000\), \(A=11989\). Since \(m(m+1)<10^{10}\) and \((3/5)^5<1/10\), \eqref{eq:count} is less than \(10^{10-12000+11989}<1\).
+
+For the second result take \(w_i=v_i-u_i\). Subtraction of the two recurrences gives \(Qw_{i+1}=Pw_i+(e_i-d_i)\) with \(|e_i-d_i|\le2\). For \(w_i\ge1\), \((P-Q)w_i>2\) implies \(w_{i+1}>w_i\), and \(e_i-d_i<P-Q\) implies \(w_{i+1}+1\le\lambda(w_i+1)\). Apply Lemma \ref{lem:subset} with \(c=0\), \(R=2\), and \(m=30000\), so \(mR=60000<Q\). For \(A=5990\) the bound \eqref{eq:count} is less than \(10^{9-6000+5990}<1\), because \(30000\cdot30001<10^9\). This gives the asserted pair gap.
+\end{proof}
+
+In the original coordinate \(n_0=4^7u_0-7\), these bounds become \(n_0\ge4^7\cdot10^{11989}-7\) and pair gap at least \(4^7\cdot10^{5990}\).
+
+\section{A conditional rational-base obstruction}
+
+\begin{proposition}\label{prop:base}
+The existence of a fixed-seven survivor would imply that some positive real number has seven distinct expansions in rational base \(P/Q\) in the representation-tree sense of Akiyama, Frougny, and Sakarovitch \cite{afs}. In particular, Akiyama's conjectured bound of two expansions \cite[Conjecture~3.9]{normality} would rule out fixed-seven survivors.
+\end{proposition}
+\begin{proof}
+Pass to a tail with \(u_0\ge7\). For \(j=0,\ldots,6\), set \(w_i^{(j)}=u_i-j\). These nonnegative paths satisfy
+\[
+ Qw_{i+1}^{(j)}=Pw_i^{(j)}+e_i^{(j)},\qquad
+ e_i^{(j)}=d_i+jh\in\{0,\ldots,P-1\},
+\]
+since \(23+6h<P\). An edge in the representation tree is exactly such an integer transition with an allowed digit. Prepend a finite representation of each \(w_0^{(j)}\) and pad the seven prefixes with leading zeroes to the same length \(\ell\). The infinite words are valid paths from zero, and their prefixes are distinct because they represent distinct integers. With the radix point before the common-length prefixes their values are \(\lambda^{-\ell}\lim_{i\to\infty} w_i^{(j)}/\lambda^i\). These limits are all positive and equal because the terms differ by fixed integers and \(u_i/\lambda^i\) converges to a positive limit.
+\end{proof}
+For these constants, the published unconditional multiplicity bound is seven, by \cite[Proposition~37]{afs} with \(k=6>(Q-1)/(P-Q)\). Thus the unconditional result is consistent with the seven paths. The translated paths need the larger rational-base digit set, whereas fixed-seven Hilbert trajectories require digits in \(\digits\).
+
+\section{Competing cycles}
+
+\begin{theorem}\label{thm:cycle}
+Any positive periodic orbit of \(H\) disjoint from \(C\) has least period at least \(1493\) ordinary steps.
+\end{theorem}
+\begin{proof}
+The minimum of a competing cycle occurs immediately after division by four, because every other branch strictly increases. It is thus a block boundary. Let \(x_{\min}\) be its shifted value. For \(k\le6\), a block descends if \((4-\alpha^k)x>23\), by \eqref{eq:block}. For \(k=0\) use \(x\ge8\). For \(k=1\) use \(x\ge12\) outside the exception \(x=8\) in \(C\). For \(2\le k\le6\), use \(x\ge4^k\) and \(4^{k+1}-5^k>23\). Hence at the minimum \(k\ge7\). The only possible \(x_{\min}<4^{10}\) would be \(4^7q\) for \(q=1,\ldots,63\). The finite certificate \code{hilbert\_small\_starts\_divisible\_after\_shift} checks that each corresponding start \(4^7q-7\) falls below itself within 24 steps. Therefore \(x_{\min}\ge4^{10}\).
+
+Let \(B\) be the number of blocks in one least period and \(K\) the total growing count. Equation \eqref{eq:block} gives \(\alpha^{k_i}x_i=4x_{i+1}-(24-s_i)\). Dividing by \(x_{i+1}\) and taking the product over the cycle yields
+\[
+ (4-23/4^{10})^B\le \alpha^K<4^B.
+\]
+The checked comparisons \(\alpha^{497}<(4-23/4^{10})^{80}\) and \(4^{127}<\alpha^{789}\) yield \(497/80<K/B<789/127\). The two fractions have determinant one, and therefore
+\[
+ B=127(80K-497B)+80(789B-127K)\ge207.
+\]
+The strict lower bound for \(K/B\) gives \(K\ge1286\). Each block has at least one exit step, so the least period is at least \(K+B\ge1493\).
+\end{proof}
+Cyclic products and rational-approximation bounds have precedent in the study of rational Collatz cycles \cite{halbeisen}.
+
+\section{Lean evidence and reproducibility}
+
+The public supporting research record \cite{evidence} archives the exact source from LemmaPilot PR~14 and its printed axiom audit. The pinned source and audit are linked below, along with the precise environment used to recheck them. The checker accepted 33 reported declarations. All reported dependencies belong to \(\{\code{propext},\code{Classical.choice},\code{Quot.sound}\}\), with no reported \code{sorryAx}. These are proof dependencies, and the paper introduces no new axiom.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{0.30\linewidth}X@{}}
+\toprule
+Result & Formal scope \\
+\midrule
+Finite block and cycle bounds &
+The restricted recurrence equivalence, composed offsets, seven-transition seed exclusion, 63 descent checks, and cycle ratio and length arithmetic are kernel checked. The density argument and the assembly of the cycle-length deduction are paper arguments. \\
+Residue lifts and complexity &
+Spacing of residue-class members, distinct child lifts, growth and comparison constants, and the obstruction for aligned distinct tags are kernel checked. The infinite word constructions, density counting, and factor-complexity deduction are paper arguments. \\
+Affine and midpoint rigidity &
+The digit identity, discrete slope classification, affine rigidity under two different digits, constant-digit gap divisibility, midpoint propagation, and nonzero rational-power coefficient are checked. The full trajectory deductions use these results as proved above. \\
+Survivor gaps and rational bases &
+The pair-gap recurrence, growth inequalities, zero propagation, count constants, four-seed gap divisibility, and shifted digit bounds are checked. The subset-sum pigeonhole argument and representation-tree consequence are paper proofs. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent\textbf{Pinned evidence.}
+\href{https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean}{Lean source}
+and
+\href{https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/AXIOMS.md}{all 33 printed axiom reports}.
+Use GitHub Codespaces with Lean 4.33.1, Formal Conjectures commit
+\href{https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53}{\code{9097e2f90e66}},
+and Mathlib commit
+\href{https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474}{\code{0df444a360ea}}, with the pinned Mathlib cache restored. Run the following from that checkout, passing the path to the archived file.
+\begin{verbatim}
+lake env lean /absolute/path/to/hilbert-density-arithmetic.lean
+\end{verbatim}
+
+\section{Open questions}
+
+The density-zero result leaves exceptional positive starts possible. For the fixed-seven case the remaining question is whether any positive orbit of restricted rational ceiling iteration can stay in its three allowed classes indefinitely. This remains open even above the seed lower bound and with the complexity and additive restrictions proved here. More general possible survivors can use varying growing-run lengths, to which the fixed-seven rigidity theorems do not apply. The cycle bound leaves competing periods of length \(1493\) or greater. Universal entry into \(C\) remains open.
+
+\paragraph{AI-assistance disclosure.}
+OpenAI Codex assisted with manuscript drafting and organization, and with mapping the paper proofs to the archived Lean declarations. The formal verification reported here comes from the documented Lean kernel run.
+
+\begin{thebibliography}{99}
+\bibitem{afs}
+S.~Akiyama, C.~Frougny, and J.~Sakarovitch.
+Powers of rationals modulo 1 and rational base number systems.
+\emph{Israel Journal of Mathematics} 168 (2008), 53--91.
+\href{https://perso.telecom-paristech.fr/jsaka/PUB/Files/RBNS-rev.pdf}{Author's copy}.
+
+\bibitem{normality}
+M.~Andrieu, S.~Eliahou, and L.~Vivion.
+A normality conjecture on rational base number systems.
+\href{https://arxiv.org/abs/2510.11723v2}{arXiv:2510.11723v2}.
+
+\bibitem{bernstein}
+D.~J.~Bernstein and J.~C.~Lagarias.
+The \(3x+1\) conjugacy map.
+\emph{Canadian Journal of Mathematics} 48 (1996), 1154--1169.
+\href{https://doi.org/10.4153/CJM-1996-060-x}{DOI}.
+
+\bibitem{dubickas}
+A.~Dubickas.
+On integer sequences generated by linear maps.
+\emph{Glasgow Mathematical Journal} 51 (2009), 243--252.
+\href{https://doi.org/10.1017/S0017089508004655}{DOI}.
+
+\bibitem{zm}
+A.~Dubickas and M.~J.~Mossinghoff.
+Lower bounds for \(Z\)-numbers.
+\emph{Mathematics of Computation} 78 (2009), 1837--1851.
+\href{https://doi.org/10.1090/S0025-5718-09-02211-X}{DOI}.
+
+\bibitem{halbeisen}
+L.~Halbeisen and N.~Hungerb\"uhler.
+Optimal bounds for the length of rational Collatz cycles.
+\emph{Acta Arithmetica} 78 (1997), 227--239.
+\href{https://doi.org/10.4064/aa-78-3-227-239}{DOI}.
+
+\bibitem{fractals}
+I.~Manoharan.
+Twelve fractal-inspired Collatz-type maps.
+Preprint, 2026.
+\href{https://doi.org/10.5281/zenodo.25028717}{DOI}.
+
+\bibitem{proposal}
+I.~Manoharan.
+Hilbert curve Cycle-Entry Conjecture.
+\href{https://github.com/lefttosolve2/open-math-agents/pull/242558}{Left to Solve proposal \#242558}, 2026.
+
+\bibitem{evidence}
+I.~Manoharan.
+Hilbert cycle research, exact residue lifts and survivor exclusions.
+\href{https://github.com/lefttosolve2/open-math-agents/pull/251063}{Left to Solve supporting research PR \#251063}, 2026.
+\end{thebibliography}
+\end{document}
