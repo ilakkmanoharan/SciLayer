@@ -1,0 +1,12 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+473654422dc1129be43f2e0e9d46c743b38539605abecf91013308150d126a15  CollatzTailDensity.lean
+48c4bcd92e4789e9b14f4dcc0f45cc0ba9acdb16f257a94a9c35af71f1c68420  CollatzTailDensityCutoff.lean
+'CollatzTailDensity.shortcut_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.densitySlack_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.residue27_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.product_above_cutoff' depends on axioms: [propext, Quot.sound]
+'CollatzTailDensity.densitySlack_hits_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.small_seed_hits_one' depends on axioms: [propext, Quot.sound]
+'CollatzTailDensity.densitySlack_iff_hits_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.small_tail_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.residue27_q9_densitySlack' depends on axioms: [propext, Quot.sound]

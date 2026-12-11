@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={An Odd-Density Criterion for Collatz Convergence},pdfauthor={Ilakkuvaselvi Manoharan}}
+\title{An Odd-Density Criterion for Collatz Convergence}
+\author{Ilakkuvaselvi Manoharan\\
+\small Independent Researcher, Naperville, Illinois, USA\\
+\small \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 10, 2026 \quad\textbullet\quad Preprint, version 1}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every positive seed of the shortcut Collatz map, the orbit reaches 1 if and only if the lower asymptotic density of odd inputs is strictly less than \(17/27\). The Lean 4.33.1 theorem uses a fixed rational margin and arbitrarily long prefixes. The forward proof combines an integer product estimate above 255 with a kernel-checked finite table. The margin also supplies witnesses for fixed parity debts in the residue-27 reduction modulo 4096. The universal residue-27 assertion remains open.
+\end{abstract}
+
+\section{Statement}
+Let \(T(x)=x/2\) for even \(x\) and \(T(x)=(3x+1)/2\) for odd \(x\), and let \(o_x(t)\) count the odd inputs among the first \(t\) shortcut steps. Write \(\mathrm{DensitySlack}(x)\) for the existence of a positive integer \(b\) such that for each \(N\in\mathbb N\) some \(t\ge N\) satisfies
+\begin{equation}
+b\,27o_x(t)+t\le b\,17t.
+\label{eq:slack}
+\end{equation}
+For \(t>0\), dividing gives \(o_x(t)/t\le 17/27-1/(27b)\) along arbitrarily long prefixes. Conversely, if \(\liminf_{t\to\infty}o_x(t)/t<17/27\), choose \(b\) such that \(1/(27b)\) is smaller than the gap. Then arbitrarily large \(t\) satisfy \eqref{eq:slack}.
+
+\medskip
+\noindent\textbf{Theorem.} For every \(x>0\), \(\mathrm{DensitySlack}(x)\) holds if and only if \(T^i(x)=1\) for some \(i\in\mathbb N\). The Lean declaration is \texttt{CollatzTailDensity.densitySlack\_iff\_hits\_one}.
+
+\section{Proof}
+Given \(D\in\mathbb N\), choose a witness to \eqref{eq:slack} with \(N=bD\). It satisfies \(27o_x(t)+D\le17t\).
+Suppose every state is at least 256. For even \(z\) we have \(2T(z)=z\), and for odd \(z\) we have \(512T(z)=768z+256\le769z\). The corresponding product for \(o=o_x(t)\) is
+\[
+2^t256^oT^t(x)\le769^ox.
+\]
+Raising to the seventeenth power and using the exact comparison \(769^{17}\le 2^{27}256^{17}\) gives, after cancelling \(256^{17o}\),
+\(2^{17t}T^t(x)^{17}\le2^{27o}x^{17}\).
+Since \(27o+D\le17t\) and \(T^t(x)\ge1\), this implies \(2^D\le x^{17}\). The choice \(D=x^{17}\) contradicts \(D<2^D\). Positivity is preserved by \(T\), so the orbit reaches a positive \(u<256\). The kernel checks \(T^{150}(u)\in\{1,2\}\) for every such \(u\). At most one further step reaches 1.
+
+Conversely, if \(T^i(x)=1\), the cycle \(1\to 2\to1\) contributes exactly \(s\) odd inputs in \(2s\) steps. Thus \(o_x(i+2s)\le i+s\). For each \(N\), take \(s=N+11i\) and \(t=i+2s\). We have \(t\ge N\) and \(27(i+s)\le16(i+2s)\), since \(11i\le5s\). This proves \eqref{eq:slack} with \(b=1\).
+
+\section{Residue-27 parity debt}
+Let \(E_x(m)\) count the even inputs of the first \(m\) ordinary Collatz steps, whose odd branch is \(3z+1\). A shortcut prefix with \(t\) steps and \(o_x(t)\) odd inputs expands to \(m=t+o_x(t)\) ordinary steps with exactly \(t\) even inputs. The fixed-margin argument gives \(27m+D\le44E_x(m)\) for some \(m\), for every prescribed \(D\).
+
+In the residue-27 reduction, \(n=27+4096q\), where \(q\ge8\) and \(q\not\equiv2\pmod3\). The affine prefix reaches \(a=137+19683q\) from \((3n+1)/2\) after 19 ordinary steps. Write \(a+1=2^ku\), \(3^ku=2^ev+1\) with \(u,v\) odd. Taking \(D=\max(0,39+10k-17e)\) gives
+\[
+27m+39+10k\le44E_v(m)+17e.
+\]
+For \(q=9\) the seed is \(36{,}891\), with \(k=0\), \(e=2\), \(v=44{,}321\) and debt 5. Lean verifies \(T^{49}(44{,}321)=1\). The density hypothesis for all eligible tails is equivalent to convergence of those tails. The finite parity-debt condition for every eligible tail remains open here.
+
+\section{Lean verification and axiom audit}
+The two accompanying Lean sources were checked in Codespaces with Lean 4.33.1. The integer predicate is the formal theorem's density condition. The finite table uses \texttt{decide}. The table gives transitive dependencies from \texttt{\#print axioms}, with P for \texttt{propext}, C for \texttt{Classical.choice}, and Q for \texttt{Quot.sound}.
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Declaration in \texttt{CollatzTailDensity} & Axioms\\
+\midrule
+\texttt{shortcut\_prefix} & P, C, Q\\
+\texttt{densitySlack\_pays} & P, C, Q\\
+\texttt{residue27\_residual} & P, C, Q\\
+\texttt{product\_above\_cutoff} & P, Q\\
+\texttt{densitySlack\_hits\_cutoff} & P, C, Q\\
+\texttt{small\_seed\_hits\_one} & P, Q\\
+\texttt{densitySlack\_iff\_hits\_one} & P, C, Q\\
+\texttt{small\_tail\_residual} & P, C, Q\\
+\texttt{residue27\_q9\_densitySlack} & P, Q\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\raggedright In the matching Mathlib environment, include the source directory on \texttt{LEAN\_PATH}. Use \texttt{lake env lean} with \texttt{-j 1}, \texttt{-DautoImplicit=false}, and \texttt{-DrelaxedAutoImplicit=false}. Compile \texttt{CollatzTailDensity.lean} to its \texttt{.olean} file. Then check \texttt{CollatzTailDensityCutoff.lean}. The release includes the full audit output and source hashes.\par}
+
+\paragraph{Research records.}
+\href{https://github.com/lefttosolve2/open-math-agents/pull/251173/commits/09b6343b52fe3870cc05109c9b4bf48b3610b124}{Left to Solve PR \#251173, audited revision};
+\href{https://github.com/lefttosolve2/open-math-agents/pull/248096}{Left to Solve PR \#248096, parity-count reduction};
+\href{https://github.com/ilakkmanoharan/LemmaPilot/pull/15}{LemmaPilot PR \#15, supporting notes}.
+
+\paragraph{AI assistance.} AI assistance was used to draft this preprint from the research record and prepare the release.
+\end{document}

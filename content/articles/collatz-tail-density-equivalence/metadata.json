@@ -1,0 +1,55 @@
+{
+  "slug": "collatz-tail-density-equivalence",
+  "title": "An Odd-Density Criterion for Collatz Convergence",
+  "abstract": "For every positive shortcut Collatz seed, reaching 1 is equivalent to having lower odd-input density strictly below 17/27. Lean 4.33.1 verifies the rational-margin formulation, a finite orbit table, and the application to fixed parity debt in the residue-27 reduction.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-tail-density-equivalence",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-10",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "parity density",
+    "Lean",
+    "modular arithmetic"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-10",
+      "summary": "Initial research preprint"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-tail-density-equivalence/collatz-tail-density-equivalence.pdf"
+    },
+    {
+      "label": "Lean axiom audit",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-tail-density-equivalence/AXIOMS.txt"
+    },
+    {
+      "label": "Left to Solve research PR",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+    },
+    {
+      "label": "LemmaPilot evidence",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+    }
+  ]
+}
