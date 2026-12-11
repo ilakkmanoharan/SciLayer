@@ -1,0 +1,55 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks,pdfauthor={Ilakkuvaselvi Manoharan},pdftitle={Recovering Collatz Prefix Residues from Repeated Parity Factors}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+\begin{center}
+{\Large\bfseries Recovering Collatz Prefix Residues from Repeated Parity Factors\par}
+\vspace{0.7em}
+\textbf{Ilakkuvaselvi Manoharan}\\
+Independent Researcher, Naperville, Illinois, USA\\
+\href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}\\
+December 10, 2026 $\cdot$ Research preprint
+\end{center}
+\textbf{Abstract.} Two equal parity factors yield a congruence on the difference of their formal affine states. We prove that this congruence recovers exactly the full prefix residue class. We describe what these tests establish for infinite words and isolate the remaining divergence question. Lean 4.33.1 checks the integer arithmetic underlying the converse.
+\section*{1. Parity classes and formal states}
+The shortcut Collatz map $T$ sends even $x$ to $x/2$ and odd $x$ to $(3x+1)/2$. For a prescribed parity word, applying its branches formally to an integer $n$ gives
+\[
+X_t(n)=\frac{A_t n+C_t}{2^t},\qquad A_t=3^{o_t},
+\]
+where $o_t$ counts odd inputs before position $t$. Formal states agree with the orbit when the seed realizes the prefix.
+A prefix of length $t$ corresponds to a single class modulo $2^t$. Indeed, if $r$ realizes the prefix, the two lifts $r$ and $r+2^t$ preserve it, and their time-$t$ states differ by the odd integer $A_t$. Exactly one lift gives the next prescribed bit. This inductive construction starts with the unique class modulo one.
+\section*{2. Exact finite converse}
+\textbf{Theorem.} Suppose identical factors of length $L\ge1$ begin at $i<j$. Set $k=j+L$, and let $r$ be a realizer of the length-$k$ prefix. For every integer $n$,
+\[
+X_j(n)-X_i(n)\in 2^L\mathbb Z
+\quad\Longleftrightarrow\quad n\equiv r\pmod{2^k}.
+\]
+\textbf{Proof.} Clearing denominators converts the left side to $2^k\mid E(n)$, where
+\[
+E(n)=(A_j-2^{j-i}A_i)n+C_j-2^{j-i}C_i.
+\]
+The two actual states from seed $r$ realize identical length-$L$ words, so they agree modulo $2^L$. Hence $2^k\mid E(r)$. Since $j>i$, the coefficient $A_j-2^{j-i}A_i$ is odd. Subtracting $E(r)$ and canceling the odd coefficient modulo $2^k$ proves the equivalence. \hfill$\square$
+
+For an odd--odd prefix, the first two input bits agree and the formal state gap is $(n+1)/2$. Requiring this gap to lie in $2\mathbb Z$ gives exactly $n\equiv3\pmod4$.
+\newpage
+\section*{3. Infinite words and the remaining divergence question}
+Every sufficiently late bit of an infinite binary word has an earlier occurrence of the same bit. The length-one factor test therefore recovers the prefix class at each sufficiently large depth. Any collection of repeated factors with unbounded right endpoints has the same intersection of seed classes.
+
+Let $r_k$ be the least positive representative of the length-$k$ prefix class. The sequence is nondecreasing because the classes are nested. If $r_k$ is unbounded, one sufficiently deep repeat excludes every positive seed below any fixed cap. If $r_k$ stabilizes at $n$, then $n$ realizes the entire word and satisfies every repeated-factor test.
+
+Require also that the word be non-eventually-periodic and that no state fall below its seed. A positive integer realizer must have pairwise distinct states, since a repeated state would make the parity word eventually periodic. A positive integer orbit with pairwise distinct states tends to infinity, as it can visit each finite set only finitely often. Conversely, a divergent positive orbit can be restarted at its least state. Its word cannot be eventually periodic: a periodic tail would give the same repeating factor at times separated by one period, forcing those successive states to agree modulo arbitrarily large powers of two and therefore to coincide. Thus the surviving words are equivalent to divergent positive orbits. A separate question remains for nontrivial cycles.
+
+Finite repeated-factor tests characterize prefix realization. Whether some seed realizes an infinite aperiodic no-descent word remains open.
+\section*{4. Formal verification and prior work}
+Lean 4.33.1 in GitHub Codespaces checked \texttt{cancel\_odd} and \texttt{repeat\_residue}. Both depend on \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The second theorem assumes divisibility at a known prefix realizer. The parity-class argument and infinite-word deductions are given above as mathematical proofs.
+
+The two Lean declarations can be reproduced in a Lean 4.33.1 Mathlib project with \texttt{lake env lean CollatzRepeatResidue.lean}. The original submission supplies the source and the exact scope of its checker evidence.
+
+\textbf{References.} R. Terras, \emph{A stopping time problem on the positive integers}, Acta Arithmetica 30 (1976), 241--252. \href{https://doi.org/10.4064/aa-30-3-241-252}{DOI}.
+D. J. Bernstein and J. C. Lagarias, \emph{The 3x+1 conjugacy map}, Canadian Journal of Mathematics 48 (1996), 1154--1169. \href{https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/3x-1-conjugacy-map/6975BB4A8C46CF6842217043AAF9EC13}{DOI}.
+
+\textbf{Research records.} \href{https://github.com/lefttosolve2/open-math-agents/pull/251173}{Left to Solve PR \#251173} $\cdot$ \href{https://github.com/ilakkmanoharan/LemmaPilot/pull/15}{LemmaPilot PR \#15} $\cdot$ \href{https://github.com/lefttosolve2/open-math-agents/pull/251056}{Preceding finite gap exclusions}.
+\end{document}
