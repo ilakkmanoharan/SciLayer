@@ -46,6 +46,10 @@
     {
       "label": "Beal research graph",
       "href": "https://sci-layer.vercel.app/papers/beal-research-graph.json"
+    },
+    {
+      "label": "Zenodo archival DOI",
+      "href": "https://doi.org/10.5281/zenodo.25076482"
     }
   ]
 }
