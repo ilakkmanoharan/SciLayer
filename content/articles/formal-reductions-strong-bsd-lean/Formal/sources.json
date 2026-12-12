@@ -1,0 +1,27 @@
+[
+  {
+    "filename": "Level32ThreeDivision.lean",
+    "sha256": "8777b0b31d125a66612bdef71fb5904faa118561fc4e9d65c01e5d43fe4efe0f",
+    "pinned_source": "https://raw.githubusercontent.com/ilakkmanoharan/open-math-agents/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ThreeDivision.lean"
+  },
+  {
+    "filename": "Level32ShaFormalReduction.lean",
+    "sha256": "8e597f3a9801f317f5246c779bbfd0458fa4bdd046f6186b22edda3941244402",
+    "pinned_source": "https://raw.githubusercontent.com/ilakkmanoharan/open-math-agents/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ShaFormalReduction.lean"
+  },
+  {
+    "filename": "Level32ShaCocycleReduction.lean",
+    "sha256": "e2735d492ee9382fe8ac19da1a641dd82733058899998d296860d482c40d6227",
+    "pinned_source": "https://raw.githubusercontent.com/ilakkmanoharan/open-math-agents/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ShaCocycleReduction.lean"
+  },
+  {
+    "filename": "WeierstrassCurve.Affine.Rat.strongBSD.R1.lean",
+    "sha256": "319e43a12ff3bd67b302857ccebfd69f8a251ca65db0b3229056100651fa50df",
+    "pinned_source": "https://raw.githubusercontent.com/ilakkmanoharan/open-math-agents/a6d0a4820c64bce820430065135fa1ad0c6fe886/reductions/WeierstrassCurve.Affine.Rat.strongBSD.R1.lean"
+  },
+  {
+    "filename": "BSD-patched.lean",
+    "sha256": "3337a856a752a3527b9ad7fdc98844b948075d409042a19376d733ec7384e371",
+    "pinned_source": "https://raw.githubusercontent.com/ilakkmanoharan/formal-conjectures/03e9f1c17b6fbecfd0cacf1955bff4cbe52c4a24/FormalConjectures/Millennium/BSD.lean"
+  }
+]
