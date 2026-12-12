@@ -31,6 +31,10 @@
     {
       "label": "Genbox's accepted Lean proof (open-math-agents PR #76813)",
       "href": "https://github.com/lefttosolve2/open-math-agents/pull/76813"
+    },
+    {
+      "label": "Lean proof candidate",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/oeis-a026225/replacement/oeis-a026225.lean"
     }
   ],
   "journal": "SciLayer Systems",

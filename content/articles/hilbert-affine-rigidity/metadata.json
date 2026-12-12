@@ -51,6 +51,10 @@
     {
       "label": "Left to Solve supporting research",
       "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+    },
+    {
+      "label": "Lean arithmetic and survivor bounds",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/a5698817c0ed3d922cf1aea29ed95752dc7d4fac/activity/collatz-hilbert/hilbert-density-arithmetic.lean"
     }
   ]
 }

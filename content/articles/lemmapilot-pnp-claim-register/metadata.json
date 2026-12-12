@@ -19,6 +19,10 @@
     {
       "label": "LemmaPilot source and reproducibility files",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-gpu-harness"
+    },
+    {
+      "label": "Lean verifier adapter",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
     }
   ],
   "journal": "SciLayer Systems",
