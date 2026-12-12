@@ -19,6 +19,14 @@
     {
       "label": "Lean proof and executable solver",
       "href": "https://github.com/ilakkmanoharan/ilakk-manoharan/commit/de23034"
+    },
+    {
+      "label": "SatNeuralCache.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatNeuralCache.lean"
+    },
+    {
+      "label": "SatEncodedCost.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatEncodedCost.lean"
     }
   ],
   "journal": "SciLayer Systems",

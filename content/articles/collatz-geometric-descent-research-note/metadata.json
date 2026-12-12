@@ -46,6 +46,10 @@
     {
       "label": "Collatz conjecture on Left to Solve",
       "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026l"
     }
   ]
 }

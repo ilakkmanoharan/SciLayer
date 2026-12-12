@@ -23,6 +23,14 @@
     {
       "label": "Write-up and explainer",
       "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#gpu-harness"
+    },
+    {
+      "label": "GpuHarness.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean"
+    },
+    {
+      "label": "CacheWork.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/CacheWork.lean"
     }
   ],
   "journal": "SciLayer Systems",

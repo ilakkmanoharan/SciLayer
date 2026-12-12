@@ -59,6 +59,10 @@
     {
       "label": "LemmaPilot write-up",
       "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#seven-fractal-inspired-maps"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026f"
     }
   ]
 }

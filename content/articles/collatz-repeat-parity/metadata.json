@@ -11,24 +11,53 @@
   "publishedAt": "2026-12-10",
   "views": 0,
   "downloads": 0,
-  "keywords": ["Collatz conjecture", "parity factors", "2-adic residues", "Lean"],
-  "authors": [{
-    "name": "Ilakkuvaselvi Manoharan",
-    "orcid": "0009-0008-8073-5416",
-    "affiliation": "Independent Researcher, Naperville, Illinois, USA"
-  }],
+  "keywords": [
+    "Collatz conjecture",
+    "parity factors",
+    "2-adic residues",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
   "manuscriptFile": "manuscript.md",
-  "versions": [{
-    "version": 1,
-    "manuscriptFile": "manuscript.md",
-    "commit": "content-v1",
-    "createdAt": "2026-12-10",
-    "summary": "Initial preprint with exact residue theorem, aperiodic scope, and Lean evidence"
-  }],
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-10",
+      "summary": "Initial preprint with exact residue theorem, aperiodic scope, and Lean evidence"
+    }
+  ],
   "repositoryLinks": [
-    {"label": "Paper PDF", "href": "https://sci-layer.vercel.app/papers/collatz-repeat-parity/collatz-repeat-parity.pdf"},
-    {"label": "Pinned Lean source", "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/9b212ed560ebc1fe36d00b88ab193ada1c9e8dda/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"},
-    {"label": "LemmaPilot research PR", "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"},
-    {"label": "Left to Solve research PR", "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"}
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-repeat-parity/collatz-repeat-parity.pdf"
+    },
+    {
+      "label": "Pinned Lean source",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/9b212ed560ebc1fe36d00b88ab193ada1c9e8dda/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"
+    },
+    {
+      "label": "LemmaPilot research PR",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+    },
+    {
+      "label": "Left to Solve research PR",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026q"
+    },
+    {
+      "label": "CollatzRepeatResidue.lean",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-repeat-parity/CollatzRepeatResidue.lean"
+    }
   ]
 }

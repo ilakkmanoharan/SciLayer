@@ -55,6 +55,14 @@
     {
       "label": "Collatz problem and public notes",
       "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026i"
+    },
+    {
+      "label": "CollatzFourBlocksCertificates.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
     }
   ]
 }

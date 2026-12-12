@@ -27,6 +27,14 @@
     {
       "label": "Second paper in the series",
       "href": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np"
+    },
+    {
+      "label": "SatResolutionCache.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatResolutionCache.lean"
+    },
+    {
+      "label": "SatRenamingCache.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatRenamingCache.lean"
     }
   ],
   "journal": "SciLayer Systems",

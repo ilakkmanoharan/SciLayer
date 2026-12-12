@@ -23,6 +23,14 @@
     {
       "label": "Write-up and explainer",
       "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#high-girth-tseitin"
+    },
+    {
+      "label": "SatTseitinGirth.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinGirth.lean"
+    },
+    {
+      "label": "SatTseitinCache.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinCache.lean"
     }
   ],
   "journal": "SciLayer Systems",

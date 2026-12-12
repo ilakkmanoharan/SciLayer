@@ -50,6 +50,14 @@
     {
       "label": "LemmaPilot evidence",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+    },
+    {
+      "label": "CollatzTailDensity.lean",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensity.lean"
+    },
+    {
+      "label": "CollatzTailDensityCutoff.lean",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensityCutoff.lean"
     }
   ]
 }

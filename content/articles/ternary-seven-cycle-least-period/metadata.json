@@ -41,6 +41,14 @@
     {
       "label": "Pinned Lean source",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot/tree/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026t"
+    },
+    {
+      "label": "TernarySevenCycle.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
     }
   ]
 }

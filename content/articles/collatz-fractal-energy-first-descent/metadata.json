@@ -48,6 +48,10 @@
     {
       "label": "Exact experiment results (JSON)",
       "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-fractal-energy-first-descent/results.json"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026h"
     }
   ]
 }

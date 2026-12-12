@@ -46,6 +46,10 @@
     {
       "label": "LemmaPilot write-up",
       "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#cantor-cycle-entry-conjectures"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026m"
     }
   ]
 }

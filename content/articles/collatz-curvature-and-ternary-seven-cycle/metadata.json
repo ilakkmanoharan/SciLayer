@@ -59,6 +59,14 @@
     {
       "label": "Ternary experiment results",
       "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/ternary-results.json"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026g"
+    },
+    {
+      "label": "TernarySevenCycle.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
     }
   ]
 }

@@ -46,6 +46,14 @@
     {
       "label": "LemmaPilot evidence",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026p"
+    },
+    {
+      "label": "CollatzRepeatResidue.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/3ca41193304911ab9736dc51a93f1025122fdbff/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"
     }
   ]
 }

@@ -31,6 +31,10 @@
     {
       "label": "LemmaPilot P versus NP progress map",
       "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#p-versus-np"
+    },
+    {
+      "label": "VerifierAdapter.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/d09782453c66f9e413bd9b25e011cc710e6c1ad7/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
     }
   ],
   "journal": "SciLayer Systems",

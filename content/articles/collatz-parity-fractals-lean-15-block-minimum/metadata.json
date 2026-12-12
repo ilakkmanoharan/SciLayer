@@ -51,6 +51,14 @@
     {
       "label": "LemmaPilot Collatz progress map",
       "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#collatz"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026e"
+    },
+    {
+      "label": "CollatzFourBlocksCertificates.lean",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
     }
   ]
 }

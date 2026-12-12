@@ -46,6 +46,10 @@
     {
       "label": "Earlier backward Collatz study",
       "href": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026k"
     }
   ]
 }
