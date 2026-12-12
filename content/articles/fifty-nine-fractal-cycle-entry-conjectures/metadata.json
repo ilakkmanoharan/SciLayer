@@ -53,6 +53,10 @@
     {
       "label": "Collatz Conjecture Challenge record and Lean formalization",
       "href": "https://ccchallenge.org/#Manoharan2026u"
+    },
+    {
+      "label": "Left to Solve proposal register",
+      "href": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/proposal-register.html"
     }
   ]
 }
