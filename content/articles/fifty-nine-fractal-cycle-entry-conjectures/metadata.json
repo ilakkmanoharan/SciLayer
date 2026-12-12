@@ -57,6 +57,10 @@
     {
       "label": "Left to Solve proposal register",
       "href": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/proposal-register.html"
+    },
+    {
+      "label": "Zenodo",
+      "href": "https://doi.org/10.5281/zenodo.25134345"
     }
   ]
 }
