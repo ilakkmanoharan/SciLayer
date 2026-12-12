@@ -1,0 +1,121 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Fractal59.rule30_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule31_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule32_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule33_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule34_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule35_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule36_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule37_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule38_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule39_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule40_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule41_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule42_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule43_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule44_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule45_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule46_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule47_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule48_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule49_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule50_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule51_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule52_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule53_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule54_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule55_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule56_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule57_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule58_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.rule59_certificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.catalogue_size' depends on axioms: [propext]
+'Fractal59.catalogue_wellFormed_check' depends on axioms: [propext,
+ catalogue_wellFormed_check._native.native_decide.ax_1_1]
+'Fractal59.catalogue_cycle_check' depends on axioms: [propext, catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.catalogue_cycleCertificate' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.trace_getElem?_eq_some' depends on axioms: [propext, Quot.sound]
+'Fractal59.Rule.step_positive' depends on axioms: [propext, Quot.sound]
+'Fractal59.catalogue_positive' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_wellFormed_check._native.native_decide.ax_1_1]
+'Fractal59.Rule.leastPeriod_of_certificate' depends on axioms: [propext, Quot.sound]
+'Fractal59.catalogue_leastPeriod' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.Rule.iterate_mem_cycle' depends on axioms: [propext, Quot.sound]
+'Fractal59.catalogue_omitsOne_nonhitter' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_cycle_check._native.native_decide.ax_1_1]
+'Fractal59.catalogue_containsOne_count' depends on axioms: [propext,
+ catalogue_containsOne_count._native.native_decide.ax_1_1]
+'Fractal59.catalogue_omitsOne_count' depends on axioms: [propext, catalogue_omitsOne_count._native.native_decide.ax_1_1]
+'Fractal59.catalogue_exact_distinct' depends on axioms: [propext,
+ Quot.sound,
+ catalogue_exact_distinct._native.native_decide.ax_1_1]
+'Fractal59.Rule.DistinctFrom.has_witness' depends on axioms: [propext, Quot.sound]
+'Fractal59.vicsekCross_center_identity' depends on axioms: [propext, Quot.sound]
+'Fractal59.vicsekCross_contraction_lower' depends on axioms: [propext, Quot.sound]
+'Fractal59.vicsekCross_growth_then_contract' depends on axioms: [propext, Quot.sound]

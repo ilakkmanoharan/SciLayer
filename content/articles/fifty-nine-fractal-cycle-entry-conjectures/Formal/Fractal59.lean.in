@@ -1,0 +1,277 @@
+import Lean
+
+/-!
+# Fifty-nine fractal-inspired cycle-entry questions
+
+Research companion for Ilakkuvaselvi Manoharan
+(Independent Researcher, Naperville, Illinois, USA, ORCID 0009-0008-8073-5416).
+
+The definitions `conjecture01` through `conjecture59` state the open targets.
+The certified statements concern positivity, the designated finite orbits,
+the count of cycles containing one, and an exact Vicsek block inequality.
+-/
+
+namespace Fractal59
+
+structure Rule where
+  name : String
+  modulus : Nat
+  a : Nat → Nat
+  b : Nat → Nat
+  cycle : List Nat
+
+def Rule.step (rule : Rule) (n : Nat) : Nat :=
+  let r := n % rule.modulus
+  rule.a r * (n / rule.modulus) + rule.b r
+
+def iterate (f : Nat → Nat) : Nat → Nat → Nat
+  | 0, n => n
+  | k + 1, n => iterate f k (f n)
+
+def trace (f : Nat → Nat) : Nat → Nat → List Nat
+  | 0, _ => []
+  | k + 1, n => n :: trace f k (f n)
+
+theorem trace_getElem?_eq_some (f : Nat → Nat) (k n j : Nat) (hj : j < k) :
+    (trace f k n)[j]? = some (iterate f j n) := by
+  induction k generalizing n j with
+  | zero => omega
+  | succ k ih =>
+      cases j with
+      | zero => rfl
+      | succ j => exact ih (f n) j (Nat.lt_of_succ_lt_succ hj)
+
+def Rule.UniversalCycleEntry (rule : Rule) : Prop :=
+  ∀ n : Nat, 0 < n → ∃ k : Nat, iterate rule.step k n ∈ rule.cycle
+
+def Rule.WellFormed (rule : Rule) : Prop :=
+  0 < rule.modulus ∧
+    ∀ r : Fin rule.modulus, 0 < rule.a r.val ∧ (0 < r.val → 0 < rule.b r.val)
+
+instance (rule : Rule) : Decidable rule.WellFormed := by
+  unfold Rule.WellFormed
+  infer_instance
+
+def Rule.CycleEdges (rule : Rule) : Prop :=
+  rule.cycle.map rule.step = rule.cycle.drop 1 ++ rule.cycle.take 1
+
+def Rule.CycleCertificate (rule : Rule) : Prop :=
+  rule.cycle ≠ [] ∧
+  rule.cycle.all (fun n => decide (0 < n)) = true ∧
+  rule.cycle.Nodup ∧
+  rule.CycleEdges ∧
+  iterate rule.step rule.cycle.length rule.cycle.head! = rule.cycle.head! ∧
+  trace rule.step rule.cycle.length rule.cycle.head! = rule.cycle
+
+instance (rule : Rule) : Decidable rule.CycleCertificate := by
+  unfold Rule.CycleCertificate Rule.CycleEdges
+  infer_instance
+
+def Rule.DistinctFrom (left right : Rule) : Prop :=
+  let multiple := max 1 (left.modulus * right.modulus)
+  left.step multiple ≠ right.step multiple ∨
+    ∃ k : Fin 64, left.step (k.val + 1) ≠ right.step (k.val + 1)
+
+instance (left right : Rule) : Decidable (left.DistinctFrom right) := by
+  unfold Rule.DistinctFrom
+  infer_instance
+
+private def literal (name : String) (m : Nat) (a b : Array Nat) (cycle : List Nat) : Rule :=
+  ⟨name, m, (fun r => a[r]!), (fun r => b[r]!), cycle⟩
+
+private def middleDigits : Nat → Nat → Nat
+  | 0, _ => 0
+  | d + 1, r => (if r % 3 = 1 then 1 else 0) + middleDigits d (r / 3)
+
+def deletedCells (d : Nat) : Rule :=
+  let m := 3 ^ d
+  let h := (m - 1) / 2
+  let last := 5 * 3 ^ (d - 2)
+  let expands := fun r => 2 ≤ middleDigits d r
+  ⟨s!"Deleted cells d={d}", m,
+    (fun r => if expands r then m + 1 else 1),
+    (fun r => if r = 0 then 0 else if expands r then r + 1 else h),
+    (List.range (last + 1 - h)).map (h + ·)⟩
+
+private def binaryWeight : Nat → Nat → Nat
+  | 0, _ => 0
+  | d + 1, r => r % 2 + binaryWeight d (r / 2)
+
+def thueMorse (d : Nat) : Rule :=
+  let m := 2 ^ d
+  let expands := fun r => binaryWeight d r % 2 = 1
+  ⟨s!"Thue-Morse d={d}", m,
+    (fun r => if expands r then m + 1 else 1),
+    (fun r => if r = 0 then 0 else if expands r then r + 1 else 1),
+    [1, 2, 3]⟩
+
+def deletedCellsFamilyConjecture : Prop :=
+  ∀ d : Nat, 2 ≤ d → (deletedCells d).UniversalCycleEntry
+
+def thueMorseFamilyConjecture : Prop :=
+  ∀ d : Nat, 2 ≤ d → (thueMorse d).UniversalCycleEntry
+
+@@CATALOGUE@@
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 0
+
+theorem catalogue_size : catalogue.length = 59 := by decide
+
+theorem catalogue_wellFormed_check :
+    catalogue.all (fun rule => decide rule.WellFormed) = true := by native_decide
+
+theorem catalogue_cycle_check :
+    catalogue.all (fun rule => decide rule.CycleCertificate) = true := by native_decide
+
+theorem catalogue_cycleCertificate (rule : Rule) (h : rule ∈ catalogue) :
+    rule.CycleCertificate := by
+  exact of_decide_eq_true ((List.all_eq_true.mp catalogue_cycle_check) rule h)
+
+theorem Rule.step_positive (rule : Rule) (hw : rule.WellFormed)
+    (n : Nat) (hn : 0 < n) : 0 < rule.step n := by
+  let r : Fin rule.modulus := ⟨n % rule.modulus, Nat.mod_lt _ hw.1⟩
+  obtain ⟨ha, hb⟩ := hw.2 r
+  change 0 < rule.a r.val * (n / rule.modulus) + rule.b r.val
+  by_cases hr : 0 < r.val
+  · have h := hb hr
+    omega
+  · have hr0 : n % rule.modulus = 0 := by
+      change ¬ 0 < n % rule.modulus at hr
+      omega
+    have hq : 0 < n / rule.modulus := by
+      by_cases hz : n / rule.modulus = 0
+      · have heq := Nat.mod_add_div n rule.modulus
+        rw [hr0, hz, Nat.mul_zero, Nat.zero_add] at heq
+        omega
+      · exact Nat.pos_of_ne_zero hz
+    have h := Nat.mul_pos ha hq
+    omega
+
+theorem catalogue_positive (rule : Rule) (h : rule ∈ catalogue)
+    (n : Nat) (hn : 0 < n) : 0 < rule.step n := by
+  exact rule.step_positive (of_decide_eq_true
+    ((List.all_eq_true.mp catalogue_wellFormed_check) rule h)) n hn
+
+theorem Rule.leastPeriod_of_certificate (rule : Rule) (hc : rule.CycleCertificate) :
+    0 < rule.cycle.length ∧
+      iterate rule.step rule.cycle.length rule.cycle.head! = rule.cycle.head! ∧
+      ∀ j : Nat, 0 < j → j < rule.cycle.length →
+        iterate rule.step j rule.cycle.head! ≠ rule.cycle.head! := by
+  refine ⟨List.length_pos_iff.mpr hc.1, hc.2.2.2.2.1, ?_⟩
+  intro j hj hlt hr
+  cases j with
+  | zero => omega
+  | succ j =>
+      have ht := trace_getElem?_eq_some rule.step rule.cycle.length rule.cycle.head!
+        (j + 1) hlt
+      rw [hc.2.2.2.2.2, hr] at ht
+      cases he : rule.cycle with
+      | nil => exact False.elim (hc.1 he)
+      | cons n ns =>
+          rw [he] at ht
+          have hs : ns[j]? = some n := ht
+          have hn : n ∈ ns := List.mem_iff_getElem?.mpr ⟨j, hs⟩
+          exact (List.nodup_cons.mp (he ▸ hc.2.2.1)).1 hn
+
+theorem catalogue_leastPeriod (rule : Rule) (h : rule ∈ catalogue) :
+    0 < rule.cycle.length ∧
+      iterate rule.step rule.cycle.length rule.cycle.head! = rule.cycle.head! ∧
+      ∀ j : Nat, 0 < j → j < rule.cycle.length →
+        iterate rule.step j rule.cycle.head! ≠ rule.cycle.head! :=
+  rule.leastPeriod_of_certificate (catalogue_cycleCertificate rule h)
+
+theorem Rule.iterate_mem_cycle (rule : Rule) (hc : rule.CycleEdges)
+    {n : Nat} (hn : n ∈ rule.cycle) (k : Nat) :
+    iterate rule.step k n ∈ rule.cycle := by
+  induction k generalizing n with
+  | zero => exact hn
+  | succ k ih =>
+      apply ih
+      have he : rule.step n ∈ rule.cycle.map rule.step := List.mem_map_of_mem hn
+      rw [hc] at he
+      rcases List.mem_append.mp he with hd | ht
+      · exact List.mem_of_mem_drop hd
+      · exact List.mem_of_mem_take ht
+
+theorem catalogue_omitsOne_nonhitter (rule : Rule) (h : rule ∈ catalogue)
+    (hnot : 1 ∉ rule.cycle) : ∃ n : Nat, 0 < n ∧ ∀ k : Nat, iterate rule.step k n ≠ 1 := by
+  have hc := catalogue_cycleCertificate rule h
+  have hn : rule.cycle.head! ∈ rule.cycle := by
+    cases he : rule.cycle with
+    | nil => exact False.elim (hc.1 he)
+    | cons n ns =>
+        change n ∈ n :: ns
+        simp
+  refine ⟨rule.cycle.head!, of_decide_eq_true ((List.all_eq_true.mp hc.2.1) _ hn), ?_⟩
+  intro k he
+  have hm := rule.iterate_mem_cycle hc.2.2.2.1 hn k
+  rw [he] at hm
+  exact hnot hm
+
+theorem catalogue_containsOne_count :
+    (catalogue.filter (fun rule => rule.cycle.contains 1)).length = 29 := by native_decide
+
+theorem catalogue_omitsOne_count :
+    (catalogue.filter (fun rule => !(rule.cycle.contains 1))).length = 30 := by native_decide
+
+theorem catalogue_exact_distinct : catalogue.Pairwise Rule.DistinctFrom := by
+  native_decide
+
+theorem Rule.DistinctFrom.has_witness {left right : Rule} (h : left.DistinctFrom right) :
+    ∃ n : Nat, 0 < n ∧ left.step n ≠ right.step n := by
+  rcases h with hm | ⟨k, hk⟩
+  · exact ⟨max 1 (left.modulus * right.modulus), by omega, hm⟩
+  · exact ⟨k.val + 1, by omega, hk⟩
+
+theorem vicsekCross_center_identity (n : Nat) (h : n % 5 = 2) :
+    5 * (2 * rule56.step n + 1) = 9 * (2 * n + 1) := by
+  simp [Rule.step, rule56, literal, h]
+  omega
+
+theorem vicsekCross_contraction_lower (n : Nat) (h : n % 5 ≠ 2) :
+    3 * (2 * n + 1) + 2 ≤ 5 * (2 * rule56.step n + 1) := by
+  have hr : n % 5 = 0 ∨ n % 5 = 1 ∨ n % 5 = 3 ∨ n % 5 = 4 := by omega
+  rcases hr with hr | hr | hr | hr <;>
+    simp [Rule.step, rule56, literal, hr] <;> omega
+
+theorem vicsekCross_growth_then_contract (n k : Nat) (hk : 0 < k)
+    (hg : ∀ j : Nat, j < k → iterate rule56.step j n % 5 = 2)
+    (hs : iterate rule56.step k n % 5 ≠ 2) :
+    n < rule56.step (iterate rule56.step k n) := by
+  induction k generalizing n with
+  | zero => omega
+  | succ k ih =>
+      have hcenter := vicsekCross_center_identity n (hg 0 (by omega))
+      change n < rule56.step (iterate rule56.step k (rule56.step n))
+      by_cases hz : k = 0
+      · subst k
+        have hcontract := vicsekCross_contraction_lower (rule56.step n) hs
+        change n < rule56.step (rule56.step n)
+        omega
+      · have htail := ih (rule56.step n) (by omega)
+          (fun j hj => hg (j + 1) (by omega)) hs
+        omega
+
+@@NAMED_CERTIFICATES@@
+
+#print axioms catalogue_size
+#print axioms catalogue_wellFormed_check
+#print axioms catalogue_cycle_check
+#print axioms catalogue_cycleCertificate
+#print axioms trace_getElem?_eq_some
+#print axioms Rule.step_positive
+#print axioms catalogue_positive
+#print axioms Rule.leastPeriod_of_certificate
+#print axioms catalogue_leastPeriod
+#print axioms Rule.iterate_mem_cycle
+#print axioms catalogue_omitsOne_nonhitter
+#print axioms catalogue_containsOne_count
+#print axioms catalogue_omitsOne_count
+#print axioms catalogue_exact_distinct
+#print axioms Rule.DistinctFrom.has_witness
+#print axioms vicsekCross_center_identity
+#print axioms vicsekCross_contraction_lower
+#print axioms vicsekCross_growth_then_contract
+
+end Fractal59

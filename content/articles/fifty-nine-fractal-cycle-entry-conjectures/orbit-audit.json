@@ -1,0 +1,356 @@
+[
+  {
+    "number": 1,
+    "checked": 1000000,
+    "latest": 278,
+    "witness": 919758
+  },
+  {
+    "number": 2,
+    "checked": 1000000,
+    "latest": 47,
+    "witness": 610165
+  },
+  {
+    "number": 3,
+    "checked": 1000000,
+    "latest": 120,
+    "witness": 912634
+  },
+  {
+    "number": 4,
+    "checked": 1000000,
+    "latest": 66,
+    "witness": 633755
+  },
+  {
+    "number": 5,
+    "checked": 1000000,
+    "latest": 159,
+    "witness": 982716
+  },
+  {
+    "number": 6,
+    "checked": 1000000,
+    "latest": 64,
+    "witness": 960453
+  },
+  {
+    "number": 7,
+    "checked": 1000000,
+    "latest": 39,
+    "witness": 698204
+  },
+  {
+    "number": 8,
+    "checked": 1000000,
+    "latest": 75,
+    "witness": 956383
+  },
+  {
+    "number": 9,
+    "checked": 1000000,
+    "latest": 48,
+    "witness": 632822
+  },
+  {
+    "number": 10,
+    "checked": 1000000,
+    "latest": 50,
+    "witness": 381128
+  },
+  {
+    "number": 11,
+    "checked": 1000000,
+    "latest": 60,
+    "witness": 829163
+  },
+  {
+    "number": 12,
+    "checked": 1000000,
+    "latest": 58,
+    "witness": 949669
+  },
+  {
+    "number": 13,
+    "checked": 1000000,
+    "latest": 40,
+    "witness": 397305
+  },
+  {
+    "number": 14,
+    "checked": 1000000,
+    "latest": 52,
+    "witness": 706836
+  },
+  {
+    "number": 15,
+    "checked": 1000000,
+    "latest": 38,
+    "witness": 667701
+  },
+  {
+    "number": 16,
+    "checked": 1000000,
+    "latest": 29,
+    "witness": 433703
+  },
+  {
+    "number": 17,
+    "checked": 1000000,
+    "latest": 38,
+    "witness": 865378
+  },
+  {
+    "number": 18,
+    "checked": 1000000,
+    "latest": 25,
+    "witness": 860116
+  },
+  {
+    "number": 19,
+    "checked": 1000000,
+    "latest": 44,
+    "witness": 756435
+  },
+  {
+    "number": 20,
+    "checked": 1000000,
+    "latest": 46,
+    "witness": 952412
+  },
+  {
+    "number": 21,
+    "checked": 1000000,
+    "latest": 26,
+    "witness": 909603
+  },
+  {
+    "number": 22,
+    "checked": 1000000,
+    "latest": 42,
+    "witness": 582879
+  },
+  {
+    "number": 23,
+    "checked": 1000000,
+    "latest": 36,
+    "witness": 887006
+  },
+  {
+    "number": 24,
+    "checked": 1000000,
+    "latest": 50,
+    "witness": 715111
+  },
+  {
+    "number": 25,
+    "checked": 1000000,
+    "latest": 45,
+    "witness": 713463
+  },
+  {
+    "number": 26,
+    "checked": 1000000,
+    "latest": 57,
+    "witness": 933178
+  },
+  {
+    "number": 27,
+    "checked": 1000000,
+    "latest": 35,
+    "witness": 985695
+  },
+  {
+    "number": 28,
+    "checked": 1000000,
+    "latest": 28,
+    "witness": 655083
+  },
+  {
+    "number": 29,
+    "checked": 1000000,
+    "latest": 38,
+    "witness": 813975
+  },
+  {
+    "number": 30,
+    "checked": 1000000,
+    "latest": 25,
+    "witness": 692569
+  },
+  {
+    "number": 31,
+    "checked": 1000000,
+    "latest": 43,
+    "witness": 343131
+  },
+  {
+    "number": 32,
+    "checked": 1000000,
+    "latest": 280,
+    "witness": 732633
+  },
+  {
+    "number": 33,
+    "checked": 1000000,
+    "latest": 28,
+    "witness": 335535
+  },
+  {
+    "number": 34,
+    "checked": 1000000,
+    "latest": 15,
+    "witness": 216508
+  },
+  {
+    "number": 35,
+    "checked": 1000000,
+    "latest": 17,
+    "witness": 776536
+  },
+  {
+    "number": 36,
+    "checked": 1000000,
+    "latest": 26,
+    "witness": 397643
+  },
+  {
+    "number": 37,
+    "checked": 1000000,
+    "latest": 49,
+    "witness": 48613
+  },
+  {
+    "number": 38,
+    "checked": 1000000,
+    "latest": 137,
+    "witness": 438001
+  },
+  {
+    "number": 39,
+    "checked": 1000000,
+    "latest": 365,
+    "witness": 2917
+  },
+  {
+    "number": 40,
+    "checked": 1000000,
+    "latest": 1094,
+    "witness": 8749
+  },
+  {
+    "number": 41,
+    "checked": 1000000,
+    "latest": 3281,
+    "witness": 26245
+  },
+  {
+    "number": 42,
+    "checked": 1000000,
+    "latest": 9842,
+    "witness": 78733
+  },
+  {
+    "number": 43,
+    "checked": 1000000,
+    "latest": 66,
+    "witness": 880446
+  },
+  {
+    "number": 44,
+    "checked": 1000000,
+    "latest": 43,
+    "witness": 408178
+  },
+  {
+    "number": 45,
+    "checked": 1000000,
+    "latest": 36,
+    "witness": 572408
+  },
+  {
+    "number": 46,
+    "checked": 1000000,
+    "latest": 34,
+    "witness": 530605
+  },
+  {
+    "number": 47,
+    "checked": 1000000,
+    "latest": 29,
+    "witness": 791843
+  },
+  {
+    "number": 48,
+    "checked": 1000000,
+    "latest": 28,
+    "witness": 156861
+  },
+  {
+    "number": 49,
+    "checked": 1000000,
+    "latest": 29,
+    "witness": 186052
+  },
+  {
+    "number": 50,
+    "checked": 1000000,
+    "latest": 35,
+    "witness": 764941
+  },
+  {
+    "number": 51,
+    "checked": 1000000,
+    "latest": 38,
+    "witness": 65488
+  },
+  {
+    "number": 52,
+    "checked": 1000000,
+    "latest": 109,
+    "witness": 966204
+  },
+  {
+    "number": 53,
+    "checked": 1000000,
+    "latest": 86,
+    "witness": 594483
+  },
+  {
+    "number": 54,
+    "checked": 1000000,
+    "latest": 27,
+    "witness": 255758
+  },
+  {
+    "number": 55,
+    "checked": 1000000,
+    "latest": 36,
+    "witness": 701693
+  },
+  {
+    "number": 56,
+    "checked": 1000000,
+    "latest": 108,
+    "witness": 997252
+  },
+  {
+    "number": 57,
+    "checked": 1000000,
+    "latest": 51,
+    "witness": 961500
+  },
+  {
+    "number": 58,
+    "checked": 1000000,
+    "latest": 54,
+    "witness": 649790
+  },
+  {
+    "number": 59,
+    "checked": 1000000,
+    "latest": 28,
+    "witness": 873530
+  }
+]
