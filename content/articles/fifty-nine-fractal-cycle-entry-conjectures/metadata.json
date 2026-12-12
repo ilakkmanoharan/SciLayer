@@ -49,6 +49,10 @@
     {
       "label": "Collatz and the Shape of a Loop",
       "href": "https://ilakk-manoharan.vercel.app/books/collatz-and-the-shape-of-a-loop.html"
+    },
+    {
+      "label": "Collatz Conjecture Challenge record and Lean formalization",
+      "href": "https://ccchallenge.org/#Manoharan2026u"
     }
   ]
 }
