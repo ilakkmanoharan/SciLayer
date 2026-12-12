@@ -61,6 +61,10 @@
     {
       "label": "Zenodo",
       "href": "https://doi.org/10.5281/zenodo.25134345"
+    },
+    {
+      "label": "alphaXiv",
+      "href": "https://www.alphaxiv.org/abs/2612.fifty-nine-fractal-cycle-entry-conjectures"
     }
   ]
 }
