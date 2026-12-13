@@ -1,0 +1,64 @@
+{
+  "slug": "collatz-research-record",
+  "title": "The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics",
+  "abstract": "We consolidate the classical Collatz and residue-affine research program of Ilakkuvaselvi Manoharan. The record gives the exact registered statements, conditional reductions and their proofs, finite certificates and open hypotheses, the 59-map atlas, and an index connecting all 81 Collatz-related Left to Solve pull requests, the companion research records, the Lean evidence, and 27 prior Collatz publications. The research develops first descent, maximal halving blocks, parity and valuation cylinders, cofinal amplification, cycle formulae, inverse coverage, and stopped transport. Declaration-level axiom reports and pinned source revisions specify the reach of the formal verification. The classical conjecture and the universal atlas claims remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-record",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-12",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "Lean",
+    "formal verification",
+    "residue-affine maps",
+    "discrete dynamics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "054b32f276cf9ed6f9408e81a8c561ede290430c",
+      "createdAt": "2026-12-12",
+      "summary": "First SciLayer release of the verified 156-page LemmaPilot research record."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF · 156 pages",
+      "href": "https://sci-layer.vercel.app/papers/collatz-research-record/collatz-research-dossier.pdf"
+    },
+    {
+      "label": "Source archive and Lean evidence",
+      "href": "https://sci-layer.vercel.app/papers/collatz-research-record/collatz-research-sources.zip"
+    },
+    {
+      "label": "LemmaPilot Collatz research dossier",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/reductions"
+    },
+    {
+      "label": "Public Lean replay and axiom report",
+      "href": "https://ilakk-manoharan.vercel.app/lemmapilot/collatz-research-dossier/replays/AXIOMS.txt"
+    },
+    {
+      "label": "Pinned LemmaPilot release",
+      "href": "https://github.com/ilakkmanoharan/ilakk-manoharan/commit/054b32f276cf9ed6f9408e81a8c561ede290430c"
+    },
+    {
+      "label": "Left to Solve registered statement",
+      "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+    }
+  ]
+}
