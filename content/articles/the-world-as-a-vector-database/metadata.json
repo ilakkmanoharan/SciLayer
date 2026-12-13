@@ -6,7 +6,7 @@
   "version": 1,
   "status": "published_preprint",
   "license": "CC-BY-4.0",
-  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer",
+  "githubUrl": "https://github.com/ilakkmanoharan/the-world-as-a-vector-database",
   "journal": "SciLayer Systems",
   "publishedAt": "2026-11-03",
   "views": 0,
@@ -37,6 +37,16 @@
       "commit": "content-v1",
       "createdAt": "2026-11-03",
       "summary": "Initial SciLayer preprint of the WVD hypothesis and theory manuscript."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (Zenodo)",
+      "href": "https://zenodo.org/records/23928290/files/WVD_Manoharan_submission.pdf?download=1"
+    },
+    {
+      "label": "Zenodo archive and DOI",
+      "href": "https://doi.org/10.5281/zenodo.23928290"
     }
   ]
 }

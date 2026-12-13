@@ -139,7 +139,10 @@
     },
     {
       "id": "world-models-physical-ai",
-      "name": "World Models & Physical AI"
+      "name": "The World as a Vector Database",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/the-world-as-a-vector-database"
+      }
     }
   ],
   "projectBySlug": {
