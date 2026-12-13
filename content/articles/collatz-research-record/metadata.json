@@ -67,6 +67,10 @@
     {
       "label": "Collatz Conjecture Challenge record",
       "href": "https://ccchallenge.org/#Manoharan2026v"
+    },
+    {
+      "label": "alphaXiv AI Track",
+      "href": "https://www.alphaxiv.org/abs/2612.collatz-research-record"
     }
   ]
 }
