@@ -72,6 +72,10 @@
     {
       "label": "LemmaPilot proof record",
       "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/reductions#shifted-parity-witness-counts"
+    },
+    {
+      "label": "Zenodo version 1 DOI",
+      "href": "https://doi.org/10.5281/zenodo.25166722"
     }
   ]
 }
