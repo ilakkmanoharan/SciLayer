@@ -35,6 +35,10 @@
     {
       "label": "ASRA Phase 6 preprint (Planning & Strategy)",
       "href": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6"
+    },
+    {
+      "label": "Decision Biology project publications",
+      "href": "https://decision-biology.vercel.app/research#publications"
     }
   ],
   "journal": "SciLayer Systems",

@@ -1,0 +1,219 @@
+{
+  "projects": [
+    {
+      "id": "asra",
+      "name": "Adaptive Scientific Reasoning Architecture (ASRA)",
+      "website": "https://ilakk-manoharan.vercel.app/asra#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/asra/blob/main/PAPERS.md"
+      }
+    },
+    {
+      "id": "arc-agi-3",
+      "name": "ASRA for ARC Prize 2026",
+      "website": "https://ilakk-manoharan.vercel.app/projects/arc-agi-3#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/asra/blob/main/PAPERS.md"
+      }
+    },
+    {
+      "id": "asdb",
+      "name": "Adaptive Scientific Discovery Benchmark (ASDB)",
+      "website": "https://ilakk-manoharan.vercel.app/projects/asdb/papers#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/asra/blob/main/PAPERS.md"
+      }
+    },
+    {
+      "id": "asra-lora",
+      "name": "ASRA-LoRA",
+      "website": "https://ilakk-manoharan.vercel.app/projects/asra-lora#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/ASRA-LoRA/blob/main/PAPERS.md"
+      }
+    },
+    {
+      "id": "asra-nfm",
+      "name": "ASRA-NFM",
+      "website": "https://ilakk-manoharan.vercel.app/projects/asra-nfm#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/asra-nfm/blob/main/PAPERS.md",
+        "private": true
+      }
+    },
+    {
+      "id": "nature-foundation-models",
+      "name": "Nature Foundation Models",
+      "website": "https://nature-foundation-models.vercel.app/#papers",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/Nature-Foundation-Models/blob/main/PAPERS.md",
+        "private": true
+      }
+    },
+    {
+      "id": "atlas-gs",
+      "name": "Atlas-GS",
+      "website": "https://nature-foundation-models.vercel.app/#papers",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/Nature-Foundation-Models/blob/main/PAPERS.md",
+        "private": true
+      }
+    },
+    {
+      "id": "orbit-wars",
+      "name": "Orbit Wars",
+      "website": "https://ilakk-manoharan.vercel.app/projects/orbit-wars/papers#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/orbit-wars/blob/main/PAPERS.md"
+      }
+    },
+    {
+      "id": "tomo",
+      "name": "TOMO",
+      "website": "https://ilakk-manoharan.vercel.app/projects/tomo#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/ilakk-manoharan/tree/main/content/projects/publications/tomo"
+      }
+    },
+    {
+      "id": "hire-my-agents",
+      "name": "Hire My Agents",
+      "website": "https://ilakk-manoharan.vercel.app/hire-my-agents#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/ilakk-manoharan/tree/main/content/projects/publications/hire-my-agents"
+      }
+    },
+    {
+      "id": "lemmapilot",
+      "name": "LemmaPilot",
+      "website": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/papers#scilayer",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/PAPERS.md#formalization-and-research-practice",
+        "private": true
+      }
+    },
+    {
+      "id": "lemmapilot-collatz",
+      "name": "LemmaPilot — Collatz",
+      "website": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#collatz-publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/PAPERS.md#collatz",
+        "private": true
+      }
+    },
+    {
+      "id": "lemmapilot-p-versus-np",
+      "name": "LemmaPilot — P versus NP",
+      "website": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#publications",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/PAPERS.md#p-versus-np",
+        "private": true
+      }
+    },
+    {
+      "id": "lemmapilot-beal",
+      "name": "LemmaPilot — Beal Conjecture",
+      "website": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/beal-conjecture#beal-research",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/PAPERS.md#beal-conjecture",
+        "private": true
+      }
+    },
+    {
+      "id": "lemmapilot-bsd",
+      "name": "LemmaPilot — Birch–Swinnerton–Dyer",
+      "website": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/papers",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/PAPERS.md",
+        "private": true
+      }
+    },
+    {
+      "id": "lemmapilot-quantum",
+      "name": "LemmaPilot — Quantum Information",
+      "website": "https://ilakk-manoharan.vercel.app/projects/lemmapilot#noisy-memory-retrocausal-capacity",
+      "repository": {
+        "url": "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/PAPERS.md#quantum-information",
+        "private": true
+      }
+    },
+    {
+      "id": "world-models-physical-ai",
+      "name": "World Models & Physical AI"
+    }
+  ],
+  "projectBySlug": {
+    "17-of-35-cantor-cycle-entry": "lemmapilot-collatz",
+    "19-of-39-cantor-cycle-entry": "lemmapilot-collatz",
+    "23-of-47-cantor-cycle-entry": "lemmapilot-collatz",
+    "adaptive-scientific-discovery-benchmark-asdb": "asdb",
+    "agent-context-as-a-data-layer": "hire-my-agents",
+    "arc-agi-3-kaggle-gateway-deployment-spec": "arc-agi-3",
+    "architectures-adaptive-scientific-reasoning-under-uncertainty": "asra",
+    "asra-arc-agi-3-evaluation-report-v0": "arc-agi-3",
+    "asra-for-decision-biology": "asra",
+    "asra-integrated-architecture": "arc-agi-3",
+    "asra-lora-adaptive-scientific-reasoning-lora-fine-tuning": "asra-lora",
+    "asra-phase-2-original-arc-evaluation-results": "arc-agi-3",
+    "asra-phase-3-exploration-memory-navigation-spec": "arc-agi-3",
+    "asra-repeated-run-eval-arc-agi-3": "arc-agi-3",
+    "asra-vs-buchanan-mathematical-theory-of-memory": "asra",
+    "atlas-gs-end-to-end-implementation": "atlas-gs",
+    "backward-collatz-fractal-descent": "lemmapilot-collatz",
+    "beal-local-residue-certificates": "lemmapilot-beal",
+    "beal-normalization-and-branch-interfaces": "lemmapilot-beal",
+    "causal-action-semantics-asra-phase-4": "arc-agi-3",
+    "certified-clause-learning-neural-sat": "lemmapilot-p-versus-np",
+    "collatz-curvature-and-ternary-seven-cycle": "lemmapilot-collatz",
+    "collatz-finite-wave-damping": "lemmapilot-collatz",
+    "collatz-four-block-progression-rigidity": "lemmapilot-collatz",
+    "collatz-fractal-energy-first-descent": "lemmapilot-collatz",
+    "collatz-geometric-descent-research-note": "lemmapilot-collatz",
+    "collatz-geometry-parity-and-descent": "lemmapilot-collatz",
+    "collatz-parity-factor-residues": "lemmapilot-collatz",
+    "collatz-parity-fractals-lean-15-block-minimum": "lemmapilot-collatz",
+    "collatz-repeat-parity": "lemmapilot-collatz",
+    "collatz-research-survey-and-eight-cycle-conjectures": "lemmapilot-collatz",
+    "collatz-tail-density-equivalence": "lemmapilot-collatz",
+    "concepts-used-in-asra-nfm-implementation": "asra-nfm",
+    "decision-biology-bridge-asra-phase-8": "arc-agi-3",
+    "directed-exploration-episodic-memory-asra-phase-3": "arc-agi-3",
+    "distributed-spatial-intelligence-for-tomo": "tomo",
+    "exact-neural-sat-work-bounds": "lemmapilot-p-versus-np",
+    "fifty-nine-fractal-cycle-entry-conjectures": "lemmapilot-collatz",
+    "final-submission-research-story-asra-phase-9": "arc-agi-3",
+    "formal-reductions-strong-bsd-lean": "lemmapilot-bsd",
+    "from-databricks-meets-pytorch-to-keras-ai-platform-evolution": "asra",
+    "goal-inference-hypothesis-ranking-asra-phase-5": "arc-agi-3",
+    "high-girth-tseitin-cache": "lemmapilot-p-versus-np",
+    "hilbert-affine-rigidity": "lemmapilot-collatz",
+    "intelligence-as-representation": "asra",
+    "left-to-solve-research-credit": "lemmapilot",
+    "lemmapilot-p-versus-np-research": "lemmapilot-p-versus-np",
+    "lemmapilot-pnp-claim-register": "lemmapilot-p-versus-np",
+    "lemmapilot-proof-pieces": "lemmapilot",
+    "nature-foundation-models-hierarchical-framework": "nature-foundation-models",
+    "object-centric-adaptive-reasoning-asra-phase-2": "arc-agi-3",
+    "orbit-wars-nfm-asra-atlas-phase-4": "orbit-wars",
+    "parallel-sat-search-with-gpu-workers": "lemmapilot-p-versus-np",
+    "planning-strategy-invention-asra-phase-6": "arc-agi-3",
+    "quadratic-koch-cycle-entry": "lemmapilot-collatz",
+    "record-positions-kimberling-left-right-filling-permutation": "lemmapilot",
+    "recursive-gpu-splitting-3sat": "lemmapilot-p-versus-np",
+    "residual-compression-p-versus-np": "lemmapilot-p-versus-np",
+    "retrocausal-erasure-capacity": "lemmapilot-quantum",
+    "revised-peano-cycle-entry": "lemmapilot-collatz",
+    "robustness-generalization-asra-phase-7": "arc-agi-3",
+    "seven-fractal-inspired-collatz-maps": "lemmapilot-collatz",
+    "ternary-seven-cycle-least-period": "lemmapilot-collatz",
+    "the-world-as-a-vector-database": "world-models-physical-ai",
+    "three-dimensional-collatz-descent": "lemmapilot-collatz",
+    "three-fractal-inspired-collatz-maps": "lemmapilot-collatz",
+    "transition-centric-adaptive-reasoning-asra-phase-1": "arc-agi-3",
+    "transition-centric-memory-and-directed-exploration-asra": "asra",
+    "twelve-fractal-inspired-collatz-type-maps": "lemmapilot-collatz",
+    "twenty-nine-fractal-cycle-conjectures": "lemmapilot-collatz",
+    "understanding-action-semantics-inference-through-state-transitions-in-asra": "asra",
+    "world-as-graph-database-distributed-robotic-intelligence": "tomo"
+  }
+}

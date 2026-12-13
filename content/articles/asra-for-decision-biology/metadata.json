@@ -41,5 +41,11 @@
       "createdAt": "2026-05-10",
       "summary": "PDF preprint v2 (GitHub)."
     }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Decision Biology project publications",
+      "href": "https://decision-biology.vercel.app/research#publications"
+    }
   ]
 }

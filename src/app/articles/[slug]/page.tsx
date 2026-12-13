@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { StatusBadge } from "@/components/status-badge";
+import { getArticleProject } from "@/lib/article-projects";
 import { getAllArticleSlugs, getArticle } from "@/lib/demo-data";
 import { ManuscriptProse } from "@/components/manuscript-prose";
 import { renderMarkdown } from "@/lib/markdown";
@@ -16,6 +17,7 @@ export default async function ArticlePage({
 }) {
   const { slug } = await params;
   const article = getArticle(slug);
+  const project = getArticleProject(slug);
 
   if (!article) {
     notFound();
@@ -72,6 +74,24 @@ export default async function ArticlePage({
                 </a>
               </dd>
             </div>
+            {project?.repository || project?.website ? (
+              <div>
+                <dt className="font-bold">Research project</dt>
+                <dd className="mt-1 space-y-1">
+                  <p>{project.name}</p>
+                  {project.website ? (
+                    <a href={project.website} className="block font-medium text-cyan-700 hover:underline">
+                      Project site
+                    </a>
+                  ) : null}
+                  {project.repository ? (
+                    <a href={project.repository.url} className="block font-medium text-cyan-700 hover:underline">
+                      {project.repository.private ? "GitHub papers (private)" : "GitHub papers"}
+                    </a>
+                  ) : null}
+                </dd>
+              </div>
+            ) : null}
             {article.repositoryLinks?.length ? (
               <div>
                 <dt className="font-bold">Related links</dt>

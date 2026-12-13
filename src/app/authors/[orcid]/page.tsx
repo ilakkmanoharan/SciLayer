@@ -3,9 +3,11 @@ import { StatusBadge } from "@/components/status-badge";
 import { AuthorAvatar } from "@/components/author-avatar";
 import { PageShell } from "@/components/page-shell";
 import {
+  getArticleCollectionForSlug,
   getArticleCollectionIndex,
   groupAuthorArticlesByCollection,
 } from "@/lib/article-catalog";
+import { groupAuthorArticlesByProject } from "@/lib/article-projects";
 import { getArticlesByAuthor, getAuthorByOrcid } from "@/lib/authors";
 import { demoArticles } from "@/lib/demo-data";
 import { pointValues } from "@/lib/points";
@@ -40,7 +42,24 @@ export default async function AuthorPage({
   const { orcid } = await params;
   const authorProfile = getAuthorByOrcid(orcid);
   const authorArticles = getArticlesByAuthor(orcid);
-  const grouped = groupAuthorArticlesByCollection(authorArticles);
+  const showProjects = orcid === "0009-0008-8073-5416";
+  const grouped = showProjects
+    ? groupAuthorArticlesByProject(authorArticles).map(({ id, project, articles }) => ({
+        id,
+        name: project?.name,
+        description: project?.description,
+        repository: project?.repository,
+        website: project?.website,
+        articles,
+      }))
+    : groupAuthorArticlesByCollection(authorArticles).map(({ collection, articles }) => ({
+        id: collection?.id ?? "other-articles",
+        name: collection?.title,
+        description: collection?.description,
+        repository: undefined,
+        website: undefined,
+        articles,
+      }));
   const points =
     authorArticles.length * pointValues.submitValidManuscript +
     authorArticles.filter((article) => article.status === "published_preprint").length *
@@ -50,7 +69,11 @@ export default async function AuthorPage({
     <PageShell
       eyebrow="Author profile"
       title={authorProfile?.name ?? "SciLayer author"}
-      description="Publications grouped by research program and sorted by publication date."
+      description={
+        showProjects
+          ? "Publications are grouped by project and listed newest first."
+          : "Publications grouped by research program and sorted by publication date."
+      }
     >
       <div className="grid gap-6 lg:grid-cols-[20rem_1fr]">
         <aside className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm lg:sticky lg:top-6 lg:self-start">
@@ -83,26 +106,51 @@ export default async function AuthorPage({
         </aside>
 
         <section className="grid gap-10">
+          {showProjects && grouped.length > 1 ? (
+            <nav aria-label="Publication projects" className="rounded-3xl border border-slate-200 bg-white p-6">
+              <ul className="flex flex-wrap gap-x-5 gap-y-2">
+                {grouped.map(({ id, name }) => (
+                  <li key={id}>
+                    <a href={`#${id}`} className="text-sm font-medium text-cyan-800 hover:underline">
+                      {name ?? "Other articles"}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ) : null}
           {grouped.length ? (
-            grouped.map(({ collection, articles }) => (
-              <div key={collection?.id ?? "other"}>
+            grouped.map(({ id, name, description, repository, website, articles }) => (
+              <div key={id} id={id} className="scroll-mt-6">
                 <div className="mb-5 border-b border-slate-200 pb-4">
                   <h2 className="text-2xl font-black text-slate-950">
-                    {collection?.title ?? "Other articles"}
+                    {name ?? "Other articles"}
                   </h2>
-                  {collection?.description ? (
+                  {description ? (
                     <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-600">
-                      {collection.description}
+                      {description}
                     </p>
                   ) : null}
-                  <p className="mt-2 text-sm font-bold text-slate-500">
-                    {articles.length} article{articles.length === 1 ? "" : "s"} · newest first
-                  </p>
+                  <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
+                    <p className="font-bold text-slate-500">
+                      {articles.length} article{articles.length === 1 ? "" : "s"} · newest first
+                    </p>
+                    {repository ? (
+                      <a href={repository.url} className="font-medium text-cyan-800 hover:underline">
+                        {repository.private ? "GitHub papers (private)" : "GitHub papers"}
+                      </a>
+                    ) : null}
+                    {website ? (
+                      <a href={website} className="font-medium text-cyan-800 hover:underline">
+                        Project site
+                      </a>
+                    ) : null}
+                  </div>
                 </div>
                 <div className="grid gap-4">
                   {articles.map((article) => {
                     const phaseIndex =
-                      collection?.id === "asra-phases"
+                      getArticleCollectionForSlug(article.slug)?.id === "asra-phases"
                         ? getArticleCollectionIndex(article.slug)
                         : undefined;
 
