@@ -1,0 +1,13 @@
+{
+  "leanToolchain": "leanprover/lean4:v4.33.1",
+  "leanCompilerCommit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "registeredTarget": "CollatzConjecture.collatz_conjecture",
+  "formalConjecturesRevision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "registeredSource": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CollatzConjecture.lean",
+  "mapScope": "Standalone Init formalization of the ordinary Collatz map using parity modulo 2.",
+  "sources": [
+    { "file": "SurvivorExhaustion.lean", "leftToSolvePR": 289150, "leftToSolveRevision": "c0229fcdbe9d8360077fe521359a8c162ce264df", "lemmaPilotPR": 26, "lemmaPilotRevision": "7941821130553fe364543e7558383e2818667114" },
+    { "file": "HarmonicCriterion.lean", "leftToSolvePR": 289164, "leftToSolveRevision": "2610231e9efa04e1b909b3efe8c5d828427df394", "lemmaPilotPR": 27, "lemmaPilotRevision": "76080d25c9dceb594052cea2e59229ea3b16b233" },
+    { "file": "OddWindowArithmetic.lean", "leftToSolvePR": 289230, "leftToSolveRevision": "7efdc657db82ff459b9a235f313c16913b88c6ac", "lemmaPilotPR": 28, "lemmaPilotRevision": "adbd4f7598f2d035833f7ef4bdc2531f6f017984" }
+  ]
+}

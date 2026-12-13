@@ -1,0 +1,8 @@
+Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6), GitHub Codespaces.
+Command: lean -DautoImplicit=false -DrelaxedAutoImplicit=false Formal/SurvivorExhaustion.lean
+
+'CollatzSurvivorExhaustion.walk_add' depends on axioms: [propext]
+'CollatzSurvivorExhaustion.walk_pos' does not depend on any axioms
+'CollatzSurvivorExhaustion.allHit_iff_finiteExhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzSurvivorExhaustion.ordinary_pos' depends on axioms: [propext, Quot.sound]
+'CollatzSurvivorExhaustion.collatz_iff_finiteExhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]

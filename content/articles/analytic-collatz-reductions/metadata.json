@@ -1,0 +1,101 @@
+{
+  "slug": "analytic-collatz-reductions",
+  "title": "Analytic Collatz Reductions and Finite Descent Certificates",
+  "abstract": "We give two reformulations and a decomposition of the ordinary Collatz conjecture. An integer product estimate converts a low odd-step count in a finite shortcut window into strict descent or an explicit deadline for visiting 1. A seed-dependent harmonic bound controls the logarithmic correction along distinct orbit segments and yields a sufficient certificate for descent. Finite survivor exhaustion characterizes convergence and gives an equivalent criterion using weighted Dirichlet energy. Lean 4.33.1 checks the finite odd-count criteria, the small-orbit table and deadline, the abstract descent-certificate reduction, and finite survivor exhaustion. The logarithmic and Dirichlet estimates are proved in the text. The universal hypotheses and the Collatz conjecture remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/analytic-collatz-reductions",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-13",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "descent certificates",
+    "finite stopping time",
+    "Dirichlet energy",
+    "harmonic bounds",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "orcid": "0009-0008-8073-5416"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "7efdc657db82ff459b9a235f313c16913b88c6ac",
+      "createdAt": "2026-12-13",
+      "summary": "Initial preprint with three replayed standalone Lean 4 formalisation modules and a combined kernel axiom audit."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/analytic-collatz-reductions/analytic-collatz-reductions.pdf"
+    },
+    {
+      "label": "Manuscript and Lean reproducibility archive",
+      "href": "https://sci-layer.vercel.app/papers/analytic-collatz-reductions/analytic-collatz-reductions-source.zip"
+    },
+    {
+      "label": "Combined Lean formalisation",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/analytic-collatz-reductions/Formal/CollatzAnalyticReductions.lean"
+    },
+    {
+      "label": "Combined kernel axiom report",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/analytic-collatz-reductions/Formal/AXIOMS-CollatzAnalyticReductions.txt"
+    },
+    {
+      "label": "LemmaPilot proof record",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/reductions#analytic-collatz-reductions"
+    },
+    {
+      "label": "Registered Collatz target",
+      "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+    },
+    {
+      "label": "Left to Solve PR #289150",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/289150"
+    },
+    {
+      "label": "LemmaPilot PR #26",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26"
+    },
+    {
+      "label": "Pinned SurvivorExhaustion.lean and axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/Formal"
+    },
+    {
+      "label": "Left to Solve PR #289164",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/289164"
+    },
+    {
+      "label": "LemmaPilot PR #27",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27"
+    },
+    {
+      "label": "Pinned HarmonicCriterion.lean and axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/Formal"
+    },
+    {
+      "label": "Left to Solve PR #289230",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+    },
+    {
+      "label": "LemmaPilot PR #28",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28"
+    },
+    {
+      "label": "Pinned OddWindowArithmetic.lean and axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/Formal"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Lean 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release
+GitHub Codespaces, lean -DautoImplicit=false -DrelaxedAutoImplicit=false
+Exit status 0. The audit appended the #print axioms commands to Formal/OddWindowArithmetic.lean.
+
+'CollatzWindowArithmetic.sequence_envelope' depends on axioms: [propext, Quot.sound]
+'CollatzWindowArithmetic.below_of_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzOddArithmetic.ordinary_prefix' depends on axioms: [propext, Quot.sound]
+'CollatzOddArithmetic.shortcut_envelope' depends on axioms: [propext, Quot.sound]
+'CollatzOddArithmetic.ratio_margin' does not depend on any axioms
+'CollatzOddArithmetic.dyadic_window_forces_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzOddArithmetic.positive_window_forces_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzOddArithmetic.shortcut_hits_one_below_500' depends on axioms: [propext, Quot.sound]
+'CollatzOddArithmetic.dyadic_window_hits_one_by' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzOddArithmetic.ordinary_hits_one_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]

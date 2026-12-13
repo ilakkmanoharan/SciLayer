@@ -1,0 +1,8 @@
+Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6), GitHub Codespaces.
+Command: lean -DautoImplicit=false -DrelaxedAutoImplicit=false Formal/HarmonicCriterion.lean
+
+'CollatzHarmonicCriterion.orbit_add' depends on axioms: [propext]
+'CollatzHarmonicCriterion.orbit_pos' depends on axioms: [propext, Quot.sound]
+'CollatzHarmonicCriterion.exists_least_of_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzHarmonicCriterion.forced_iff_no_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzHarmonicCriterion.collatz_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
