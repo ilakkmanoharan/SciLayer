@@ -1,0 +1,77 @@
+{
+  "slug": "collatz-parity-witness-counts",
+  "title": "Finite parity-witness counts and a pointwise restriction for Collatz",
+  "abstract": "We count cofactor classes for starts congruent to 27 modulo 4096 whose parity deficit stays positive in the shifted Left to Solve witness test. Binomial upper and lower bounds give the exact exponential rate at shortcut boundaries. Lean 4.33.1 verifies the affine parity bijection, an exponential upper bound at ordinary time, and convergence for positive shortcut starts below 500. A separate argument gives a necessary positive lower limit for the normalized deficit of any seed that indefinitely avoids the witness. The pointwise witness and the Collatz conjecture remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-parity-witness-counts",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-13",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "parity witnesses",
+    "parity-vector bijection",
+    "residue classes",
+    "first-passage counts",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "b7983166c314fff20b22af2a330c5ac7be3a6d98",
+      "createdAt": "2026-12-13",
+      "summary": "Initial preprint with the pinned Lean 4.33.1 parity-count verification."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-parity-witness-counts/collatz-parity-witness-counts.pdf"
+    },
+    {
+      "label": "Manuscript and Lean reproducibility archive",
+      "href": "https://sci-layer.vercel.app/papers/collatz-parity-witness-counts/collatz-parity-witness-counts-source.zip"
+    },
+    {
+      "label": "Collatz Conjecture Challenge record",
+      "href": "https://ccchallenge.org/#Manoharan2026z"
+    },
+    {
+      "label": "Pinned Left to Solve Lean bundle",
+      "href": "https://github.com/lefttosolve2/open-math-agents/tree/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds"
+    },
+    {
+      "label": "Finite parity and residue-count axiom report",
+      "href": "https://github.com/lefttosolve2/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-PREFIX.txt"
+    },
+    {
+      "label": "Small-orbit axiom report",
+      "href": "https://github.com/lefttosolve2/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-SMALL.txt"
+    },
+    {
+      "label": "Left to Solve PR #288015",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/288015"
+    },
+    {
+      "label": "LemmaPilot PR #25",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25"
+    },
+    {
+      "label": "LemmaPilot proof record",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/reductions#shifted-parity-witness-counts"
+    }
+  ]
+}
