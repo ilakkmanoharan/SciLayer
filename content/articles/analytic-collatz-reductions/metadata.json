@@ -96,6 +96,10 @@
     {
       "label": "Pinned OddWindowArithmetic.lean and axiom report",
       "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/Formal"
+    },
+    {
+      "label": "Collatz Conjecture Challenge record",
+      "href": "https://ccchallenge.org/#Manoharan2026aa"
     }
   ]
 }
