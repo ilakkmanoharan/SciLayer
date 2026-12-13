@@ -78,6 +78,10 @@
     {
       "label": "Manuscript and Lean reproducibility archive",
       "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates-source.zip"
+    },
+    {
+      "label": "Zenodo version 1 DOI",
+      "href": "https://doi.org/10.5281/zenodo.25142260"
     }
   ]
 }

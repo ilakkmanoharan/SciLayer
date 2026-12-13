@@ -66,6 +66,10 @@
     {
       "label": "Manuscript and Lean reproducibility archive",
       "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs-source.zip"
+    },
+    {
+      "label": "Zenodo version 1 DOI",
+      "href": "https://doi.org/10.5281/zenodo.25142251"
     }
   ]
 }
