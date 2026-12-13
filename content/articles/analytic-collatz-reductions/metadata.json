@@ -31,7 +31,7 @@
     {
       "version": 1,
       "manuscriptFile": "manuscript.md",
-      "commit": "7efdc657db82ff459b9a235f313c16913b88c6ac",
+      "commit": "f0c650871425a0ee0be04633bada85b45895defa",
       "createdAt": "2026-12-13",
       "summary": "Initial preprint with three replayed standalone Lean 4 formalisation modules and a combined kernel axiom audit."
     }
@@ -47,11 +47,11 @@
     },
     {
       "label": "Combined Lean formalisation",
-      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/analytic-collatz-reductions/Formal/CollatzAnalyticReductions.lean"
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/f0c650871425a0ee0be04633bada85b45895defa/content/articles/analytic-collatz-reductions/Formal/CollatzAnalyticReductions.lean"
     },
     {
       "label": "Combined kernel axiom report",
-      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/analytic-collatz-reductions/Formal/AXIOMS-CollatzAnalyticReductions.txt"
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/f0c650871425a0ee0be04633bada85b45895defa/content/articles/analytic-collatz-reductions/Formal/AXIOMS-CollatzAnalyticReductions.txt"
     },
     {
       "label": "LemmaPilot proof record",
