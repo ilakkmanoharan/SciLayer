@@ -1,0 +1,29 @@
+Lean version: leanprover/lean4:v4.33.1
+Lean toolchain commit: 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Formal Conjectures environment: 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Verification host: GitHub Codespaces
+
+FiniteCorrection.lean, Left to Solve PR #277414
+Pinned commit: 5bd217299386dfa2a9a77ef1346bf69bdc02f686
+Git blob: e3bc8ba8af8f29581c3ed34973fa17e0c702555f
+
+'CollatzWaveDamping.sorted_residue_lower_envelope' depends on axioms: [propext, Quot.sound]
+'CollatzWaveDamping.sorted_residue_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Residue27.lean, Left to Solve PR #277443
+Pinned commit: c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb
+Git blob: a4a8372d690368782f3ab908bd488d986dac012e
+
+'CollatzResidue27.oddCount_add_pow' depends on axioms: [propext, Quot.sound]
+'CollatzResidue27.credit_at_sixteen' depends on axioms: [propext, Quot.sound]
+'CollatzResidue27.credit_by_sixteen' depends on axioms: [propext, Quot.sound]
+'CollatzResidue27.ordinary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidue27.residual_second_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CollatzTailDensity.lean, reused dependency in PR #277443
+Pinned commit: c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb
+Git blob: 74bef592684bcdf252c9b4ab2d2367b541ffe9d4
+
+'CollatzTailDensity.shortcut_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.densitySlack_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTailDensity.residue27_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

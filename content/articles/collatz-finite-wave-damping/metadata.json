@@ -1,0 +1,64 @@
+{
+  "slug": "collatz-finite-wave-damping",
+  "title": "Finite Wave Damping and Parity Certificates for Collatz",
+  "abstract": "For t distinct odd Collatz inputs coprime to 3 and at least M ≥ 5, the multiplicative correction R_t satisfies R_t^9 ≤ (3M + 9t − 7)/(3M − 7). This gives an integer comparison sufficient for descent on a finite odd-to-odd segment. For n = 27 + 4096q, exactly the cofactor classes 4, 5, 9, 11, and 13 modulo 16 have positive parity credit by shortcut step 16. The classes 9 and 11 satisfy a previously proposed residual inequality within four ordinary steps after a maximal halving run. Lean 4.33.1 verifies the correction bound and the finite parity certificates. Universal descent and Collatz convergence remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-finite-wave-damping",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-12",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "finite descent",
+    "parity certificates",
+    "modular arithmetic",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-12",
+      "summary": "Initial research preprint"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping.pdf"
+    },
+    {
+      "label": "Finite correction, pinned Left to Solve research PR #277414",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/277414/commits/5bd217299386dfa2a9a77ef1346bf69bdc02f686"
+    },
+    {
+      "label": "Residue-27 certificates, pinned Left to Solve research PR #277443",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/277443/commits/c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb"
+    },
+    {
+      "label": "Finite correction, LemmaPilot #17",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17"
+    },
+    {
+      "label": "Residue-27 certificates, LemmaPilot #19",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19"
+    },
+    {
+      "label": "Manuscript and Lean reproducibility archive",
+      "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping-source.zip"
+    }
+  ]
+}

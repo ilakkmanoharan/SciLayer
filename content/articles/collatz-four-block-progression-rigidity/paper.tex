@@ -1,0 +1,339 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Arithmetic Progression Rigidity for Four Expanding Collatz Blocks},
+  pdfauthor={Ilakkuvaselvi Manoharan},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Arithmetic Progression Rigidity for Four Expanding Collatz
+Blocks}
+\author{Ilakkuvaselvi Manoharan}
+\date{December 12, 2026 · Version 1 · Preprint}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+Independent Researcher, Naperville, Illinois, USA\\
+\href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}
+\end{center}
+
+\hypertarget{abstract}{%
+\section{Abstract}\label{abstract}}
+
+We study the starts whose consecutive aligned five-step parity words for
+the shortcut Collatz map belong to the four-word family 11110, 11101,
+11011, 10111. If three equally spaced starts survive \(B\ge 1\) blocks,
+their gap is divisible by \(4\cdot32^{B-1}\). We prove the exact
+normalized gap classes modulo 32 and count \(2\cdot4^{B-1}\) ordered
+nonconstant three-term progressions among the surviving residues modulo
+\(32^B\). A test on the first block modulo 64 drives the proof. Lean
+4.33.1 verifies midpoint propagation, the divisibility theorem, and the
+resulting exclusion of infinite surviving progressions. The exact
+all-depth count is proved on paper. The existence of a single infinite
+survivor and the Collatz conjecture remain open.
+
+\hypertarget{the-four-block-family}{%
+\section{1. The four-block family}\label{the-four-block-family}}
+
+Set \(T(n)=n/2\) when \(n\) is even and \(T(n)=(3n+1)/2\) when \(n\) is
+odd. The parity word of a five-step block consists of the parities of
+its five inputs. A start \textbf{survives \(B\) blocks} if, at times
+\(0,5,\ldots,5(B-1)\), its next parity word belongs to
+\(W=\{11110,11101,11011,10111\}\).
+
+Finite parity words determine binary residue classes, a classical
+viewpoint in the study of stopping times {[}1{]}. The specific family
+\(W\) was used to certify a 15-block minimum {[}2{]}. The study of
+arithmetic progressions here follows a rigidity question from the
+author's work on a generalized Hilbert-map Collatz system {[}3{]}. The
+\href{https://chatgpt.com/share/6b1de3ca-1754-83ea-9fb8-9722054e00f9}{shared
+research analysis} proposed the gap bound and enumerated the first five
+depths. We give a modulo-64 proof and determine the count at every
+depth.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Parity word
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Start \(r\pmod{32}\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(T^5(r)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Start modulo 64 if the next input is odd
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+11101 & 7 & 20 & 39 \\
+10111 & 9 & 26 & 41 \\
+11110 & 15 & 40 & 47 \\
+11011 & 27 & 71 & 27 \\
+\end{longtable}
+
+The residue class of the input modulo \(2^k\) determines the first \(k\)
+parities. Indeed, adding \(2^k q\) changes the output of the first step
+by \(2^{k-1}q\) on an even input and by \(3\cdot2^{k-1}q\) on an odd
+input. The same argument applies recursively. Checking the 32
+representatives gives the four allowed residues in the table. Each has
+four odd inputs in its block. The shift calculation therefore gives
+
+\[
+T^5(32q+r)=81q+T^5(r)
+\]
+
+for each allowed \(r\) and \(q\ge0\). In particular, the allowed block
+strictly increases every positive start in its domain.
+
+\hypertarget{midpoint-propagation}{%
+\section{2. Midpoint propagation}\label{midpoint-propagation}}
+
+\textbf{Lemma.} Suppose \(a,a+d,a+2d\) survive at least two blocks, with
+\(a,d\) nonnegative integers. Then their initial residues agree modulo
+64. After one block they form an arithmetic progression with gap
+\(81d/32\).
+
+\textbf{Proof.} Every allowed block begins odd. The affine formula and
+the table show that each of the three initial residues modulo 64 belongs
+to \(A=\{27,39,41,47\}\). The ten unordered pair sums from \(A\),
+including repetitions, are pairwise distinct modulo 64. Their residues,
+in increasing order, are \(2,4,10,14,16,18,22,24,30,54\). The two
+endpoints sum to twice the midpoint modulo 64, so uniqueness of the
+unordered pair implies that all three residues agree. They also agree
+modulo 32. Applying the affine formula to their common residue proves
+the gap transformation.
+
+\hypertarget{exact-gap-classes-and-progression-count}{%
+\section{3. Exact gap classes and progression
+count}\label{exact-gap-classes-and-progression-count}}
+
+\textbf{Theorem.} Put \(M=32^{B-1}\) for \(B\ge1\). If three starts
+\(a,a+d,a+2d\) survive \(B\) blocks, then \(M\mid d\) and
+
+\[
+d/M\pmod{32}\in\{0,12,20\}.
+\]
+
+Consequently \(4M\mid d\). Among the surviving residue classes modulo
+\(32^B\), there are exactly \(2\cdot4^{B-1}\) ordered nonconstant
+three-term arithmetic progressions. The divisor \(4M\) is optimal as a
+common divisor of the progression gaps.
+
+\textbf{Proof.} Repeated midpoint propagation through the first \(B-1\)
+blocks shows that all three points have the same first \(B-1\) block
+words. The consecutive gaps scale by \(81/32\), and each new gap is
+integral. Since \(81\) is odd, this yields \(M\mid d\). The last-block
+gap modulo 32 is \(81^{B-1}(d/M)\). Among the residues \(7,9,15,27\),
+the only ordered nonconstant modular progressions are \((15,27,7)\) and
+\((7,27,15)\), with gaps 12 and 20. Multiplication by 81 modulo 32 fixes
+all even residues, since \(81\equiv17\pmod{32}\), and is a bijection.
+Pulling the gap back yields exactly the displayed restriction.
+
+For each sequence of \(b\) allowed blocks there is one starting class
+\(a_0+32^b q\), with \(0\le a_0<32^b\). The image after these blocks is
+\(y_0+81^b q\). At \(b=0\) this is the identity. To append a block,
+specify the next allowed residue of \(y_0+81^b q\pmod{32}\). This
+selects a unique class of \(q\pmod{32}\) because \(81^b\) is odd.
+Substituting this class in the block formula proves the claim at
+\(b+1\).
+
+Thus there are \(4^{B-1}\) initial lift classes for the first \(B-1\)
+blocks. Within each class, reduction of the image modulo 32 is an affine
+bijection of the lift coordinate. It takes the surviving last-block
+progressions bijectively to the two nonconstant progressions just
+listed. Each such modular progression can be lifted to a positive
+integer start and a positive gap. The two gap classes are attained,
+including positive gaps \(12M\) and \(20M\) by taking their least
+positive representatives. Their greatest common divisor is \(4M\).
+
+\textbf{Corollary.} If \(a,a+d,a+2d\) survive every depth, then \(d=0\).
+For \(d>0\) the unbounded sequence \(4\cdot32^{B-1}\) cannot divide the
+fixed integer \(d\).
+
+\hypertarget{evidence-and-scope}{%
+\section{4. Evidence and scope}\label{evidence-and-scope}}
+
+Lean 4.33.1 checked three declarations in the namespace
+\texttt{CollatzFourBlock}.
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{midpoint\_propagates}
+\item
+  \texttt{surviving\_progression\_gap}
+\item
+  \texttt{no\_infinite\_surviving\_progression}
+\end{itemize}
+
+Each \texttt{\#print\ axioms} report lists exactly \texttt{propext} and
+\texttt{Quot.sound}. The midpoint declaration proves preservation and
+the gap formula. The stronger modulo-64 residue assertion and the exact
+gap classification and count are given in the paper proof. An
+exact-arithmetic enumeration in Codespaces found counts
+\(2,8,32,128,512\) for \(B=1,2,3,4,5\).
+
+The
+\href{https://github.com/ilakkmanoharan/open-math-agents/blob/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7/research/collatz-four-block-rigidity/FourBlockRigidity.lean}{pinned
+Lean source} is in
+\href{https://github.com/lefttosolve2/open-math-agents/pull/277424}{Left
+to Solve PR \#277424}, with
+\href{https://github.com/ilakkmanoharan/LemmaPilot/pull/18}{LemmaPilot
+companion PR \#18}. Use the Lake environment of the
+\href{https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53}{pinned
+Formal Conjectures checkout}. Copy the source into that checkout and run
+the following command to print the axiom report.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{lake}\NormalTok{ env lean }\AttributeTok{{-}j}\NormalTok{ 1 }\AttributeTok{{-}DElab.async}\OperatorTok{=}\NormalTok{false FourBlockRigidity.lean}
+\end{Highlighting}
+\end{Shaded}
+
+The corollary permits a set with one infinite survivor, and the block
+family covers only four of the 32 possible five-step parity words.
+Neither the emptiness of the infinite survivor set nor universal descent
+for the ordinary Collatz map is established here.
+
+\hypertarget{ai-assistance}{%
+\section{AI assistance}\label{ai-assistance}}
+
+The author directed this study as a continuation of her published
+Collatz parity-fractal and Hilbert-map research. OpenAI Codex assisted
+with exploring the residue argument, drafting the proofs and manuscript,
+writing Lean code, and preparing the enumeration. Lean checks and paper
+proofs are identified separately. The author is responsible for the work
+as published.
+
+\hypertarget{references}{%
+\section{References}\label{references}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Riho Terras. ``A stopping time problem on the positive integers.''
+  \emph{Acta Arithmetica} 30 (1976), 241--252.
+  \href{https://doi.org/10.4064/aa-30-3-241-252}{DOI}
+\item
+  Ilakkuvaselvi Manoharan. ``From Collatz Parity Fractals to a
+  Lean-Verified 15-Block Minimum.'' SciLayer preprint.
+  \href{https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum}{Public
+  article} · \href{https://doi.org/10.5281/zenodo.25134404}{Zenodo
+  version 1}
+\item
+  Ilakkuvaselvi Manoharan. ``Affine Rigidity and Survivor Exclusions for
+  the Hilbert Collatz-Type Map.'' SciLayer preprint.
+  \href{https://sci-layer.vercel.app/articles/hilbert-affine-rigidity}{Public
+  article}
+\end{enumerate}
+
+\end{document}

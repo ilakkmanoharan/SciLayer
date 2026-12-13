@@ -1,0 +1,10 @@
+Lean 4.33.1, toolchain commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Formal Conjectures Lake environment 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Checked in GitHub Codespaces.
+
+'CollatzFourBlock.midpoint_propagates' depends on axioms: [propext, Quot.sound]
+'CollatzFourBlock.surviving_progression_gap' depends on axioms: [propext, Quot.sound]
+'CollatzFourBlock.no_infinite_surviving_progression' depends on axioms: [propext, Quot.sound]
+
+The all-depth progression count and exact normalized gap classes are paper proofs.
+check_progressions.py enumerates depths one through five.
