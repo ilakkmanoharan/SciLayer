@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Environment: GitHub Codespaces, checker Mathlib Lake project
+Command: lake env lean CollatzFoundations.lean
+SHA-256: ac47a67788a9024522e7f2d1d98cc9f11a0a404f0c8e2112d482f7b55e58b97a
+Exit status: 0
+
+'CollatzFoundations.eventual_descent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzFoundations.descent_mod_four_one' depends on axioms: [propext, Quot.sound]
+'CollatzFoundations.shortcut_odd_run_parities' depends on axioms: [propext, Quot.sound]
+'CollatzFoundations.block_endpoint' depends on axioms: [propext, Quot.sound]
+'CollatzFoundations.affine_orbit' depends on axioms: [propext]
+'CollatzFoundations.survives_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzFoundations.contracting_prefix_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzFoundations.threshold_forces_prefix_descent' depends on axioms: [propext, Quot.sound]

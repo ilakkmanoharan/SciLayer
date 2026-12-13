@@ -1,0 +1,83 @@
+{
+  "slug": "collatz-orbit-growth-and-cycle-certificates",
+  "title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+  "abstract": "This note tests six reductions from an energy-based Collatz research discussion. For the odd-to-odd map, an affine product identity and a finite ninth-power correction estimate give an explicit growth requirement on the multiplicative amplification records of an unbounded orbit. Garcia and Tal's orbit-sparsity theorem gives a bounded correction and strengthens that requirement to a power strictly greater than one. A cyclic exponent word encodes a positive cycle precisely when its affine denominator is positive and divides the numerator. Reverse coverage, loss of mass for stopped transport with full support, and existence of a natural-valued descent rank each characterize orbit entry. A potential that differs from logarithmic size by a bounded correction cannot provide a uniform finite horizon for strict descent. The rank criterion also applies to each map in the 59-map catalogue. The conditions needed to establish universal boundedness, exclude competing cycles, or prove universal entry remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-orbit-growth-and-cycle-certificates",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-12",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "first descent",
+    "discrete dynamics",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-12",
+      "summary": "Initial research preprint"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates.pdf"
+    },
+    {
+      "label": "Left to Solve PR · Cofinal amplification",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278119"
+    },
+    {
+      "label": "Pinned Lean evidence · Cofinal amplification",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278119/commits/cff282a91b6a81fa84d9a5214eb47380a481dc50"
+    },
+    {
+      "label": "LemmaPilot PR · Cofinal amplification",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/24"
+    },
+    {
+      "label": "Left to Solve PR · Stopped transport",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278104"
+    },
+    {
+      "label": "Pinned Lean evidence · Stopped transport",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278104/commits/44519d3176bb51fc407086895a168689b6dac1d9"
+    },
+    {
+      "label": "LemmaPilot PR · Stopped transport",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/20"
+    },
+    {
+      "label": "Left to Solve PR · Fixed-horizon obstruction",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278106"
+    },
+    {
+      "label": "Pinned Lean evidence · Fixed-horizon obstruction",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278106/commits/1463adbc54cd37a39439412615693e148c88ef78"
+    },
+    {
+      "label": "LemmaPilot PR · Fixed-horizon obstruction",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/22"
+    },
+    {
+      "label": "Manuscript and Lean reproducibility archive",
+      "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates-source.zip"
+    }
+  ]
+}

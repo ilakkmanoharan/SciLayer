@@ -1,0 +1,36 @@
+Verified in GitHub Codespaces with Lean 4.33.1, x86_64 Linux, Lean commit
+819816b2e0a3bf405af45ae5c7af2491d8f5bee6 and the Mathlib project environment
+from Formal Conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+
+From that project, run each file with:
+lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false /absolute/path/to/FILE.lean
+
+FixedHorizon.lean
+'CollatzRoadmap.last_window_of_bounded_descent' depends on axioms: [propext, Quot.sound]
+'CollatzRoadmap.no_bounded_descent_of_high_final_window' depends on axioms: [propext, Quot.sound]
+
+OrbitEntry.lean
+'CollatzRoadmap.covered_iff_bounded_hit' depends on axioms: [propext, Quot.sound]
+'CollatzRoadmap.ordinary_predecessors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzRoadmap.shortcut_predecessors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzRoadmap.hits_of_eventual_rank_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzRoadmap.one_step_rank_of_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzRoadmap.hits_iff_eventual_rank_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CycleEquation.lean
+'CollatzRoadmap.affine_of_realizesWord' depends on axioms: [propext]
+'CollatzRoadmap.positive_cycle_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoppedTransport.lean
+The companion transport check used the same Lean version and Mathlib revision
+0df444a360eaa60ab8c11dca51a86af692955474.
+'CollatzStoppedTransport.finite_prefix_hitting_time' depends on axioms: [propext, Quot.sound]
+'CollatzStoppedTransport.arbitrarily_small_mass_iff_all_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SurplusCounting.lean
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+'CollatzSurplus.eventually_gt_of_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzSurplus.prefix_has_large_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzSurplus.not_injective_of_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzSurplus.not_injective_of_cofinal_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

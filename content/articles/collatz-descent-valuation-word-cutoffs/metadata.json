@@ -1,0 +1,71 @@
+{
+  "slug": "collatz-descent-valuation-word-cutoffs",
+  "title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+  "abstract": "We relate six ways to organize the first-descent problem for the classical Collatz map. Exact formulas record the initial run of odd inputs with one halving, the subsequent halving block, and the full affine recurrence along any finite odd-only itinerary. A rational dissipation test is equivalent, on eligible odd seeds, to the ordinary-time prefix test in Left to Solve's registered hypothesis R2.H2. We translate the author's earlier shortcut parity sieve to odd-only valuation words. Each word specifies one residue class, and the starts avoiding descent form exactly the part of that class below a computable cutoff, or the whole class when no prefix has a contracting coefficient. The universal Collatz conjecture remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-descent-valuation-word-cutoffs",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-12",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "first descent",
+    "discrete dynamics",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-12",
+      "summary": "Initial research preprint"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs.pdf"
+    },
+    {
+      "label": "Left to Solve PR · Affine survivor cutoff",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278103"
+    },
+    {
+      "label": "Pinned Lean evidence · Affine survivor cutoff",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278103/commits/01e6f8d9a02e30d702a71c0bf9127be83173c4e4"
+    },
+    {
+      "label": "LemmaPilot PR · Affine survivor cutoff",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/21"
+    },
+    {
+      "label": "Left to Solve PR · Maximal halving block",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278116"
+    },
+    {
+      "label": "Pinned Lean evidence · Maximal halving block",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/278116/commits/df26e7a60c1291058c6614265e0d2875f155fd88"
+    },
+    {
+      "label": "LemmaPilot PR · Maximal halving block",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/23"
+    },
+    {
+      "label": "Manuscript and Lean reproducibility archive",
+      "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs-source.zip"
+    }
+  ]
+}
