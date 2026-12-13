@@ -59,6 +59,10 @@
     {
       "label": "Left to Solve registered statement",
       "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+    },
+    {
+      "label": "Zenodo version 1 DOI",
+      "href": "https://doi.org/10.5281/zenodo.25143332"
     }
   ]
 }
