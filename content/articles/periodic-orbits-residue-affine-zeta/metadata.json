@@ -1,0 +1,67 @@
+{
+  "slug": "periodic-orbits-residue-affine-zeta",
+  "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+  "abstract": "The full congruence test for periodic words handles affine identity returns and gives fixed-point counts when those returns are absent. A dynamical zeta function records the finite counts. An exact calculation illustrates the ternary seven-cycle, while unbounded competing-cycle exclusion remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-14",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/f0e090c9cc76f219df54bcd664ab393055dc9a28/content/articles/periodic-orbits-residue-affine-zeta",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-14",
+      "commit": "f0e090c9cc76f219df54bcd664ab393055dc9a28",
+      "summary": "First preprint in the tensor geometry research series."
+    }
+  ],
+  "keywords": [
+    "Collatz-type maps",
+    "periodic words",
+    "Artin–Mazur zeta function",
+    "cycle equations"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.pdf"
+    },
+    {
+      "label": "Complete LaTeX manuscript",
+      "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.tex"
+    },
+    {
+      "label": "Prior least-period formalization",
+      "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+    },
+    {
+      "label": "Related Left to Solve PR #241198",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+    },
+    {
+      "label": "Related Left to Solve PR #251078",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/251078"
+    },
+    {
+      "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+      "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+    },
+    {
+      "label": "Source research conversation",
+      "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+    }
+  ]
+}

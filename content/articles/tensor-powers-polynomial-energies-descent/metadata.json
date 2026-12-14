@@ -1,0 +1,55 @@
+{
+  "slug": "tensor-powers-polynomial-energies-descent",
+  "title": "Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics",
+  "abstract": "Tensor powers give an exact action on polynomial features. Arbitrarily long expanding shortcut Collatz prefixes exclude one-step energy nonincrease for energies of uniform positive polynomial order. A variable-length criterion remains conditional on coverage and well-foundedness.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-14",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/f0e090c9cc76f219df54bcd664ab393055dc9a28/content/articles/tensor-powers-polynomial-energies-descent",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-14",
+      "commit": "f0e090c9cc76f219df54bcd664ab393055dc9a28",
+      "summary": "First preprint in the tensor geometry research series."
+    }
+  ],
+  "keywords": [
+    "Collatz conjecture",
+    "tensor powers",
+    "polynomial energy",
+    "Lyapunov functions"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.pdf"
+    },
+    {
+      "label": "Complete LaTeX manuscript",
+      "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.tex"
+    },
+    {
+      "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+      "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+    },
+    {
+      "label": "Source research conversation",
+      "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+    }
+  ]
+}

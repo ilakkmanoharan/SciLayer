@@ -1,0 +1,87 @@
+{
+  "slug": "ternary-mixed-block-descent",
+  "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+  "abstract": "Eight residue classes modulo 81 realize three expanding branches followed by a contraction. Lean checks that every positive seed admitting this pattern descends except 4, which maps to 5 on the known cycle. Thus 5 is the sharp uniform threshold for this itinerary family. Universal cycle entry remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-14",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/f0e090c9cc76f219df54bcd664ab393055dc9a28/content/articles/ternary-mixed-block-descent",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-14",
+      "commit": "f0e090c9cc76f219df54bcd664ab393055dc9a28",
+      "summary": "First preprint in the tensor geometry research series."
+    }
+  ],
+  "keywords": [
+    "Collatz-type maps",
+    "ternary seven-cycle",
+    "mixed residue blocks",
+    "first descent"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.pdf"
+    },
+    {
+      "label": "Complete LaTeX manuscript",
+      "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.tex"
+    },
+    {
+      "label": "Left to Solve research fork PR #6",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6"
+    },
+    {
+      "label": "LemmaPilot sharp ternary descent PR #30",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30"
+    },
+    {
+      "label": "Pinned Lean source and axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed"
+    },
+    {
+      "label": "Pinned Lean 4.33.1 source",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean"
+    },
+    {
+      "label": "Pinned Lean axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/AXIOMS.txt"
+    },
+    {
+      "label": "Prior least-period formalization",
+      "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+    },
+    {
+      "label": "Related Left to Solve PR #241198",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+    },
+    {
+      "label": "Related Left to Solve PR #251065",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+    },
+    {
+      "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+      "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+    },
+    {
+      "label": "Source research conversation",
+      "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+    }
+  ]
+}
