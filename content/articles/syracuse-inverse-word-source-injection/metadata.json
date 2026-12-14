@@ -47,6 +47,10 @@
     {
       "label": "Earlier exact proof and attribution",
       "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+    },
+    {
+      "label": "Collatz Conjecture Challenge",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-14b"
     }
   ]
 }

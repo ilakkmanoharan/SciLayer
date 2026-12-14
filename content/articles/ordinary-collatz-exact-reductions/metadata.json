@@ -67,6 +67,10 @@
     {
       "label": "Four-block progression rigidity",
       "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+    },
+    {
+      "label": "Collatz Conjecture Challenge",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-14"
     }
   ]
 }
