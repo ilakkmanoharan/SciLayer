@@ -47,6 +47,10 @@
     {
       "label": "OEIS A374464",
       "href": "https://oeis.org/A374464"
+    },
+    {
+      "label": "Zenodo version 1 DOI",
+      "href": "https://doi.org/10.5281/zenodo.25206150"
     }
   ]
 }

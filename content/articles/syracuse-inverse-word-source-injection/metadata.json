@@ -51,6 +51,10 @@
     {
       "label": "Collatz Conjecture Challenge",
       "href": "https://ccchallenge.org/#Manoharan2026-12-14b"
+    },
+    {
+      "label": "Zenodo version 1 DOI",
+      "href": "https://doi.org/10.5281/zenodo.25206084"
     }
   ]
 }
