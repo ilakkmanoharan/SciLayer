@@ -1,0 +1,72 @@
+{
+  "slug": "ordinary-collatz-exact-reductions",
+  "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+  "abstract": "Three exact registered reductions for ordinary Collatz orbits use finite survivor exhaustion, harmonic prefix bounds, and a refinement of five cofactor residue classes. The paper also states the four-block escape question and identifies which hypotheses remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-14",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "orcid": "0009-0008-8073-5416"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ordinary-collatz-exact-reductions",
+  "manuscriptFile": "manuscript.md",
+  "keywords": [
+    "Collatz conjecture",
+    "ordinary stopping time",
+    "harmonic bound",
+    "parity certificates",
+    "Lean 4"
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-14",
+      "summary": "First preprint with exact statements, proofs, pinned sources and verification scope.",
+      "commit": "76420f5a6dc5e08a58dba02308abbcc06f04b12b"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/ordinary-collatz-exact-reductions/ordinary-collatz-exact-reductions.pdf"
+    },
+    {
+      "label": "Left to Solve PR #291754",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+    },
+    {
+      "label": "Left to Solve PR #291916",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/291916"
+    },
+    {
+      "label": "Left to Solve PR #248096",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+    },
+    {
+      "label": "Left to Solve PR #291503",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/291503"
+    },
+    {
+      "label": "Left to Solve PR #291923",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/291923"
+    },
+    {
+      "label": "Earlier analytic preprint",
+      "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+    },
+    {
+      "label": "Four-block progression rigidity",
+      "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+    }
+  ]
+}

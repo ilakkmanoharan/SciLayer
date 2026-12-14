@@ -1,0 +1,52 @@
+{
+  "slug": "beal-mod16-fourth-power-reduction",
+  "title": "A Lean-Checked Modulo-16 Reduction for the Fourth-Power Branch of Beal’s Conjecture",
+  "abstract": "A Lean-checked reduction of the primitive sum-to-fourth-power Beal branch specifies residues modulo 16 for three parity cases, including the cubic exception. The three resulting exclusions are explicit hypotheses.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-14",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "orcid": "0009-0008-8073-5416"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-mod16-fourth-power-reduction",
+  "manuscriptFile": "manuscript.md",
+  "keywords": [
+    "Beal conjecture",
+    "fourth powers",
+    "congruences modulo 16",
+    "Diophantine equations",
+    "Lean 4"
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-14",
+      "summary": "First preprint with exact statements, proofs, pinned sources and verification scope.",
+      "commit": "76420f5a6dc5e08a58dba02308abbcc06f04b12b"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/beal-mod16-fourth-power-reduction/beal-mod16-fourth-power-reduction.pdf"
+    },
+    {
+      "label": "Left to Solve PR #291799",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+    },
+    {
+      "label": "Earlier Beal residue certificates",
+      "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+    }
+  ]
+}

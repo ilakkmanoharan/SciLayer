@@ -1,0 +1,52 @@
+{
+  "slug": "syracuse-inverse-word-source-injection",
+  "title": "A Shorter Lean Proof of Syracuse Inverse-Word Source Injection",
+  "abstract": "An affine recurrence turns admissible odd-to-odd Syracuse words into distinct integer predecessors with unchanged rational weight. The exact Lean proof is 31.4 percent shorter under Left to Solve's measure. The required existence of sufficiently large families remains a separate registered problem.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-14",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "orcid": "0009-0008-8073-5416"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/syracuse-inverse-word-source-injection",
+  "manuscriptFile": "manuscript.md",
+  "keywords": [
+    "Syracuse map",
+    "Collatz conjecture",
+    "inverse words",
+    "affine recurrence",
+    "Lean 4"
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-14",
+      "summary": "First preprint with exact statements, proofs, pinned sources and verification scope.",
+      "commit": "76420f5a6dc5e08a58dba02308abbcc06f04b12b"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/syracuse-inverse-word-source-injection/syracuse-inverse-word-source-injection.pdf"
+    },
+    {
+      "label": "Left to Solve PR #291789",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/291789"
+    },
+    {
+      "label": "Earlier exact proof and attribution",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+    }
+  ]
+}
