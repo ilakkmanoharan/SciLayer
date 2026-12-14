@@ -1,0 +1,52 @@
+{
+  "slug": "oeis-a374464-squarefree-members",
+  "title": "The Squarefree Members of OEIS A374464",
+  "abstract": "The squarefree members of OEIS A374464 are exactly 1, 2, 3 and 6. A conditional finiteness reduction records the remaining prime-divisor bound and the role of Bang-Zsigmondy.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-14",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "orcid": "0009-0008-8073-5416"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/oeis-a374464-squarefree-members",
+  "manuscriptFile": "manuscript.md",
+  "keywords": [
+    "OEIS A374464",
+    "squarefree integers",
+    "divisor sums",
+    "prime successors",
+    "Lean 4"
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-14",
+      "summary": "First preprint with exact statements, proofs, pinned sources and verification scope.",
+      "commit": "1756155f23a6a2c48a91370c7e73b38a16990d2c"
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/oeis-a374464-squarefree-members/oeis-a374464-squarefree-members.pdf"
+    },
+    {
+      "label": "Left to Solve PR #188764",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/188764"
+    },
+    {
+      "label": "OEIS A374464",
+      "href": "https://oeis.org/A374464"
+    }
+  ]
+}
