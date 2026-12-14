@@ -1,0 +1,123 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Npos}{\mathbb{Z}_{>0}}
+\newcommand{\Z}{\mathbb{Z}}
+\title{Adic Geometry and Least-Representative Growth in Collatz Survivor Trees}
+\author{Ilakkuvaselvi Manoharan\\Independent Researcher, Naperville, Illinois, USA\\\href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 14, 2026}
+\hypersetup{pdftitle={Adic Geometry and Least-Representative Growth in Collatz Survivor Trees},pdfauthor={Ilakkuvaselvi Manoharan}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a residue-affine map with unit branch multipliers modulo its modulus, a finite itinerary is realized by a unique residue class. We generalize a binary repeated-factor criterion: imposing a single divisibility condition on two formal affine states recovers the exact seed class through the endpoint of the later factor. Along an infinite itinerary, finite no-descent and target-avoidance tests give nested sets of positive starts whose minima stabilize exactly when an ordinary positive start passes every test. Recentring an orbit at its minimum makes universal cycle entry equivalent to exclusion of all such surviving starts. The eventual periodicity of the itinerary separates competing cycles from divergent orbits. The general exclusion questions remain open.
+\end{abstract}
+
+\section{Residue coding}
+Fix $m\geq2$ and, for each $r\in\{0,\ldots,m-1\}$, integers $a_r,b_r$ with $a_r>0$, $m\mid a_r r+b_r$, and $\gcd(a_r,m)=1$. Define $T(n)=(a_r n+b_r)/m$ for $n\equiv r\pmod m$. Assume $T$ maps $\Npos$ to itself. For a word $w=(r_0,\ldots,r_{k-1})$, say $n$ realizes $w$ if $T^i(n)\equiv r_i\pmod m$ for every $0\leq i<k$. The shortcut parity-vector correspondence is classical \cite{terras,bernstein}. Matthews and Watts \cite{matthews} study this general type of residue-class map. The 59-map catalogue \cite{catalogue} already states the unique-lift argument for these coprime branches. We include it to specify the hypotheses for the repeated-factor and survivor results below.
+
+\begin{proposition}[Unique residue lift]\label{prop:residues}
+For each $w$ of length $k$, the integer realizers form a single residue class $c_w+m^k\Z$. Choose $0\leq c_w<m^k$. For every realizer,
+\[
+m^k T^k(n)=A_w n+B_w,
+\qquad A_w=\prod_{i<k}a_{r_i}.
+\]
+For a further label $r$, the representative $c_{wr}$ is $c_w+m^k t$ for the unique $0\leq t<m$ satisfying
+\begin{equation}\label{eq:lift}
+A_w t\equiv r-T^k(c_w)\pmod m.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Start with the empty word, where $A=1$, $B=0$, and $c=0$. At each extension $wr$, substitution gives $A_{wr}=a_r A_w$ and $B_{wr}=a_r B_w+b_r m^k$. If the realizers of $w$ are $c_w+m^k\Z$, their states at time $k$ are $T^k(c_w)+A_w t$ for $t\in\Z$. The product $A_w$ is a unit modulo $m$, so specifying the residue $r$ selects exactly one $t$ modulo $m$. This proves the formulas by induction.
+\end{proof}
+
+For the shortcut Collatz map the pairs $(a_r,b_r)$ are $(1,0)$ and $(3,1)$ with $m=2$. For the ternary map $G$ they are $(1,0),(4,8),(4,1)$ with $m=3$. In the latter case take the designated cycle $4,8,11,15,5,7,12$ in that order \cite{ternary}. In both examples Proposition~\ref{prop:residues} gives a bijection between length-$k$ itineraries and classes modulo $m^k$. In other residue-affine systems, a nonunit $A_w$ can change the outcome of \eqref{eq:lift}. If $d=\gcd(A_w,m)$, the congruence has no solution unless $d\mid r-T^k(c_w)$, and it has $d$ solutions modulo $m$ if that divisibility holds. This last assertion describes extension of one previously established realizing class modulo $m^k$. The unique-coding conclusions below use the coprime case.
+
+For an infinite word $\omega$ let $w_k$ be its prefix of length $k$. The compatible classes $c_{w_k}\bmod m^k$ define a point of the inverse limit $\Z_m=\varprojlim\Z/m^k\Z$. If two integers have the same full word, their difference is divisible by every $m^k$, so the integers are equal. This is the injectivity used to detect periods below.
+
+\section{Recovering a prefix class from repeated factors}
+For a prescribed word, let $A_t,B_t$ be the coefficients of its first $t$ labels and put $X_t(n)=(A_tn+B_t)/m^t$ for any integer $n$. The values $X_t(n)$ are rational in general and agree with the actual states of realizers. The next result extends the binary identity in \cite{repeat} to arbitrary $m$ under the unit condition.
+
+\begin{proposition}[Exact repeated-factor test]\label{prop:repeated}
+Suppose identical factors of length $\ell\geq1$ begin at positions $i<j$ in a word of length $k=j+\ell$. Write $c=c_w$ for the representative of the whole word. For every $n\in\Z$,
+\[
+X_j(n)-X_i(n)\in m^\ell\Z\quad\Longleftrightarrow\quad n\equiv c\pmod{m^{j+\ell}}.
+\]
+\end{proposition}
+\begin{proof}
+The two states $T^i(c),T^j(c)$ realize the same length-$\ell$ factor, so Proposition~\ref{prop:residues} makes their difference divisible by $m^\ell$. For an arbitrary integer $n$, clearing $m^j$ in the displayed condition is equivalent to divisibility of
+\[
+(A_j-m^{j-i}A_i)n+B_j-m^{j-i}B_i
+\]
+by $m^{j+\ell}$. This expression already vanishes modulo $m^{j+\ell}$ at $n=c$. The coefficient of $n$ is a unit modulo $m$, since it is congruent to $A_j$, and hence a unit modulo $m^{j+\ell}$. Subtraction and cancellation give the asserted equivalence.
+\end{proof}
+
+The test also gives cofinal access to the classes of any infinite word. Every position after all first occurrences of its symbols repeats some earlier label. Apply Proposition~\ref{prop:repeated} with $\ell=1$ at each such position. This recovers the full inverse-limit seed from length-one repeats, leaving its status as an ordinary positive integer open.
+
+For example, the ternary word $(1,1)$ gives $X_1(n)-X_0(n)=(n+8)/3$. The condition that this gap belongs to $3\Z$ is $n\equiv1\pmod9$. Directly, the two residue-$1$ inputs follow from $G(1)=4\equiv1\pmod3$, and Proposition~\ref{prop:residues} guarantees uniqueness of the class.
+
+\section{Least representatives and survivor paths}
+\begin{theorem}[Stabilization]\label{thm:stabilize}
+Let $S_0\supseteq S_1\supseteq\cdots$ be subsets of $\Npos$. Put $s_k=\min S_k$ when $S_k\ne\varnothing$ and $s_k=+\infty$ otherwise. The sequence $s_k$ is nondecreasing. It is bounded by a finite number exactly when $\bigcap_k S_k$ is nonempty. In that case it is eventually constant and its stable value is $\min\bigcap_k S_k$.
+\end{theorem}
+\begin{proof}
+Inclusion implies monotonicity. If $x$ belongs to the intersection, all minima are at most $x$. Conversely a bounded nondecreasing sequence of positive integers attains its largest value $s$. For all later indices, $s$ is the minimum and therefore belongs to the set. Nesting puts it in all earlier sets. Every common element is at least $s$ since it belongs to a set having minimum $s$.
+\end{proof}
+
+Let $C\subseteq\Npos$ be the states of a designated cycle. For an infinite word $\omega$ define
+\begin{align*}
+S_k(\omega)=\{n\in\Npos:\;&n\text{ realizes }w_k,\\
+&T^j(n)\geq n\text{ and }T^j(n)\notin C\text{ for }0\leq j\leq k\}.
+\end{align*}
+Call $\omega$ a survivor path when each $S_k(\omega)$ is nonempty. The tests refer to the same seed throughout. For each prefix $w_j$ the finite no-descent test imposes $(A_{w_j}-m^j)n+B_{w_j}\geq0$ on the realizing class of $w_k$. The target-avoidance test removes the solutions to $A_{w_j}n+B_{w_j}=m^j c$ for $c\in C$. Because $A_{w_j}>0$, each such equality removes at most one integer. Theorem~\ref{thm:stabilize} applies even when these removals leave gaps in the realizing class.
+
+\begin{theorem}[Exact equivalence]\label{thm:survive}
+Every positive orbit enters $C$ if and only if the minima $\min S_k(\omega)$ tend to $+\infty$ along every survivor path.
+\end{theorem}
+\begin{proof}
+If an infinite survivor path has bounded minima, Theorem~\ref{thm:stabilize} gives a positive start in every $S_k$. That orbit avoids $C$. Conversely, suppose a positive orbit avoids $C$. The set of its forward values has a minimum $n$, attained at a finite time. The tail starting at $n$ avoids $C$ and stays at or above $n$. Its itinerary therefore has $n\in S_k$ at every depth. Unbounded monotone sequences of minima tend to $+\infty$.
+\end{proof}
+
+Equivalently, for each survivor path and each positive cap $M$, there must be a finite depth $k$ such that $S_k(\omega)\cap[1,M]=\varnothing$. For a fixed path this is an exact characterization. The assertion over all paths contains the substance of the cycle-entry problem. Lagarias already uses minimal forward states in the classical setting \cite[p.~16]{lagarias}. The earlier binary treatments \cite{aperiodic,repeat} give concrete congruence and collision tests for finite portions of this criterion.
+
+\section{Periodic and aperiodic cases}
+\begin{corollary}\label{cor:periods}
+For the coprime systems above, survivor paths with bounded minima and eventually periodic words exist exactly when there is a positive cycle avoiding $C$. Survivor paths with bounded minima and words that are not eventually periodic exist exactly when there is a positive orbit tending to infinity.
+\end{corollary}
+\begin{proof}
+Start at the common positive seed given by stabilization. If the word is periodic after position $i$ with period $p>0$, then the states $T^i(n)$ and $T^{i+p}(n)$ have the same full word. Injectivity of the integer coding gives equality of these states. Its resulting cycle avoids $C$. Conversely, the minimum of a positive cycle disjoint from $C$ realizes a periodic survivor path with bounded minima.
+
+If the word is not eventually periodic, no two orbit states are equal, since equality would force the subsequent itinerary to repeat. An infinite sequence of distinct positive integers eventually exceeds each cap, so this orbit tends to infinity. Conversely, an orbit tending to infinity avoids $C$ and has a least state. Its tail at the least state is a survivor. The eventual periodic case would make that tail repeat a state, contradicting divergence.
+\end{proof}
+
+When a length-$p$ block $w$ is repeated by a periodic state $x$, the affine formula gives $(m^p-A_w)x=B_w$. Under the coprime hypotheses $A_w$ is a unit modulo $m$, so this denominator is nonzero for $p>0$. Conversely, if $B_w/(m^p-A_w)$ is a positive integer in the known realizing class for $w$, the affine formula returns it to itself after $p$ steps. This gives an exact check of a specified period and residue word. Exclusion across all periodic words remains a separate assertion from exclusion of divergent orbits.
+
+\section{Formal evidence and provenance}
+The shared research discussion \cite{roadmap} proposes the generic residue lift, stabilization argument and survivor exclusion framework. The theorems in this manuscript are paper proofs. The precise extensions here are the repeated-factor converse for all unit-multiplier systems and the survivor formulation for a designated cycle of such a system. The binary starting point appears in Left to Solve \#251173 and LemmaPilot \#15 \cite{repeat}. The earlier repeating-block identity and divisibility results appear in Left to Solve \#251049 and LemmaPilot \#9 \cite{periodic}.
+
+Earlier Lean 4.33.1 Codespaces checks give finite collision and residue results for binary words. The collision and repeated-factor declarations report the axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The periodic-block identity and divisibility declarations report \texttt{propext} and \texttt{Quot.sound}. The published companion sources identify the exact statements and axiom reports \cite{aperiodic,repeat,periodic}.
+
+The earlier analytic paper's survivor-exhaustion equivalence concerns the ordinary Collatz map \cite{analytic}. Its exact Left to Solve reduction \#291754 \cite{exact} concerns common descent horizons in the two registered residue families for eligible unbounded orbits avoiding positive-time multiples of three. Recorded Lean 4.33.1 focused replay and official lint passed at the pinned commit cited in \cite{exact}. The declarations \texttt{H1}, \texttt{H2}, and \texttt{main} reported \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The two finite-horizon hypotheses remain open.
+
+\paragraph{AI disclosure.} OpenAI models assisted with the shared research discussion. OpenAI Codex assisted with drafting, literature checks, and proof exposition for this manuscript.
+
+\begin{thebibliography}{99}
+\bibitem{terras} R. Terras, A stopping time problem on the positive integers, \emph{Acta Arith.} \textbf{30} (1976), 241--252. \href{https://doi.org/10.4064/aa-30-3-241-252}{doi:10.4064/aa-30-3-241-252}.
+\bibitem{bernstein} D. J. Bernstein and J. C. Lagarias, The $3x+1$ conjugacy map, \emph{Canad. J. Math.} \textbf{48} (1996), 1154--1169. \href{https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/3x-1-conjugacy-map/6975BB4A8C46CF6842217043AAF9EC13}{Publisher record}.
+\bibitem{matthews} K. R. Matthews and A. M. Watts, A generalization of Hasse's generalization of the Syracuse algorithm, \emph{Acta Arith.} \textbf{43} (1984), 167--175. \href{https://doi.org/10.4064/aa-43-2-167-175}{doi:10.4064/aa-43-2-167-175}.
+\bibitem{lagarias} J. C. Lagarias, The $3x+1$ problem and its generalizations, \emph{Amer. Math. Monthly} \textbf{92} (1985), 3--23. \href{https://doi.org/10.2307/2322189}{doi:10.2307/2322189}.
+\bibitem{catalogue} Ilakkuvaselvi Manoharan, \emph{Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures}, SciLayer preprint (2026). \href{https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures}{Article and formal evidence}.
+\bibitem{ternary} Ilakkuvaselvi Manoharan, \emph{Collatz Curvature and the Ternary Seven-Cycle Conjecture}, SciLayer preprint (2026). \href{https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle}{Article and exact cycle}.
+\bibitem{aperiodic} I. Manoharan, \emph{Exact finite exclusions for aperiodic Collatz parity strings}, research note (2026). \href{https://github.com/lefttosolve2/open-math-agents/pull/251056}{Left to Solve \#251056}.
+\bibitem{repeat} I. Manoharan, \emph{Recovering Collatz prefix residues from repeated parity factors}, research note (2026). \href{https://sci-layer.vercel.app/articles/collatz-parity-factor-residues}{SciLayer preprint}. \href{https://github.com/lefttosolve2/open-math-agents/pull/251173}{Left to Solve \#251173}. \href{https://github.com/ilakkmanoharan/LemmaPilot/pull/15}{LemmaPilot \#15}.
+\bibitem{periodic} I. Manoharan, \emph{Exact residue constraints for repeating Collatz parity blocks}, research note (2026). \href{https://github.com/lefttosolve2/open-math-agents/pull/251049}{Left to Solve \#251049}. \href{https://github.com/ilakkmanoharan/LemmaPilot/pull/9}{LemmaPilot \#9}.
+\bibitem{analytic} I. Manoharan, \emph{Analytic Collatz Reductions and Finite Descent Certificates}, SciLayer preprint (2026). \href{https://sci-layer.vercel.app/articles/analytic-collatz-reductions}{Preprint}. \href{https://doi.org/10.5281/zenodo.25169667}{Zenodo version 1}.
+\bibitem{exact} I. Manoharan, \emph{Exact reduction to finite descent horizons}, checker submission (2026). \href{https://github.com/lefttosolve2/open-math-agents/pull/291754}{Left to Solve \#291754}.
+\bibitem{roadmap} I. Manoharan and ChatGPT, \emph{Explain tensor geometry}, shared research discussion (2026). \href{https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e}{Conversation record}.
+\end{thebibliography}
+\end{document}

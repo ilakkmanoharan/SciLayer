@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.94in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage[colorlinks=true,allcolors=blue,pdfauthor={Ilakkuvaselvi Manoharan},pdftitle={Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\title{Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems}
+\author{Ilakkuvaselvi Manoharan\\[3pt]
+\small Independent Researcher, Naperville, Illinois, USA\\
+\small \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 14, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study positive-integer maps with an affine rule on each residue class. The homogeneous-coordinate representation records the exact denominator, slope and signed offset of every realized word. These coefficients give a necessary and sufficient test for descent on a bounded or unbounded set of admissible seeds, including the zero-slope-margin case. A separate eventual-descent theorem reduces universal target entry to positive-integer induction. The framework applies to the classical shortcut Collatz map and to the residue-affine rules of the author's fifty-nine-map catalogue. The trajectory assumptions required for universal entry remain open where the underlying conjectures are unresolved.
+\end{abstract}
+
+\section{Setting and prior work}
+Let $m\ge2$. On positive integers with $n=mq+r$, $0\le r<m$, write $T(n)=a_rq+b_r$ for integers $a_r,b_r$. Assume the resulting map takes positive integers to positive integers. Let $C$ be any target set of positive integers. Forward invariance of $C$ gives the usual interpretation of cycle entry, but the hitting statements below apply to any target. The shortcut Collatz map uses $(m,a_0,b_0,a_1,b_1)=(2,1,0,3,2)$. The affine word representation specializes to classical parity-vector and stopping-time formulas in Terras and Lagarias \cite{terras,lagarias}. More general congruence-dependent dynamics were studied by Matthews and Watts \cite{matthews}. We use these standard ideas to state what a certificate for a map in the catalogue must establish \cite{catalogue}.
+
+\section{Branch matrices and composition}
+Put $c_r=mb_r-a_rr$. For a realized branch the column $X_n=(n,1)^{\mathsf T}$ satisfies
+\[
+X_{T(n)}=M_rX_n,\qquad M_r=\begin{pmatrix}a_r/m&c_r/m\\0&1\end{pmatrix}.
+\]
+Fix a chronological residue word $w=(r_0,\dots,r_{k-1})$ and consider only seeds following all its steps. The product $M_{r_{k-1}}\cdots M_{r_0}$ has first row $(A_w/D_w,B_w/D_w)$ with initial triple $(1,0,1)$. Appending branch $r$ gives
+\[
+(A_{wr},B_{wr},D_{wr})=(a_rA_w,a_rB_w+c_rD_w,mD_w).
+\]
+Indeed, substituting $D_wy=A_wn+B_w$ into $mT(y)=a_ry+c_r$ gives the new identity. This proves $D_w=m^k$ and $D_wT^k(n)=A_wn+B_w$ by induction. A product gives a rational extension on all inputs, while equality to an actual orbit requires every prescribed residue. Tensor powers respect the products, by multilinearity, and yield the corresponding actions on homogeneous polynomial features. This algebra establishes the representation for any specified rule of the given form, independent of its convergence behavior.
+
+\section{Exact endpoint tests}
+Let $S$ be a nonempty subset of the positive seeds realizing $w$. Set $s=\min S$ and $\Delta=D_w-A_w$.
+\begin{theorem}[Signed affine descent]
+For each $n\in S$, the endpoint descends precisely when $B_w<\Delta n$. Hence descent holds on all of $S$ precisely in one of the following cases.
+\begin{enumerate}
+\item $\Delta>0$ and $B_w<\Delta s$.
+\item $\Delta=0$ and $B_w<0$.
+\item $\Delta<0$, $S$ is bounded, and $B_w<\Delta\max S$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Multiply $T^k(n)<n$ by the positive denominator and rearrange. For a nonnegative margin the right-hand side is minimized at $s$, including the constant case. A negative margin reverses the order. If $S$ is bounded then its maximum is attained. If $S$ is unbounded then $\Delta n$ is unbounded below, which precludes the strict inequality for all seeds.
+\end{proof}
+The set $S$ can be a whole congruence cylinder or an intersection with earlier constraints. The proof uses signed offsets and allows nonunit coefficients. Computation of admissibility is a separate step. At a fixed level, pruning a cylinder by this theorem is sound for a first-descent search. To continue a search at greater depth, discarded starts must be kept logically separate from the surviving sets.
+
+For shortcut Collatz with $e$ odd steps, $A_w=3^e$. For the ternary seven-cycle rule, $A_w=4^e$ if $e$ denotes its expanding branches. For $k>0$ the respective conditions $A_w<D_w$ become $e/k<\log 2/\log 3$ and $e/k<\log 3/\log 4$. They control the slope. The signed offset decides the endpoint at a particular seed.
+
+\section{From certificates to target entry}
+\begin{proposition}[Eventual descent]
+Universal entry into $C$ is equivalent to the following premise. For every $n>0$ outside $C$ there is $k>0$ with $T^k(n)\in C$ or $T^k(n)<n$.
+\end{proposition}
+\begin{proof}
+Universal entry gives a hit at positive time for $n\notin C$. For the converse choose the least positive seed that never hits $C$, if one exists. Its orbit cannot hit $C$. An iterate below it remains positive and cannot hit $C$ either, contrary to minimality.
+\end{proof}
+The same sufficiency proof applies to a natural-valued energy $V$ by minimizing $V$ among counterexample seeds. A per-seed block length may vary without affecting this argument. To establish the premise by certificates one must cover each seed outside the target, allowing exact auxiliary branch conditions. Purely multiplying average slopes gives no covering theorem. The open task for each map is proving the required covering or finding a counterexample to entry.
+
+\section*{Research record and disclosure}
+This paper develops the affine and descent portions of the author's tensor-geometry roadmap. The source discussion and related formal work are linked below. Open research directions include the exclusion of infinite non-descending paths, compensation after long expanding runs, and universal entry for the unresolved catalogue maps. OpenAI ChatGPT and Codex, GPT-6 family, assisted with mathematical drafting, editing and formalization work.\par
+\href{https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e}{Research roadmap}\quad
+\href{https://github.com/lefttosolve2/open-math-agents/pull/289230}{Related affine stopping-time work}\quad
+\href{https://github.com/lefttosolve2/open-math-agents/pull/291754}{Related exhaustion reduction}
+
+\begin{thebibliography}{9}
+\bibitem{terras} R. Terras, \emph{A stopping time problem on the positive integers}, Acta Arithmetica 30 (1976), 241--252. \href{https://doi.org/10.4064/aa-30-3-241-252}{DOI}.
+\bibitem{lagarias} J. C. Lagarias, \emph{The $3x+1$ Problem: An Overview}, arXiv:2111.02635. \href{https://arxiv.org/abs/2111.02635}{Preprint}.
+\bibitem{matthews} K. R. Matthews and A. M. Watts, \emph{A generalization of Hasse's generalization of the Syracuse algorithm}, Acta Arithmetica 43 (1984), 167--175. \href{https://doi.org/10.4064/aa-43-2-167-175}{DOI}.
+\bibitem{catalogue} I. Manoharan, \emph{Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures}, SciLayer (2026). \href{https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures}{Preprint}.
+\end{thebibliography}
+\end{document}

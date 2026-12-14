@@ -1,0 +1,103 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A Formal Certificate Architecture for Residue-Affine Descent},pdfauthor={Ilakkuvaselvi Manoharan}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Npos}{\mathbb N_{>0}}
+\title{A Formal Certificate Architecture for Residue-Affine Descent}
+\author{Ilakkuvaselvi Manoharan\\
+\small Independent Researcher, Naperville, Illinois, USA\\
+\small \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 14, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This design specifies independently checkable finite certificates for exact arithmetic descent in residue-affine dynamics. A certificate covers a stated set of positive seeds by congruence regions and assigns each region a finite itinerary that gives strict descent or target entry. Two paper proofs establish the soundness of the leaf checks and the sufficiency of checked coverage for universal entry. A worked example verifies a complete residue class of the ternary map. The Lean module layout and replay protocol are proposals from the LemmaPilot roadmap. The shared source contains no implementation or kernel check for this proposed certificate checker.
+\end{abstract}
+
+\section{Exact certificate data}
+
+Let $m\ge2$ and let $T$ be a positive-integer self-map with $T(mq+r)=a_rq+b_r$ for $0\le r<m$. Write $c_r=mb_r-ra_r$. A finite itinerary word $w=(r_0,\ldots,r_{k-1})$ specifies the residues of the first $k$ inputs to $T$. The published atlas gives the residue-word calculation for this representation \cite{atlas}. Define exact integer values by
+\[
+(A_0,B_0,D_0)=(1,0,1),\qquad
+(A_{j+1},B_{j+1},D_{j+1})
+=(a_{r_j}A_j,a_{r_j}B_j+c_{r_j}D_j,mD_j).
+\]
+For a positive modulus $q$, representative $t\in\mathbb Z$, and lower bound $s\in\Npos$, let
+\[
+R(q,t,s)=\{n\in\Npos:n\equiv t\pmod q,\ n\ge s\}.
+\]
+An affine descent leaf supplies $(q,t,s,w)$ with $k=|w|\ge1$. Check $0\le r_j<m$ and the two divisibility conditions
+\begin{equation}\label{eq:branch}
+mD_j\mid (A_jt+B_j-D_jr_j),\qquad mD_j\mid A_jq
+\qquad(0\le j<k).
+\end{equation}
+The first checks the chosen representative algebraically. The second certifies that it remains valid throughout the progression. Use signed integers for the additive corrections, even for maps whose domain and all branch outputs are positive.
+
+\begin{theorem}[Descent leaf soundness]\label{thm:leaf}
+Suppose~\eqref{eq:branch} holds, $\Delta=D_k-A_k>0$, and $B_k<\Delta s$. Then every $n\in R(q,t,s)$ realizes $w$ and satisfies $T^k(n)<n$.
+\end{theorem}
+
+\begin{proof}
+Write $n=t+uq$ for some $u\in\mathbb Z$. Conditions~\eqref{eq:branch} imply $A_jn+B_j\equiv D_jr_j\pmod {mD_j}$. If $T^j(n)=(A_jn+B_j)/D_j$, this congruence forces residue $r_j$ and makes the scheduled branch the actual branch. Induction proves the iterate formula through $j=k$, starting at $j=0$. Therefore
+\[
+D_k\bigl(n-T^k(n)\bigr)=\Delta n-B_k\ge\Delta s-B_k>0.
+\]
+Because $D_k>0$, this proves descent.
+\end{proof}
+
+A target-entry leaf can supply a finite trace from a single seed, with each step recomputed from its residue and the final state checked against the target. More generally, a leaf may cite a previously proved theorem that gives target entry for every seed in its stated region. The theorem must concern the same map, target and input set. For a proposed leaf based on a cyclic target, closure and least period are finite checks on the listed positive states. Global entry needs additional obligations below.
+
+\section{Combining finite covers and descent}
+
+To subdivide $R(q,t,s)$ by a positive integer $h$, list the $h$ regions $R(hq,t+iq,s)$ for $0\le i<h$. Every $n\in R(q,t,s)$ has $n=t+uq$ with $u\in\mathbb Z$, and the remainder of $u$ modulo $h$ selects exactly one child. Bounds can likewise split a region into a tail and a bounded interval of positive seeds, with bounded leaves checked by exhaustive enumeration. A finite tree can certify a stated region by checking both child coverage at internal nodes and the corresponding claims at each leaf. A purported split fails the cover check if a branch is missing.
+
+\begin{theorem}[Coverage implies entry]\label{thm:global}
+Let $C\subseteq\Npos$. Suppose every $n\in\Npos\setminus C$ belongs to a checked region with a strict descent witness or a target-entry witness. Then for every $n\in\Npos$ there exists $k\ge0$ with $T^k(n)\in C$.
+\end{theorem}
+
+\begin{proof}
+If some positive seed never enters $C$, choose the smallest such seed $n$. It is outside $C$, so a covering region supplies a witness. Target entry contradicts its choice immediately. Otherwise a positive iterate $n'<n$ lies on its orbit. If $n'$ enters $C$ then $n$ does as well by concatenating iterates. Thus $n'$ is a smaller counterexample, which is impossible.
+\end{proof}
+
+A finite collection of checked regions can certify descent throughout their union while leaving uncovered seeds open. A computational report may record tested points, with the quantifier determined by the statement certified by the coverage check. The roadmap also proposes searching using parallel computation. Such a search can emit candidate words, bounds, and residue splits. A verifier can recompute the exact arithmetic in Theorem~\ref{thm:leaf} and validate coverage without reproducing the search or its selection criteria.
+
+\section{An example covering one ternary residue class}
+
+Let $G(3q)=q$, $G(3q+1)=4q+4$, and $G(3q+2)=4q+3$ \cite{ternary}. For $w=(1,1,1,0)$ the relevant data are
+\[
+\begin{array}{c|rrr|r}
+j&A_j&B_j&D_j&r_j\\ \hline
+0&1&0&1&1\\
+1&4&8&3&1\\
+2&16&56&9&1\\
+3&64&296&27&0\\ \hline
+4&64&296&81&\text{--}
+\end{array}
+\]
+Take $q=81$, $t=s=46$. The moduli $mD_j$ divide 81 for $0\le j<4$, so each $A_jq$ is a multiple of $mD_j$. The representative gives the exact trace $46\to64\to88\to120\to40$, whose first four residues are $1,1,1,0$. The descent margin is 17, and $296<17\cdot46$. Theorem~\ref{thm:leaf} therefore proves that every positive $n\equiv46\pmod{81}$ descends in four steps. Those positive seeds all satisfy $n\ge46$, so the leaf certifies the whole stated congruence class. This is a worked paper certificate. Existing Lean evidence for the designated ternary cycle verifies a different finite statement \cite{lean-ternary}.
+
+\section{Proposed Lean checks and evidence record}
+
+Lean 4 gives a common implementation language and kernel for this plan \cite{lean}. The proposed module layout in the roadmap places affine and tensor identities in \texttt{TensorGeometry}, residue refinement and stabilization in \texttt{ArithmeticGeometry}, certificate soundness in \texttt{Descent}, exact map instances in \texttt{Conjectures}, and checkers and axiom reports in \texttt{Verification} \cite{roadmap}. A natural first milestone is the checked implication underlying Theorem~\ref{thm:global}. A second milestone is the signed integer inequality in Theorem~\ref{thm:leaf}, followed by independent proofs of itinerary, partition, and coverage correctness. The illustrative inequality $64n+296<81n$ for $n\ge18$ is a suitable regression case. Checking that inequality alone supplies only the numerical step of a ternary itinerary certificate.
+
+For each completed declaration, the reproducibility record should state the qualified Lean name, the exact theorem type, source revision, Lean release, Mathlib commit when used, build command and replay output. A pinned GitHub Codespace running \texttt{lake build} provides the initial project replay. Add the declaration's \texttt{\#print axioms} output and check for placeholder or unexpected computation dependencies. Lean's validation guidance describes the difference between kernel reduction and native-code evaluation and the additional dependencies the latter can introduce \cite{lean-validation,lean-axioms}. For a registered submission, run the verifier against the actual registry pin and check that the declaration matches the registered theorem type. Project compilation, registry acceptance, publication, and venue audit can occur independently and should each have their own evidence.
+
+The shared source lists candidate theorem signatures and research targets, with no Lean or repository audit performed for them. In particular it supplies no compiled certificate checker and no machine-checked coverage of all positive seeds. The well-founded descent and coverage arguments here are paper proofs. The construction of a complete cover for classical Collatz and the atlas maps remains open.
+
+\paragraph{AI disclosure.} OpenAI Codex assisted with drafting, statement formulation, and reference checking. The worked certificate is presented using exact integer arithmetic.
+
+\begin{thebibliography}{9}
+\bibitem{lean} L. de Moura and S. Ullrich, The Lean 4 Theorem Prover and Programming Language, \emph{CADE 28} (2021). \href{https://doi.org/10.1007/978-3-030-79876-5_37}{doi:10.1007/978-3-030-79876-5\_37}.
+\bibitem{lean-validation} Lean Language Reference, Validating a Lean Proof. \href{https://lean-lang.org/doc/reference/latest/ValidatingProofs/}{Reference}.
+\bibitem{lean-axioms} Lean Language Reference, Axioms. \href{https://lean-lang.org/doc/reference/latest/Axioms/}{Reference}.
+\bibitem{atlas} I. Manoharan, Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures, SciLayer (2026). \href{https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures}{Preprint}.
+\bibitem{ternary} I. Manoharan, Collatz Curvature and the Ternary Seven-Cycle Conjecture, SciLayer (2026). \href{https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle}{Preprint}.
+\bibitem{lean-ternary} I. Manoharan, A Lean Formalization of the Ternary Seven-Cycle's Least Period, SciLayer (2026). \href{https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period}{Preprint}.
+\bibitem{roadmap} LemmaPilot tensor geometry and arithmetic dynamics roadmap, shared research conversation (2026). \href{https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e}{Source conversation}.
+\end{thebibliography}
+\end{document}

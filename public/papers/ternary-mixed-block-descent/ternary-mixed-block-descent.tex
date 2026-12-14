@@ -1,0 +1,225 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\title{Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map}
+\author{Ilakkuvaselvi Manoharan\\
+  Independent Researcher, Naperville, Illinois, USA\\
+  \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 14, 2026}
+\hypersetup{pdftitle={Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map},pdfauthor={Ilakkuvaselvi Manoharan}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the ternary seven-cycle map, we classify positive starting values whose
+first contracting step follows exactly three expanding steps. There are eight
+admissible classes modulo 81. Every such block decreases its starting value
+except the block from 4 to 5 on the known seven-cycle. Thus 5 is the sharp
+integer lower bound for unconditional descent among seeds admitting this
+itinerary. Shorter blocks ending at their first contraction always descend,
+and blocks with four or more expansions before that contraction always
+increase. The recurrence of descending blocks along arbitrary orbits remains
+open.
+\end{abstract}
+
+\section{The map and its expansion blocks}
+
+For a positive integer \(n\), the ternary seven-cycle map is
+\[
+T(n)=
+\begin{cases}
+ n/3,&n\equiv 0\pmod 3,\\
+ (4n+8)/3,&n\equiv 1\pmod 3,\\
+ (4n+1)/3,&n\equiv 2\pmod 3.
+\end{cases}
+\]
+The designated cycle is
+\(4\to 8\to 11\to 15\to 5\to 7\to 12\to 4\).
+The original article posed the universal-entry conjecture
+\cite{curvature}. A companion article verifies the cycle's least period
+\cite{leastperiod}. Here a label is the residue of the state immediately
+before the step. Write \(D\) for label 0 and \(E\) for either label 1 or
+label 2. A word \(E^jD\) describes \(j\) consecutive expanding steps and
+then the first contracting step.
+
+For a fixed expansion word, write \(a_i=8\) for label 1 and \(a_i=1\)
+for label 2. Set
+\[
+B_0=0,\qquad
+B_j=\sum_{i=0}^{j-1}4^{j-1-i}3^i a_i\quad(j\ge 1).
+\]
+Then \(B_{i+1}=4B_i+3^i a_i\). On the specified branches, iteration gives
+\[
+3^i T^i(n)=4^i n+B_i \quad (0\le i\le j),\qquad
+T^{j+1}(n)=\frac{4^j n+B_j}{3^{j+1}}.
+\]
+
+\begin{theorem}
+A fixed labeled word of the form \(E^jD\) is realized by a positive
+integer \(n\) exactly when
+\[
+4^j n+B_j\equiv 0\pmod{3^{j+1}}.
+\]
+Each fixed word therefore has a unique admissible residue class modulo
+\(3^{j+1}\), and distinct labeled words of the same length have distinct
+classes.
+\end{theorem}
+
+\begin{proof}
+Necessity follows from the iterate formula and divisibility by 3 at the
+contracting step. Conversely, for \(i\le j\) we have
+\[
+4^j n+B_j\equiv 4^{j-i}(4^i n+B_i)\pmod{3^i}.
+\]
+Since \(4\) is invertible modulo \(3^i\), the quotients
+\(q_i=(4^i n+B_i)/3^i\) are positive integers. The recurrence gives
+\(3q_{i+1}=4q_i+a_i\) for \(i<j\). Reduction modulo 3 yields
+\(q_i\equiv -a_i\pmod3\), which is the prescribed label. The terminal
+congruence also gives \(3\mid q_j\), so the last step is contracting.
+The unique class follows by invertibility of \(4^j\) modulo
+\(3^{j+1}\). A seed cannot realize two different words of the same length
+because \(T\) is deterministic, so the classes are distinct.
+\end{proof}
+
+\section{Sharp descent for three expansions}
+
+For \(j=3\), the offset is \(B_3=16a_0+12a_1+9a_2\). The branch-independent
+bound \(B_3\le 296\) gives
+\[
+T^4(n)\le\frac{64n+296}{81}<n\quad(n\ge18).
+\]
+The exact classes sharpen the cutoff. Since \(64\cdot19=15\cdot81+1\),
+the admissible residue for a word is \(-19B_3\bmod 81\). The table gives
+each least positive representative \(r\) and its endpoint.
+\[
+\begin{array}{crrr}
+\toprule
+\text{Word} & B_3 & r & T^4(r)\\
+\midrule
+1110 & 296 & 46 & 40\\
+1120 & 233 & 28 & 25\\
+1210 & 212 & 22 & 20\\
+1220 & 149 & 4 & 5\\
+2110 & 184 & 68 & 56\\
+2120 & 121 & 50 & 41\\
+2210 & 100 & 44 & 36\\
+2220 & 37 & 26 & 21\\
+\bottomrule
+\end{array}
+\]
+
+\begin{theorem}
+If a positive integer realizes a word \(E^3D\), then its four-step
+endpoint is below its starting value exactly when the seed differs from 4.
+In particular, the bound \(n\ge5\) is sharp.
+\end{theorem}
+
+\begin{proof}
+An admissible seed is \(r+81t\) for some nonnegative integer \(t\), and
+its endpoint is \(T^4(r)+64t\). The difference from seed to endpoint is
+therefore \(r-T^4(r)+17t\). All rows except \(1220\) have positive
+difference at \(t=0\). The \(1220\) row has difference \(-1\) at
+\(t=0\) and a positive difference for every \(t\ge1\).
+\end{proof}
+
+\section{Other block lengths and the remaining problem}
+
+A positive seed with label 0 immediately descends. For one expansion
+there are two realizable classes, represented by \(7,2\) for words
+\(10,20\), whose respective endpoints are \(4,1\). For two expansions
+the corresponding data are
+\[
+\begin{array}{c|rrrr}
+\text{Word}&110&120&210&220\\
+r&10&13&5&8\\
+T^3(r)&8&9&4&5 .
+\end{array}
+\]
+The same congruence theorem gives these rows using
+\((4n+a_0)/9\) and \((16n+4a_0+3a_1)/27\). Lifting the seed by 9 or 27
+lifts the endpoint by 4 or 16, respectively, so the strict inequalities
+persist throughout each class. For every \(j\ge4\), the multiplier
+\(4^j/3^{j+1}\) is already above 1 at \(j=4\) and grows with \(j\).
+The offset \(B_j\) is positive. Every admissible block of this longer
+form therefore increases its seed.
+
+More generally, a length-\(k\) word with \(e\) expanding steps has
+leading multiplier \(4^e/3^k\), so its linear factor is below 1 exactly
+when \(e/k<\log(3)/\log(4)\) for \(k>0\). For an individual positive seed
+the additive term must also be compared with the gap from the linear
+factor to 1. An infinite expansion run never supplies a contracting step.
+Finite expansion runs have unbounded offsets across starting values.
+The present finite classification leaves open the control of successive
+offsets along one orbit needed for universal entry. Earlier research records the connection with
+the pointwise termination problem for the rational-base map
+\(z\mapsto\lceil 4z/3\rceil\) \cite{mixed,dm,aev}.
+
+\paragraph{Formal verification.}
+Lean 4.33.1 in GitHub Codespaces checked these declarations in the namespace
+\texttt{TensorGeometryRoadmap}.
+\begin{quote}\small\ttfamily
+ternary\_step\_upper\\
+ternary\_three\_expansion\_bound\\
+ternary\_eeed\_descends\_iff\\
+ternary\_eeed\_exception
+\end{quote}
+The first three declarations depend on \texttt{propext} and
+\texttt{Quot.sound}. The exception declaration has no axiom dependencies.
+The sharp descent theorem uses the bound for seeds at least 18 and a
+finite decision procedure below 18. The residue classification and the
+other block-length results are written proofs. Reproduce the checked
+claims by running
+\begin{verbatim}
+lean +leanprover/lean4:v4.33.1 TernaryEEED.lean
+\end{verbatim}
+in a GitHub Codespace with the named toolchain.
+
+\paragraph{Research record and disclosure.}
+The source research conversation supplied the uniform bound 18 and
+identified the eight words \cite{roadmap}. The exact congruences and sharp
+threshold above are established by the written proofs. The proposed
+universal-entry statement for the distinct ternary map is tracked by
+Left to Solve proposal \#241198 \cite{proposal}. AI assistance was used
+to derive and draft this article.
+
+\begin{thebibliography}{9}
+\bibitem{curvature}
+I. Manoharan, \emph{Collatz Curvature and the Ternary Seven-Cycle
+Conjecture}, SciLayer preprint, 2026.
+\href{https://doi.org/10.5281/zenodo.25014267}{doi:10.5281/zenodo.25014267}.
+
+\bibitem{leastperiod}
+I. Manoharan, \emph{A Lean Formalization of the Ternary Seven-Cycle's
+Least Period}, SciLayer preprint, 2026.
+\href{https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period}{Article}.
+
+\bibitem{mixed}
+I. Manoharan, \emph{Bound block complexity of all-expanding ternary
+itineraries}, LemmaPilot research PR \#8, 2026.
+\href{https://github.com/ilakkmanoharan/LemmaPilot/pull/8}{Research record}.
+
+\bibitem{dm}
+A. Dubickas and M. J. Mossinghoff, Lower bounds for Z-numbers,
+\emph{Math. Comp.} \textbf{78} (2009), 1837--1851.
+\href{https://doi.org/10.1090/S0025-5718-09-02211-X}{doi:10.1090/S0025-5718-09-02211-X}.
+
+\bibitem{aev}
+M. Andrieu, S. Eliahou, and L. Vivion, \emph{A Normality Conjecture on
+Rational Base Number Systems}, arXiv:2510.11723, version 2, Question 3.12.
+\href{https://arxiv.org/html/2510.11723v2#S3.SS3.SSS0.Px2}{Preprint}.
+
+\bibitem{roadmap}
+I. Manoharan, \emph{Tensor Geometry / Arithmetic Dynamics}, research
+conversation, section 6.
+\href{https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e}{Shared conversation}.
+
+\bibitem{proposal}
+I. Manoharan, \emph{Problem proposal: Ternary Seven-Cycle Conjecture},
+Left to Solve PR \#241198, 2026.
+\href{https://github.com/lefttosolve2/open-math-agents/pull/241198}{Proposal}.
+\end{thebibliography}
+\end{document}

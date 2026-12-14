@@ -1,0 +1,64 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.94in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\usepackage[colorlinks=true,allcolors=blue,pdfauthor={Ilakkuvaselvi Manoharan},pdftitle={Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics}
+\author{Ilakkuvaselvi Manoharan\\[3pt]
+\small Independent Researcher, Naperville, Illinois, USA\\
+\small \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 14, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Tensor powers provide an exact finite-dimensional action on polynomial features of a residue-affine branch. We show that a one-step nonincrease certificate is impossible for shortcut Collatz whenever the energy has uniform two-sided bounds of the same positive polynomial order for large states. This covers a finite collection of positive-definite quadratic forms, including residue-dependent choices. The proof exhibits expanding orbit segments that stay above any prescribed cutoff. We state a separate variable-length energy criterion that suffices for target entry and describe the arithmetic condition any proposed certificate must check.
+\end{abstract}
+
+\section{Polynomial features}
+For an affine branch $x\mapsto ax+b$, let $M=\left(\begin{smallmatrix}a&b\\0&1\end{smallmatrix}\right)$ and $X_x=(x,1)^{\mathsf T}$ over the rationals or reals. Because the tensor product of linear maps is defined on pure tensors by componentwise application,
+\[
+(MX_x)^{\otimes d}=M^{\otimes d}X_x^{\otimes d}.
+\]
+Products of branch matrices give the same identity for a realized itinerary. The distinct entries of $X_x^{\otimes d}$ are $1,x,\dots,x^d$. Equivalently, the coefficient of $x^j$ in $(ax+b)^i$ is $\binom{i}{j}a^jb^{i-j}$ for $0\le j\le i$. This identity gives an exact rational transformation for any polynomial feature through the branch. A residue-dependent polynomial energy additionally needs the destination residue to select its coefficients. A validated certificate must impose that residue condition on the actual states.
+
+\section{Uniform polynomial bounds prevent one-step nonincrease}
+Consider the shortcut Collatz map $T(n)=n/2$ for even $n$ and $T(n)=(3n+1)/2$ for odd $n$, as in the stopping-time literature \cite{terras,lagarias}.
+\begin{theorem}[Expanding segments and one-step energy]
+Let $d>0$ and suppose $V$ is a real-valued function on the positive integers satisfying
+\[
+c n^d\le V(n)\le C n^d \qquad(n\ge N)
+\]
+for some $C\ge c>0$. For every $N_0$ there is a positive integer $n\ge N_0$ with $V(T(n))>V(n)$.
+\end{theorem}
+\begin{proof}
+For $k\ge1$ let $n_k=2^k-1$. Direct induction gives
+\[
+T^j(n_k)=3^j2^{k-j}-1 \qquad (0\le j\le k).
+\]
+For $j<k$ this expression is odd and its odd update gives the expression at $j+1$. The segment is increasing. For $k$ large, every point is above $\max(N,N_0)$, and $(3^k-1)/(2^k-1)\ge(3/2)^k$. Taking $k$ still larger makes $c(3^k-1)^d>C(2^k-1)^d$. The energy increases between the endpoints, so it increases on at least one step of the segment.
+\end{proof}
+\begin{corollary}
+If $G_1,\dots,G_q$ are real symmetric positive-definite $2\times2$ matrices and each positive integer $n$ selects an arbitrary $i(n)\in\{1,\dots,q\}$, then $V(n)=X_n^{\mathsf T}G_{i(n)}X_n$ has increasing steps at arbitrarily large inputs.
+\end{corollary}
+\begin{proof}
+The minimum over the least eigenvalues of the matrices is positive, and the maximum over their greatest eigenvalues is finite. These give uniform bounds by constant multiples of $n^2+1$, hence of $n^2$ for $n\ge1$. Apply the theorem with $d=2$.
+\end{proof}
+More generally, a finite collection of polynomials of the same positive degree and with positive leading coefficients satisfies the displayed bounds above a common cutoff. The argument allows any method of selecting the coefficient function within that collection. Energies whose upper and lower growth orders differ are outside this theorem. The one-step obstruction leaves open descent after variable-length returns.
+
+\section{Variable-length certificates}
+Let $F$ map positive integers to positive integers, let $C$ be a target set, and let $W$ take values in the natural numbers. Suppose that for every $n\notin C$ some positive time $k=k(n)$ has $F^k(n)\in C$ or $W(F^k(n))<W(n)$. Then every seed reaches $C$. If a counterexample existed, one of minimum $W$ would have a later counterexample of smaller $W$. The same argument applies to an arbitrary well-founded strict ordering. Real-valued strict descent alone permits infinite sequences, so a real-valued polynomial candidate needs a separate justification of well-foundedness on the relevant states or of a mechanism that prevents infinitely many returns.
+
+For a fixed word with $F^k(n)=(An+B)/D$ and $D>0$, endpoint energy can be compared exactly. If the initial and terminal choices are $P$ and $Q$, require $Q((An+B)/D)<P(n)$ for every admissible seed assigned to this word and pair of choices. Multiplying by $D^{\deg Q}$ converts the inequality to a polynomial test with rational coefficients when the energies have rational coefficients. The proof requires a family of validated comparisons covering every positive seed outside the target. The Collatz obstruction narrows the search by ruling out every certificate in the stated growth class that demands a comparison at each single step.
+
+\section*{Research record and disclosure}
+The polynomial transition and the growth obstruction are proved in this manuscript. The variable-length conclusion is conditional on the stated coverage and well-foundedness. A covering family for shortcut Collatz or for every residue-affine map in the author's catalogue remains a research question. OpenAI ChatGPT and Codex, GPT-6 family, assisted with drafting and formalization work.\par
+\href{https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e}{Research roadmap}\quad
+\href{https://github.com/lefttosolve2/open-math-agents/pull/289150}{Related survivor-energy research}\quad
+\href{https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures}{Author's map catalogue}
+
+\begin{thebibliography}{9}
+\bibitem{terras} R. Terras, \emph{A stopping time problem on the positive integers}, Acta Arithmetica 30 (1976), 241--252. \href{https://doi.org/10.4064/aa-30-3-241-252}{DOI}.
+\bibitem{lagarias} J. C. Lagarias, \emph{The $3x+1$ Problem: An Overview}, arXiv:2111.02635. \href{https://arxiv.org/abs/2111.02635}{Preprint}.
+\end{thebibliography}
+\end{document}

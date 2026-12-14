@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps},pdfauthor={Ilakkuvaselvi Manoharan}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Npos}{\mathbb N_{>0}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\title{Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps}
+\author{Ilakkuvaselvi Manoharan\\
+\small Independent Researcher, Naperville, Illinois, USA\\
+\small \href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 14, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+An exact test for a periodic residue word combines an affine return equation with the congruences of every intermediate step. For a word whose return slope differs from one there is at most one positive candidate. A return of slope one either translates every starting value or fixes an entire admissible set. When admissible identity returns are absent, the number of positive fixed points of the $k$-fold iterate is at most $m^k$, with $m$ the map modulus. This gives a disk of analytic convergence for the dynamical zeta function and a bounded-period procedure for detecting competing cycles. The ternary seven-cycle provides an explicit illustration. The statements are proved on paper, with existing Lean evidence cited for the designated seven-cycle alone.
+\end{abstract}
+
+\section{Residue words and affine returns}
+
+Fix an integer $m\ge 2$ and integers $a_r,b_r$ for $0\le r<m$. Assume that $T$ is a total self-map of $\Npos$ given by $T(mq+r)=a_rq+b_r$. Put $c_r=mb_r-ra_r$ so that $T(n)=(a_r n+c_r)/m$ on residue $r$. The assumption on the domain ensures both exact division and positive output at every actual step. Generalized Collatz maps provide the motivating setting \cite{lagarias,manoharan-atlas}. Classical cycle equations already appear in B\"ohm and Sontacchi \cite{bohm}.
+
+For a word $w=(r_0,\ldots,r_{k-1})$ of length $k\ge 1$, define
+\begin{align*}
+(A_0,B_0,D_0)&=(1,0,1),\\
+(A_{j+1},B_{j+1},D_{j+1})
+&=(a_{r_j}A_j,\,a_{r_j}B_j+c_{r_j}D_j,\,mD_j).
+\end{align*}
+Thus $D_j=m^j$. Write $A_w=A_k$ and $B_w=B_k$. An integer $n\in\Npos$ realizes $w$ if $T^j(n)\equiv r_j\pmod m$ for $0\le j<k$.
+
+\begin{theorem}[Periodic-word test]\label{thm:test}
+A positive integer $n$ realizes $w$ and satisfies $T^k(n)=n$ if and only if
+\begin{align}
+A_j n+B_j&\equiv D_jr_j\pmod{mD_j} && (0\le j<k), \label{eq:cong}\\
+(D_k-A_w)n&=B_w. \label{eq:return}
+\end{align}
+When $D_k\ne A_w$, test first that $D_k-A_w$ divides $B_w$ in $\mathbb Z$ and that the quotient is positive. Test~\eqref{eq:cong} on that quotient. When $D_k=A_w$ and $B_w\ne0$, there is no return. When $D_k=A_w$ and $B_w=0$, the fixed points realizing $w$ are all positive solutions of~\eqref{eq:cong}.
+\end{theorem}
+
+\begin{proof}
+On a realized prefix, substitution of the affine branch formula proves by induction that $T^j(n)=(A_j n+B_j)/D_j$. This gives~\eqref{eq:cong} at each prescribed residue and~\eqref{eq:return} at the return. Conversely, start with $T^0(n)=n$. If the formula holds at $j$ then~\eqref{eq:cong} forces $T^j(n)\equiv r_j\pmod m$. The branch update gives the formula at $j+1$ and yields a positive integer because $T$ preserves its domain. At $k$, equation~\eqref{eq:return} gives the return. The final classification follows by solving that integer equation.
+\end{proof}
+
+A word with $A_w=D_k$ and $B_w=0$ is an identity return on its admissible set. Each modulus in~\eqref{eq:cong} divides $m^k$. Thus whenever one positive solution exists in this case, $n+\ell m^k$ is another for every integer $\ell\ge0$. To decide whether an identity return is admissible, it suffices to test the representatives $1,\ldots,m^k$ in~\eqref{eq:cong}. This works for non-coprime multipliers as well. The identity map on $\Npos$, written as a residue-affine rule, illustrates the resulting infinite fixed-point count.
+
+\section{Exact counts and analytic convergence}
+
+Let $f_k=\#\Fix(T^k)$ count positive fixed points, and let $p_d$ count the distinct positive cycles of least period $d$. A point fixed by $T^k$ has a least period dividing $k$. Indeed, division of $k$ by the least period leaves a remainder that would supply an earlier return if it were positive. The least period of a particular candidate can therefore be found by testing return at the positive divisors of $k$ in increasing order. Each point has a unique length-$k$ word, so the procedure in Theorem~\ref{thm:test} counts points without identifying distinct phases of a cycle. To count cycles, each cycle of length $d$ contributes all $d$ of its points whenever $d$ divides $k$.
+
+\begin{theorem}[Finite counts and zeta function]\label{thm:zeta}
+For each $k\ge1$, $f_k$ is finite if and only if no length-$k$ identity return is admissible. If the condition holds for all $k$, then
+\[
+0\le f_k\le m^k,\qquad
+f_k=\sum_{d\mid k} d\,p_d,\qquad
+p_k=\frac1k\sum_{d\mid k}\mu(d)f_{k/d},
+\]
+where $\mu$ is the M\"obius function. The Artin--Mazur zeta function is holomorphic for $|z|<1/m$ and satisfies
+\[
+\zeta_T(z)=\exp\!\left(\sum_{k\ge1}\frac{f_k z^k}{k}\right)
+=\prod_{d\ge1}(1-z^d)^{-p_d}
+\quad (|z|<1/m).
+\]
+A sufficient condition for all the finite counts is $\gcd(a_r,m)=1$ for each residue $r$.
+\end{theorem}
+
+\begin{proof}
+An admissible identity return yields infinitely many points by the arithmetic-progression argument above. With none, each of the $m^k$ words contributes at most one point. The divisor sum counts cycle points and M\"obius inversion gives the formula for $p_k$. The logarithm series converges absolutely and locally uniformly from the comparison with $\sum_{k\ge1}(m|z|)^k/k$. Its rearrangement as $\sum_{d\ge1}p_d\sum_{j\ge1} z^{dj}/j$ is justified by the same bound with $|z|$ in place of $z$ and the divisor-sum identity. Exponentiating gives the product of Artin and Mazur \cite{artin}. If the branch multipliers are all coprime to $m$, then every $A_w$ is coprime to $m$ and consequently differs from $m^k$.
+\end{proof}
+
+For an exact example, set $T_+(n)=\lceil n/2\rceil$. The value 1 is fixed and $1\le T_+(n)<n$ for $n\ge2$, so every orbit reaches 1. Thus $f_k=1$ for every $k$ and $\zeta_{T_+}(z)=1/(1-z)$ for $|z|<1$. Set instead $T_-(2q)=2q+2$ on positive even integers and $T_-(2q+1)=1$ on odd integers. The fixed-point counts and zeta function are the same, while every positive even orbit grows without bound. This pair shows that the entire periodic count can agree for maps with different global cycle-entry behavior.
+
+\section{The ternary target cycle}
+
+Consider the published ternary rule $G(3q)=q$, $G(3q+1)=4q+4$, and $G(3q+2)=4q+3$ \cite{manoharan-ternary}. Its numerator constants are $(c_0,c_1,c_2)=(0,8,1)$, and its multipliers $(1,4,4)$ are coprime to 3. The designated orbit gives the trace
+\[
+4\longmapsto 8\longmapsto 11\longmapsto 15\longmapsto 5
+\longmapsto 7\longmapsto 12\longmapsto 4.
+\]
+The word $w=(1,2,2,0,2,1,0)$ gives $A_w=4^5=1024$, $B_w=4652$, and $D_7=3^7=2187$. Its sole candidate is $4652/(2187-1024)=4$. The trace verifies all residues and the return. The seven distinct entries give least period seven, so they contribute a factor $(1-z^7)^{-1}$ to the product in Theorem~\ref{thm:zeta}. This trace and least period also have previously published Lean evidence in version 4.33.1. The declaration \texttt{LemmaPilot.Collatz.ternary\_least\_period} reports \texttt{propext} and \texttt{Quot.sound} \cite{manoharan-lean}. The proof source is pinned in that reference. The present manuscript claims only a paper proof for its general periodic-word and zeta statements.
+
+\section{Scope and reproduction}
+
+For a fixed map and a positive bound $K$, enumerate words of lengths $1$ through $K$. Apply the integer recurrence, solve the return equation with its three cases, and check every congruence. For maps without admissible identity returns in that range, compare the resulting fixed-point sets with the points expected from the designated cycle. A finite run of this procedure excludes competing cycles only through $K$. The universal competing-cycle claim and the usefulness of further zeta information are the open research directions TG-H06 and TG-H13 in the roadmap \cite{roadmap}. Establishing universal cycle entry also requires handling nonperiodic orbits. Theorem~\ref{thm:test} elaborates the roadmap items TG-L29 and TG-L41 and develops the affine-word analysis already present in the atlas \cite{manoharan-atlas}.
+
+\paragraph{AI disclosure.} OpenAI Codex assisted with drafting, algebraic exposition, and reference checking. The named Lean verification is credited to the earlier published formalization.
+
+\begin{thebibliography}{9}
+\bibitem{artin} M. Artin and B. Mazur, On periodic points, \emph{Annals of Mathematics} 81 (1965), 82--99. \href{https://doi.org/10.2307/1970384}{doi:10.2307/1970384}.
+\bibitem{bohm} C. B\"ohm and G. Sontacchi, On the existence of cycles of given length in integer sequences like $x_{n+1}=x_n/2$ if $x_n$ is even, and $x_{n+1}=3x_n+1$ otherwise, \emph{Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis. Mat. Nat.} 64 (1978), 260--264. \href{https://www.bdim.eu/item?fmt=pdf\&id=RLINA_1978_8_64_3_260_0}{Digitized article}.
+\bibitem{lagarias} J. C. Lagarias, The $3x+1$ problem and its generalizations, \emph{American Mathematical Monthly} 92 (1985), 3--23. \href{https://doi.org/10.2307/2322189}{doi:10.2307/2322189}.
+\bibitem{manoharan-atlas} I. Manoharan, Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures, SciLayer (2026). \href{https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures}{Preprint}.
+\bibitem{manoharan-ternary} I. Manoharan, Collatz Curvature and the Ternary Seven-Cycle Conjecture, SciLayer (2026). \href{https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle}{Preprint}.
+\bibitem{manoharan-lean} I. Manoharan, A Lean Formalization of the Ternary Seven-Cycle's Least Period, SciLayer (2026). \href{https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period}{Preprint}.
+\bibitem{roadmap} LemmaPilot tensor geometry and arithmetic dynamics roadmap, shared research conversation (2026). \href{https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e}{Source conversation}.
+\end{thebibliography}
+\end{document}
