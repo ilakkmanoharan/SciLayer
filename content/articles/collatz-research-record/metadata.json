@@ -1,9 +1,9 @@
 {
   "slug": "collatz-research-record",
   "title": "The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics",
-  "abstract": "We consolidate the classical Collatz and residue-affine research program of Ilakkuvaselvi Manoharan. The record gives the exact registered statements, conditional reductions and their proofs, finite certificates and open hypotheses, the 59-map atlas, and an index connecting all 81 Collatz-related Left to Solve pull requests, the companion research records, the Lean evidence, and 27 prior Collatz publications. The research develops first descent, maximal halving blocks, parity and valuation cylinders, cofinal amplification, cycle formulae, inverse coverage, and stopped transport. Declaration-level axiom reports and pinned source revisions specify the reach of the formal verification. The classical conjecture and the universal atlas claims remain open.",
+  "abstract": "We consolidate the classical Collatz and residue-affine research program of Ilakkuvaselvi Manoharan. The record gives the exact registered statements, conditional reductions and their proofs, finite certificates and open hypotheses, the 59-map atlas, and an index connecting the version 1 snapshot of 81 Collatz-related Left to Solve pull requests, the companion research records, the Lean evidence, and 27 prior Collatz publications. The research develops first descent, maximal halving blocks, parity and valuation cylinders, cofinal amplification, cycle formulae, inverse coverage, and stopped transport. Declaration-level axiom reports and pinned source revisions specify the reach of the formal verification. The classical conjecture and the universal atlas claims remain open. Version 2 adds the finite shortcut odd-count criterion and ordinary stopping deadline, the shifted harmonic descent certificate and its open boundedness premise, and the equivalent survivor exhaustion and Dirichlet energy formulations. Lean 4.33.1 replays the finite odd-count, abstract descent-certificate and discrete survivor-exhaustion results. The logarithmic and Dirichlet estimates are paper proofs.",
   "articleType": "Article",
-  "version": 1,
+  "version": 2,
   "status": "published_preprint",
   "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-record",
@@ -25,7 +25,7 @@
       "affiliation": "Independent Researcher, Naperville, Illinois, USA"
     }
   ],
-  "manuscriptFile": "manuscript.md",
+  "manuscriptFile": "manuscript-v2.md",
   "versions": [
     {
       "version": 1,
@@ -33,15 +33,46 @@
       "commit": "054b32f276cf9ed6f9408e81a8c561ede290430c",
       "createdAt": "2026-12-12",
       "summary": "First SciLayer release of the verified 156-page LemmaPilot research record."
+    },
+    {
+      "version": 2,
+      "manuscriptFile": "manuscript-v2.md",
+      "commit": "8ce3d93058f17376135b77aa139c1f8956cf32f9",
+      "createdAt": "2026-12-13",
+      "summary": "Adds the three analytic Collatz reductions, their proofs and open hypotheses, and the checked Lean sources and axiom audit."
     }
   ],
   "repositoryLinks": [
     {
-      "label": "Paper PDF · 156 pages",
+      "label": "Version 2 paper PDF · 162 pages",
+      "href": "https://sci-layer.vercel.app/papers/collatz-research-record/v2/collatz-research-dossier.pdf"
+    },
+    {
+      "label": "Version 2 source archive and Lean evidence",
+      "href": "https://sci-layer.vercel.app/papers/collatz-research-record/v2/collatz-research-sources.zip"
+    },
+    {
+      "label": "Updated reading edition of the book",
+      "href": "https://ilakk-manoharan.vercel.app/books/collatz-and-the-shape-of-a-loop.html#analytic-collatz-reductions"
+    },
+    {
+      "label": "Analytic Collatz reductions · standalone preprint",
+      "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+    },
+    {
+      "label": "Analytic Collatz reductions · Zenodo DOI",
+      "href": "https://doi.org/10.5281/zenodo.25169667"
+    },
+    {
+      "label": "Analytic Collatz reductions · partial CCC formalisation",
+      "href": "https://ccchallenge.org/#Manoharan2026aa"
+    },
+    {
+      "label": "Version 1 paper PDF · 156 pages",
       "href": "https://sci-layer.vercel.app/papers/collatz-research-record/collatz-research-dossier.pdf"
     },
     {
-      "label": "Source archive and Lean evidence",
+      "label": "Version 1 source archive",
       "href": "https://sci-layer.vercel.app/papers/collatz-research-record/collatz-research-sources.zip"
     },
     {
@@ -61,15 +92,15 @@
       "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
     },
     {
-      "label": "Zenodo version 1 DOI",
+      "label": "Archived version 1 on Zenodo",
       "href": "https://doi.org/10.5281/zenodo.25143332"
     },
     {
-      "label": "Collatz Conjecture Challenge record",
+      "label": "Version 1 CCC record",
       "href": "https://ccchallenge.org/#Manoharan2026v"
     },
     {
-      "label": "alphaXiv AI Track",
+      "label": "Version 1 alphaXiv AI Track",
       "href": "https://www.alphaxiv.org/abs/2612.collatz-research-record"
     }
   ]
