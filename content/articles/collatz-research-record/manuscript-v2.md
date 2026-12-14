@@ -2731,7 +2731,7 @@ $$
 0\le\log x_k-\log n-L_k\le B(b,k).
 \tag{H}
 $$
-On an even input $x$, the change in $\log x$ is exactly $-\log 2$. On an odd input it is $\log 3+\log(1+1/(3x))$, because $3x+1=3x(1+1/(3x))$. The extra term lies in $[A0,1/(3x)]$ by $\log(1+u)\le u$ for $u\ge0$. Summing over the prefix telescopes, and the $j$-th element in the increasing ordering of the $k$ distinct integers, indexed from zero, is at least $b+j$. Therefore $\frac13\sum_{i<k} 1/x_i\le B(b,k)$, proving (H).
+On an even input $x$, the change in $\log x$ is exactly $-\log 2$. On an odd input it is $\log 3+\log(1+1/(3x))$, because $3x+1=3x(1+1/(3x))$. The extra term lies in $[0,1/(3x)]$ by $\log(1+u)\le u$ for $u\ge0$. Summing over the prefix telescopes, and the $j$-th element in the increasing ordering of the $k$ distinct integers, indexed from zero, is at least $b+j$. Therefore $\frac13\sum_{i<k} 1/x_i\le B(b,k)$, proving (H).
 
 For distinct first $k$ states, the certificate $L_k+B(n,k)<0$ guarantees an iterate below $n$ by time $k$. If some earlier state is already smaller, this holds directly. Otherwise the lower bound $b=n$ applies in (H), which then gives $\log x_k<\log n$.
 
