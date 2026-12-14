@@ -37,7 +37,7 @@
     {
       "version": 2,
       "manuscriptFile": "manuscript-v2.md",
-      "commit": "8ce3d93058f17376135b77aa139c1f8956cf32f9",
+      "commit": "23f37e312a82c2ded2cfcf539e4ce46b15e507c9",
       "createdAt": "2026-12-13",
       "summary": "Adds the three analytic Collatz reductions, their proofs and open hypotheses, and the checked Lean sources and axiom audit."
     }
