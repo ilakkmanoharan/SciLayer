@@ -44,6 +44,22 @@
       "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.tex"
     },
     {
+      "label": "Left to Solve research fork PR #8",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+    },
+    {
+      "label": "LemmaPilot descent foundations PR #32",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+    },
+    {
+      "label": "Pinned Lean source and axiom report for the foundations",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+    },
+    {
+      "label": "Zenodo DOI",
+      "href": "https://doi.org/10.5281/zenodo.25213317"
+    },
+    {
       "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
       "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
     },

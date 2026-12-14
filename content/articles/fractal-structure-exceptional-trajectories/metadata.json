@@ -44,6 +44,10 @@
       "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.tex"
     },
     {
+      "label": "Zenodo DOI",
+      "href": "https://doi.org/10.5281/zenodo.25213304"
+    },
+    {
       "label": "LemmaPilot prior ternary expanding-block research PR #8",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8"
     },
