@@ -1,0 +1,53 @@
+{
+  "slug": "universe-as-computation",
+  "title": "The Universe as Computation",
+  "abstract": "Can the physical universe be understood as a system that processes information through its own laws, rather than as a collection of independent material objects or a simulation running on an external computer? This paper develops an information–geometric research framework connecting quantum field theory, the speculative possibility of fundamental strings, tensor representations, general relativity, genetic information, and biological morphogenesis. In this framework, physical laws define permissible transformations, quantum states carry physical information, geometric tensors describe relationships, and biological structures arise through local interactions constrained by inherited instructions and environmental signals. The motivating phrase “Let there be light” is treated as a philosophical metaphor for initialization, not as a scientific hypothesis about a literal prompt or programmer. We distinguish the established physics of stress-energy and spacetime curvature from the conjecture that both could emerge from a deeper informational substrate. A quantitative Earth–Mars comparison illustrates why gravitational effects depend on mass distribution and geometry, not the hypothetical weight of abstract tensors. We formulate a finite-state theorem identifying when a macroscopic description closes under microscopic dynamics, and report a simple, reproducible reaction-diffusion-inspired illustration of spatial pattern formation under an unchanged genetic decision rule. Finally, we propose explicit benchmark hypotheses, falsification criteria, and a staged mathematical and computational research program. The aim is not to claim a new theory of everything, but to establish a rigorous path for investigating how information, energy, geometry, and organization connect across physical and biological scales.",
+  "articleType": "Concept Paper",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/universe-as-computation",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-16",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "computational universe",
+    "quantum information",
+    "tensor networks",
+    "spacetime curvature",
+    "stress-energy",
+    "DNA",
+    "morphogenesis",
+    "coarse-graining",
+    "emergence",
+    "dynamical systems"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-16",
+      "summary": "Initial conceptual preprint; mathematical closure argument, illustrative numerical model, and open research hypotheses. AI-assisted drafting disclosed in manuscript; not peer reviewed or Lean verified."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (original manuscript)",
+      "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation.pdf"
+    },
+    {
+      "label": "Reproduce morphogen model (Python)",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/universe-as-computation/reproduce_morphogen.py"
+    }
+  ]
+}
