@@ -1,0 +1,75 @@
+{
+  "slug": "finite-parity-words-collatz-descent",
+  "title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+  "abstract": "Finite parity words for shortcut Collatz admit a bijection with residues modulo powers of two and exact affine endpoint and composition formulas. This note proves the signed descent test, the integer cutoff for contracting branches, and the finite survivor test by intersecting all contracting-prefix bounds. GitHub Codespaces checked 28 Lean declarations. Universal survivor exhaustion remains open.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-15",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "orcid": "0009-0008-8073-5416"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/c5c504dbbae465d6a83c38e28840b782deeba0df/content/articles/finite-parity-words-collatz-descent",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-15",
+      "commit": "c5c504dbbae465d6a83c38e28840b782deeba0df",
+      "summary": "Version 1 and its verified Lean companion."
+    }
+  ],
+  "keywords": [
+    "Collatz conjecture",
+    "parity words",
+    "affine recurrences",
+    "Lean 4"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.pdf"
+    },
+    {
+      "label": "Complete LaTeX manuscript",
+      "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.tex"
+    },
+    {
+      "label": "Pinned Lean source",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/ParityWord.lean"
+    },
+    {
+      "label": "Kernel axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/AXIOMS.txt"
+    },
+    {
+      "label": "LemmaPilot proof PR #38",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/38"
+    },
+    {
+      "label": "Left to Solve owner-fork PR #15",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/15"
+    },
+    {
+      "label": "Related exact Left to Solve reduction #291754",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+    },
+    {
+      "label": "Prior arithmetic geometry paper",
+      "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+    },
+    {
+      "label": "Prior adic survivors paper",
+      "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+    }
+  ]
+}
