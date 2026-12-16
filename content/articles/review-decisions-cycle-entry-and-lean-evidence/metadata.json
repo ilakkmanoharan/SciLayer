@@ -11,7 +11,13 @@
   "publishedAt": "2026-12-16",
   "views": 0,
   "downloads": 0,
-  "keywords": ["arithmetic dynamics", "cycle entry", "Lean 4", "selector cache", "proof review"],
+  "keywords": [
+    "arithmetic dynamics",
+    "cycle entry",
+    "Lean 4",
+    "selector cache",
+    "proof review"
+  ],
   "authors": [
     {
       "name": "Ilakkuvaselvi Manoharan",
@@ -53,6 +59,10 @@
     {
       "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
       "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+    },
+    {
+      "label": "Tau Ceti roadmap review decision supplement",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/review-decisions-cycle-entry-and-lean-evidence/tau-ceti-roadmap-review-decisions.md"
     }
   ]
 }
