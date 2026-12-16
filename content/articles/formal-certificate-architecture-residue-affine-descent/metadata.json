@@ -66,6 +66,10 @@
     {
       "label": "Source research conversation",
       "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+    },
+    {
+      "label": "alphaXiv AI Track",
+      "href": "https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent"
     }
   ]
 }

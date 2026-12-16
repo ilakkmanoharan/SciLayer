@@ -70,6 +70,14 @@
     {
       "label": "Prior adic survivors paper",
       "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+    },
+    {
+      "label": "Zenodo version DOI",
+      "href": "https://doi.org/10.5281/zenodo.25266004"
+    },
+    {
+      "label": "Public Zenodo record",
+      "href": "https://zenodo.org/records/25266004"
     }
   ]
 }
