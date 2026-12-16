@@ -1,0 +1,58 @@
+{
+  "slug": "review-decisions-cycle-entry-and-lean-evidence",
+  "title": "Review Decisions on Cycle-Entry Proposals and Lean Evidence",
+  "abstract": "This technical note evaluates review feedback on eighteen fixed-depth cycle-entry proposals and two CSLib Frontier pull requests. It gives the exact ternary deleted-cell and Thue–Morse family conjectures, proves the designated cycle formulas, and records the bounds of the finite evidence. It also explains why changes to a downstream Lean interface and a selector-cache collision contract were required, and how an Actions failure before checkout bears on verification.",
+  "articleType": "Technical Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/review-decisions-cycle-entry-and-lean-evidence",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-16",
+  "views": 0,
+  "downloads": 0,
+  "keywords": ["arithmetic dynamics", "cycle entry", "Lean 4", "selector cache", "proof review"],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-16",
+      "summary": "Decision study, exact cycle-entry statements, retained finite evidence, and linked Lean review records."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/review-decisions-cycle-entry-and-lean-evidence/review-decisions-cycle-entry-and-lean-evidence.pdf"
+    },
+    {
+      "label": "Ternary deleted-cell proposal",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/273343"
+    },
+    {
+      "label": "Thue–Morse proposal",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/273373"
+    },
+    {
+      "label": "CSLib Frontier residual-distinctness PR",
+      "href": "https://github.com/cslib-community/cslib-frontier/pull/17580"
+    },
+    {
+      "label": "CSLib Frontier cache-cardinality PR",
+      "href": "https://github.com/cslib-community/cslib-frontier/pull/17643"
+    },
+    {
+      "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+      "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+    }
+  ]
+}
