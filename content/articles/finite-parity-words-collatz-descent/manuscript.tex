@@ -1,0 +1,243 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newcommand{\Nat}{\mathbb{N}}
+\newcommand{\Int}{\mathbb{Z}}
+
+\title{Finite Parity Words and Exact Descent Tests for Shortcut Collatz}
+\author{Ilakkuvaselvi Manoharan\\
+Independent Researcher, Naperville, Illinois, USA\\
+\href{https://orcid.org/0009-0008-8073-5416}{ORCID 0009-0008-8073-5416}}
+\date{December 15, 2026}
+\hypersetup{
+  pdftitle={Finite Parity Words and Exact Descent Tests for Shortcut Collatz},
+  pdfauthor={Ilakkuvaselvi Manoharan}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We formalize the classical finite parity coding of the shortcut Collatz map
+with its affine block arithmetic. A shift by a multiple of \(2^k\) preserves
+the first \(k\) parities, and its exact effect on the endpoint gives the two
+extensions of a parity class. The same affine coefficients give a signed,
+integer test for descent and characterize finite survival by the upper bounds
+from contracting prefixes. This note states the scope of the Lean
+formalization and identifies the corollary used to describe each survivor
+class as a residue interval.
+\end{abstract}
+
+\section{Parity words and affine arithmetic}
+
+Use \(\Nat=\{0,1,\ldots\}\) and define
+\[
+T(n)=
+\begin{cases}
+n/2, & n\text{ even},\\
+(3n+1)/2, & n\text{ odd}.
+\end{cases}
+\]
+Let \(P_k(n)\) be the ordered list of the parities of
+\(n,T(n),\ldots,T^{k-1}(n)\), with \(1\) denoting odd.
+The empty list corresponds to \(T^0(n)=n\).
+Positive seeds have positive iterates since each branch preserves positivity.
+The definition gives
+\[
+P_{i+j}(n)=P_i(n)\,P_j(T^i(n)),
+\]
+where juxtaposition denotes concatenation. In particular, the length-\(i\)
+prefix of \(P_k(n)\) is \(P_i(n)\) whenever \(i\leq k\).
+Finite parity coding is classical \cite{terras,everett}. The affine formula and
+residue lifts also appear in the earlier SciLayer treatments of residue-affine
+dynamics and survivor trees \cite{affine,adic}.
+
+\begin{proposition}[Affine endpoint and composition]
+For a binary word \(w\), let \(s(w)\) count its \(1\)'s and let its affine
+triple be
+\[
+(A_w,B_w,D_w)=(3^{s(w)},B_w,2^{|w|}).
+\]
+The empty word has triple \((1,0,1)\). For a final bit \(b\),
+\[
+B_{wb}=3^bB_w+2^{|w|}b.
+\]
+Concatenation \(uv\), with \(u\) applied first, gives
+\[
+(A_{uv},B_{uv},D_{uv})
+ = (A_vA_u,\ A_vB_u+D_uB_v,\ D_vD_u).
+\]
+The displayed triple operation is associative with identity \((1,0,1)\).
+If \(w=P_k(n)\), then
+\[
+2^kT^k(n)=3^{s(w)}n+B_w.
+\]
+\end{proposition}
+
+\begin{proof}
+The branch identity on an input of parity \(b\) is \(2T(n)=3^b n+b\).
+For two successive cleared relations \(D_u y=A_u x+B_u\) and
+\(D_v z=A_v y+B_v\), substitute to get
+\(D_vD_u z=A_vA_u x+A_vB_u+D_uB_v\).
+This yields the endpoint relation by induction and the append-bit rule by
+taking \(v=b\). Substitution into the triple formula shows that both
+parenthesizations for \(u,v,t\) have correction
+\(A_tA_vB_u+A_tD_uB_v+D_vD_uB_t\). The other entries are products, and the
+identity laws follow directly. For realized words the denominator is positive
+and the numerator is divisible by it, so the corresponding quotient is exact.
+\end{proof}
+
+\section{Residue classes and the next parity}
+
+\begin{proposition}[Lifting and the finite parity bijection]
+For \(k,n,q\in\Nat\), put \(w=P_k(n)\). Then
+\[
+P_k(n+2^kq)=w,\qquad
+T^k(n+2^kq)=T^k(n)+3^{s(w)}q.
+\]
+Consequently \(P_k(m)=P_k(n)\) if and only if
+\(m\equiv n\pmod{2^k}\). Every binary word of length \(k\) has a unique
+representative \(r\) with \(0\leq r<2^k\). The representatives of its two
+one-bit extensions are \(r\) and \(r+2^k\), with the next bit deciding which
+representative belongs to which extension.
+\end{proposition}
+
+\begin{proof}
+For a state of parity \(b\), a shift of \(2q\) preserves the parity and shifts
+its next state by \(3^bq\). Induction on \(k\) gives preservation of the first
+\(k\) bits under a shift of \(2^kq\). The affine endpoint identity then gives
+the stated endpoint shift by cancelling \(2^k\). Writing an arbitrary
+natural seed as its residue plus a multiple of \(2^k\) reduces it to the
+canonical range. At length zero the only residue is \(0\). If \(r\) is the
+unique representative for a word at length \(k\), its only candidate lifts
+in \([0,2^{k+1})\) are \(r\) and \(r+2^k\). Their length-\(k\) endpoints
+differ by the odd number \(3^{s(w)}\), so the next bits are opposite.
+Induction proves the bijection and then the congruence equivalence.
+\end{proof}
+
+\section{Descent and finite survival}
+
+Write \(M_w=D_w-A_w\) as an integer. A prefix with \(M_w>0\) has affine slope
+less than \(1\) and will be called contracting.
+
+\begin{proposition}[Exact finite descent and survival tests]
+For \(w=P_k(n)\),
+\[
+T^k(n)<n\quad\Longleftrightarrow\quad B_w<M_w n .
+\]
+If \(M_w>0\), this is equivalent to
+\(n>\lfloor B_w/M_w\rfloor\). If \(M_w\leq 0\), then \(T^k(n)\geq n\).
+Define \(S_k=\{n\geq 2:\,T^j(n)\geq n\text{ for every }0\leq j\leq k\}\).
+The sets \(S_k\) are nested, with \(S_{k+1}\subseteq S_k\).
+Writing \(w_j\) for the length-\(j\) prefix of \(P_k(n)\), the test is
+\[
+n\in S_k\quad\Longleftrightarrow\quad
+n\geq 2\text{ and }M_{w_j}n\leq B_{w_j}
+\text{ for every }0\leq j\leq k.
+\]
+Equivalently, impose \(n\leq\lfloor B_{w_j}/M_{w_j}\rfloor\) for all
+contracting prefixes.
+\end{proposition}
+
+\begin{proof}
+Multiply the comparison \(T^k(n)<n\) by \(D_w>0\) and substitute the
+endpoint formula. When \(M_w\leq 0\), nonnegativity of \(n\) and \(B_w\)
+rules out the strict inequality. For \(M_w>0\), integer division yields the
+floor threshold. Complement the resulting comparisons and apply them at
+each prefix. Restricting the range of tested times proves nesting.
+\end{proof}
+
+\begin{corollary}[Survivor interval for one word]
+Suppose \(w\) has length \(k\) and representative \(r\). Set
+\[
+U(w)=\min_{\substack{0\leq j\leq k\\M_{w_j}>0}}
+              \left\lfloor\frac{B_{w_j}}{M_{w_j}}\right\rfloor,
+\]
+with \(U(w)=+\infty\) when there are no contracting prefixes. Then the
+survivors in \(S_k\) realizing \(w\) are precisely the integers \(n\)
+satisfying \(n\equiv r\pmod{2^k}\) and \(2\leq n\leq U(w)\).
+\end{corollary}
+
+\begin{proof}
+The congruence fixes the whole word and therefore all its prefixes. Their
+upper bounds combine into the single minimum of the finite collection.
+With no such bounds, every eligible representative survives the specified
+horizon.
+\end{proof}
+
+For example, \(w=10\) has \(r=1\) modulo \(4\), with \(A_w=3\), \(B_w=1\),
+and \(D_w=4\). Its only contracting prefix is the full word, and \(U(w)=1\).
+Every eligible representative descends by time two.
+
+\section{Lean evidence and reproducibility}
+
+The \href{https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/ParityWord.lean}
+{Lean companion} covers the core of TG-001 through TG-008. The declarations
+below belong to namespace \texttt{CollatzParityWord}.
+\begin{itemize}
+\item Word operations use \texttt{parityWord\_append} and
+  \texttt{parityWord\_prefix}.
+\item Affine arithmetic uses \texttt{iterate\_eq\_affine\_word} and
+  \texttt{AffineBlock.comp\_assoc}.
+\item Residue coding uses \texttt{iterate\_lift},
+  \texttt{parity\_eq\_iff\_modEq}, and \texttt{parityResidueEquiv}.
+\item Descent uses \texttt{descent\_threshold}.
+\item Nesting uses \texttt{survivorSet\_nested}.
+\item Survival uses \texttt{survives\_iff\_contracting\_thresholds}.
+\end{itemize}
+The final declaration checks the upper bound for each contracting prefix.
+The interval corollary collects those bounds into one minimum in the written
+argument.
+
+GitHub Codespaces checked the source using the following revisions.
+\begin{itemize}
+\item Lean 4.37.0, \texttt{8ace68f13a4e75a6379035dc8cb6366221ca8c1d}.
+\item Mathlib,
+  \href{https://github.com/ilakkmanoharan/mathlib4/commit/6408e0d10833c16455b8e3be458cb490d255ff9a}
+  {\texttt{6408e0d10833c16455b8e3be458cb490d255ff9a}}.
+\end{itemize}
+The \href{https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/AXIOMS.txt}
+{axiom report} records the source hash, exit status, and per-declaration
+\texttt{\#print axioms} output. The 28 reported declarations use only
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound},
+in the combinations recorded there. Reproduce from the pinned Mathlib checkout.
+\begin{verbatim}
+lake env lean -j 4 -DautoImplicit=false -DrelaxedAutoImplicit=false \
+  -DwarningAsError=true /absolute/path/to/ParityWord.lean
+\end{verbatim}
+The formal scope is finite. Universal first descent, and hence the positive-integer
+Collatz conjecture, remain open.
+
+\paragraph{AI disclosure.}
+OpenAI Codex assisted with mathematical exposition, drafting, Lean
+formalization, and the Codespaces replay.
+
+\begin{thebibliography}{9}
+\bibitem{terras}
+R.~Terras, A stopping time problem on the positive integers,
+\emph{Acta Arithmetica} 30 (1976), 241--252.
+\href{https://doi.org/10.4064/aa-30-3-241-252}{doi:10.4064/aa-30-3-241-252}.
+
+\bibitem{everett}
+C.~J.~Everett, Iteration of the number-theoretic function
+\(f(2n)=n,\ f(2n+1)=3n+2\), \emph{Advances in Mathematics}
+25 (1977), 42--45.
+\href{https://doi.org/10.1016/0001-8708(77)90087-1}{Publisher record}.
+
+\bibitem{affine}
+Ilakkuvaselvi Manoharan, Arithmetic Geometry of Collatz and Fifty-Nine
+Fractal-Inspired Dynamical Systems, SciLayer preprint, 2026.
+\href{https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics}{SciLayer article}.
+
+\bibitem{adic}
+Ilakkuvaselvi Manoharan, Adic Geometry and Least-Representative Growth in
+Collatz Survivor Trees, SciLayer preprint, 2026.
+\href{https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees}{SciLayer article}.
+\end{thebibliography}
+
+\end{document}

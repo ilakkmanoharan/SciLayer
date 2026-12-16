@@ -1,0 +1,36 @@
+GitHub Codespaces, Lean 4.37.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d.
+Mathlib revision: 6408e0d10833c16455b8e3be458cb490d255ff9a.
+Source SHA-256: e78f39b60dda6c9252e01614ae3cb9a975340dee7e347fb373b2d7994b983ed6.
+Command from the pinned Mathlib checkout:
+lake env lean -j 4 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true /absolute/path/to/ParityWord.lean
+The verified Codespaces copy was named TgParityWordFinal20261215.lean.
+Exit status: 0.
+
+'CollatzParityWord.shortcut_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.iterate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.parityWord_length' depends on axioms: [propext]
+'CollatzParityWord.parityWord_append' depends on axioms: [propext]
+'CollatzParityWord.parityWord_prefix' depends on axioms: [propext]
+'CollatzParityWord.AffineBlock.identity_comp' depends on axioms: [propext]
+'CollatzParityWord.AffineBlock.comp_identity' depends on axioms: [propext]
+'CollatzParityWord.AffineBlock.comp_assoc' depends on axioms: [propext]
+'CollatzParityWord.toAffineBlock_append' depends on axioms: [propext]
+'CollatzParityWord.toAffineBlock_denominator' depends on axioms: [propext]
+'CollatzParityWord.toAffineBlock_multiplier' depends on axioms: [propext]
+'CollatzParityWord.affineCorrection_append_bit' depends on axioms: [propext]
+'CollatzParityWord.iterate_eq_affine_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.iterate_eq_affine_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.parityWord_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.iterate_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.next_parity_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.residue_lift_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.parity_eq_iff_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.unique_parity_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.parityResidueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.descent_iff_affine_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.descent_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.noncontracting_word_no_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.survives_mono' does not depend on any axioms
+'CollatzParityWord.survivorSet_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.survives_iff_all_prefix_inequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzParityWord.survives_iff_contracting_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
