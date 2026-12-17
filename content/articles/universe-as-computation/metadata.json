@@ -5,7 +5,7 @@
   "articleType": "Concept Paper",
   "version": 1,
   "status": "published_preprint",
-  "license": "All rights reserved",
+  "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/universe-as-computation",
   "journal": "SciLayer Systems",
   "publishedAt": "2026-12-16",
@@ -42,7 +42,7 @@
   ],
   "repositoryLinks": [
     {
-      "label": "Paper PDF (original manuscript)",
+      "label": "Paper PDF (CC BY 4.0)",
       "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation.pdf"
     },
     {
