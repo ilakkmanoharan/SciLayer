@@ -1,0 +1,68 @@
+{
+  "slug": "collatz-finite-parity-precision-quotient-obstruction",
+  "title": "Finite parity precision and a fixed-residue quotient obstruction for shortcut Collatz",
+  "abstract": "For shortcut Collatz, starts congruent modulo 2^k share their first k parities and remain congruent modulo 2^(k-j) after j steps, for every j at most k. For each k at least 1, two positive starts with equal residues modulo 2^k give distinct next residues, ruling out a deterministic one-step map on that fixed partition. We separately give a conditional strict-descent implication for target entry and its Collatz specialization. Lean 4.33.1 checks the five declarations. Universal shortcut Collatz descent remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-finite-parity-precision-quotient-obstruction",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-16",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "parity words",
+    "congruences",
+    "semiconjugacy",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "4c6ca97a28369c08eda15646b12806f78b29553b",
+      "createdAt": "2026-12-16",
+      "summary": "Initial preprint with the finite parity precision theorem, the fixed-residue quotient obstruction, the conditional target-entry implication, and pinned Lean evidence."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-finite-parity-precision-quotient-obstruction/collatz-finite-parity-precision-quotient-obstruction.pdf"
+    },
+    {
+      "label": "Pinned Lean source and proof record",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz"
+    },
+    {
+      "label": "Codespaces axiom report and source hashes",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+    },
+    {
+      "label": "Left to Solve research PR #303804",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+    },
+    {
+      "label": "LemmaPilot PR #41",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41"
+    },
+    {
+      "label": "LemmaLib PR #11",
+      "href": "https://github.com/ilakkmanoharan/lemmalib/pull/11"
+    },
+    {
+      "label": "Prior finite parity-word paper",
+      "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+    }
+  ]
+}

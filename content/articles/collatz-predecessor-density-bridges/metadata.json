@@ -1,0 +1,67 @@
+{
+  "slug": "collatz-predecessor-density-bridges",
+  "title": "Finite-count bridges for Collatz predecessor density",
+  "abstract": "We translate published lower-density results for ordinary Collatz predecessors into exact registered all-cutoff, dyadic, and odd-index finite-count hypotheses. With the fixed-target density input, the remaining nearly universal common-target hypothesis is equivalent to the original conjecture. Lean 4.33.1 checks the bridges and the equivalence with the density inputs stated as hypotheses. Universal convergence remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-predecessor-density-bridges",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-16",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "predecessor density",
+    "finite counts",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "4c6ca97a28369c08eda15646b12806f78b29553b",
+      "createdAt": "2026-12-16",
+      "summary": "Initial preprint with three exact density bridges, the common-target equivalence, and pinned Lean evidence."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-predecessor-density-bridges/collatz-predecessor-density-bridges.pdf"
+    },
+    {
+      "label": "Pinned Lean sources and reproduction script",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge"
+    },
+    {
+      "label": "Codespaces axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge/AXIOMS.txt"
+    },
+    {
+      "label": "Left to Solve research PR #304717",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/304717"
+    },
+    {
+      "label": "LemmaLib PR #10",
+      "href": "https://github.com/ilakkmanoharan/lemmalib/pull/10"
+    },
+    {
+      "label": "Mazur’s published density theorem",
+      "href": "https://www.proofatlas.ai/proofs/artifact.collatz.predecessors_positive_lower_density.v001.html"
+    },
+    {
+      "label": "Lau’s published bounded odd-start density result",
+      "href": "https://hexagonmath.org/2610.00249v2"
+    }
+  ]
+}

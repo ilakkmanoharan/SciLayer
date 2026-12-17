@@ -1,0 +1,64 @@
+{
+  "slug": "collatz-synchronized-seed-quotas",
+  "title": "Synchronized Collatz Seeds with Exact First Hitting Times",
+  "abstract": "A ternary inverse code with six shortcut steps per symbol gives 3^d distinct Collatz seeds at depth d. A code of weight j first reaches 1 in 6d+j+5 ordinary steps. Each 1200k-step shortcut prefix has at most 600k odd inputs. Lean 4.33.1 checks the clocks, odd-input quotas, first-hit formula, same-depth injectivity, and size bounds. The exact stopping-time distribution within each depth follows by counting code words. The results apply to the generated family.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-synchronized-seed-quotas",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-16",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "inverse trees",
+    "first hitting time",
+    "parity count",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "4c6ca97a28369c08eda15646b12806f78b29553b",
+      "createdAt": "2026-12-16",
+      "summary": "Initial preprint with the synchronized seed construction, exact first-hit distribution, and eight audited Lean declarations."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-synchronized-seed-quotas/collatz-synchronized-seed-quotas.pdf"
+    },
+    {
+      "label": "Pinned Lean source and audit script",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota"
+    },
+    {
+      "label": "Codespaces axiom report",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/AXIOMS.txt"
+    },
+    {
+      "label": "Left to Solve research-fork PR #14",
+      "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14"
+    },
+    {
+      "label": "Palomar source PR #1",
+      "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1"
+    },
+    {
+      "label": "Open Collatz first-hit submission",
+      "href": "https://github.com/bruscaj/open-collatz/issues/153"
+    }
+  ]
+}
