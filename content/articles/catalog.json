@@ -85,7 +85,8 @@
       "articles": [
         "the-world-as-a-vector-database",
         "world-as-graph-database-distributed-robotic-intelligence",
-        "distributed-spatial-intelligence-for-tomo"
+        "distributed-spatial-intelligence-for-tomo",
+        "universe-as-computation"
       ]
     },
     {
@@ -94,7 +95,8 @@
       "description": "Essays on ML platform evolution, tooling, and engineering practice outside the core ASRA arc.",
       "order": 8,
       "articles": [
-        "from-databricks-meets-pytorch-to-keras-ai-platform-evolution"
+        "from-databricks-meets-pytorch-to-keras-ai-platform-evolution",
+        "left-to-solve-research-credit"
       ]
     },
     {
@@ -121,21 +123,64 @@
         "lemmapilot-p-versus-np-research",
         "recursive-gpu-splitting-3sat",
         "lemmapilot-pnp-claim-register",
+        "lemmapilot-proof-pieces",
         "beal-normalization-and-branch-interfaces",
-        "beal-local-residue-certificates"
+        "beal-local-residue-certificates",
+        "beal-mod16-fourth-power-reduction",
+        "formal-reductions-strong-bsd-lean",
+        "oeis-a374464-squarefree-members"
       ]
     },
     {
       "id": "collatz-dynamics",
       "title": "Collatz and Discrete Dynamics",
-      "description": "Research on the geometry and arithmetic of Collatz iteration.",
+      "description": "Research on the geometry and arithmetic of Collatz iteration, residue-affine maps, and fractal-inspired cycle-entry conjectures.",
       "order": 11,
       "articles": [
         "collatz-fractal-energy-first-descent",
         "collatz-geometry-parity-and-descent",
         "backward-collatz-fractal-descent",
         "three-dimensional-collatz-descent",
-        "collatz-geometric-descent-research-note"
+        "collatz-geometric-descent-research-note",
+        "collatz-research-record",
+        "collatz-research-survey-and-eight-cycle-conjectures",
+        "analytic-collatz-reductions",
+        "ordinary-collatz-exact-reductions",
+        "collatz-descent-valuation-word-cutoffs",
+        "collatz-orbit-growth-and-cycle-certificates",
+        "collatz-finite-wave-damping",
+        "collatz-tail-density-equivalence",
+        "collatz-predecessor-density-bridges",
+        "collatz-parity-factor-residues",
+        "collatz-repeat-parity",
+        "collatz-parity-witness-counts",
+        "collatz-parity-fractals-lean-15-block-minimum",
+        "collatz-finite-parity-precision-quotient-obstruction",
+        "collatz-four-block-progression-rigidity",
+        "finite-parity-words-collatz-descent",
+        "collatz-synchronized-seed-quotas",
+        "syracuse-inverse-word-source-injection",
+        "adic-geometry-collatz-survivor-trees",
+        "arithmetic-geometry-collatz-dynamics",
+        "fractal-structure-exceptional-trajectories",
+        "periodic-orbits-residue-affine-zeta",
+        "formal-certificate-architecture-residue-affine-descent",
+        "tensor-powers-polynomial-energies-descent",
+        "collatz-curvature-and-ternary-seven-cycle",
+        "ternary-seven-cycle-least-period",
+        "ternary-mixed-block-descent",
+        "hilbert-affine-rigidity",
+        "three-fractal-inspired-collatz-maps",
+        "seven-fractal-inspired-collatz-maps",
+        "twelve-fractal-inspired-collatz-type-maps",
+        "twenty-nine-fractal-cycle-conjectures",
+        "fifty-nine-fractal-cycle-entry-conjectures",
+        "17-of-35-cantor-cycle-entry",
+        "19-of-39-cantor-cycle-entry",
+        "23-of-47-cantor-cycle-entry",
+        "quadratic-koch-cycle-entry",
+        "revised-peano-cycle-entry",
+        "review-decisions-cycle-entry-and-lean-evidence"
       ]
     },
     {
