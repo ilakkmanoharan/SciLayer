@@ -63,6 +63,10 @@
     {
       "label": "Prior finite parity-word paper",
       "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+    },
+    {
+      "label": "Formal Papers 2026 submission #59",
+      "href": "https://github.com/google-deepmind/formal-papers-2026/pull/59"
     }
   ]
 }

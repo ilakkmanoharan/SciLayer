@@ -49,6 +49,10 @@
     {
       "label": "TernarySevenCycle.lean",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+    },
+    {
+      "label": "Formal Papers 2026 submission #58",
+      "href": "https://github.com/google-deepmind/formal-papers-2026/pull/58"
     }
   ]
 }
