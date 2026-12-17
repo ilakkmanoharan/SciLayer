@@ -59,6 +59,10 @@
     {
       "label": "Zenodo version 1 DOI",
       "href": "https://doi.org/10.5281/zenodo.25139713"
+    },
+    {
+      "label": "Formal Papers 2026 submission #61",
+      "href": "https://github.com/google-deepmind/formal-papers-2026/pull/61"
     }
   ]
 }
