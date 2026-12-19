@@ -1,11 +1,11 @@
 {
   "slug": "universe-as-computation",
   "title": "The Universe as Computation",
-  "abstract": "Can the physical universe be understood as a system that processes information through its own laws, rather than as a collection of independent material objects or a simulation running on an external computer? This paper develops an information–geometric research framework connecting quantum field theory, the speculative possibility of fundamental strings, tensor representations, general relativity, genetic information, and biological morphogenesis. In this framework, physical laws define permissible transformations, quantum states carry physical information, geometric tensors describe relationships, and biological structures arise through local interactions constrained by inherited instructions and environmental signals. The motivating phrase “Let there be light” is treated as a philosophical metaphor for initialization, not as a scientific hypothesis about a literal prompt or programmer. We distinguish the established physics of stress-energy and spacetime curvature from the conjecture that both could emerge from a deeper informational substrate. A quantitative Earth–Mars comparison illustrates why gravitational effects depend on mass distribution and geometry, not the hypothetical weight of abstract tensors. We formulate a finite-state theorem identifying when a macroscopic description closes under microscopic dynamics, and report a simple, reproducible reaction-diffusion-inspired illustration of spatial pattern formation under an unchanged genetic decision rule. Finally, we propose explicit benchmark hypotheses, falsification criteria, and a staged mathematical and computational research program. The aim is not to claim a new theory of everything, but to establish a rigorous path for investigating how information, energy, geometry, and organization connect across physical and biological scales.",
+  "abstract": "Version 2 expands the initial information-geometric research program into 112 independently reviewable UAC mathematical modules, covering deterministic and stochastic predictive closure, approximate error bounds, finite quantum and tensor interfaces, relational geometry, gravity, diffusion-decay developmental models, symbolic dynamics, Collatz reductions, and open physical and biological hypotheses. The 109-page monograph includes definitions, assumptions, derivations, conditional reductions, explicit acceptance criteria, Lean excerpts and the complete Lean source. In Lean 4.33.1 with pinned Mathlib, 97 named theorem declarations (including helpers) compiled; six finite certificates use native decision and its additional compiler-trust axioms. The 112 modules are separately classified as 37 checked core mathematical results, 2 native finite-certificate modules, 29 partial or conditional proof modules, 17 checked definition/interface modules, 17 statement/interface-only modules and 10 open hypothesis modules. Independent exact rational tests reproduce all 240 toy-model fate classifications, planetary ratios and finite partition checks. This is an AI-assisted conceptual research preprint, not a peer-reviewed or experimentally validated physical unification, nor a proof of Collatz.",
   "articleType": "Concept Paper",
-  "version": 1,
+  "version": 2,
   "status": "published_preprint",
-  "license": "CC-BY-4.0",
+  "license": "All rights reserved (Version 2)",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/universe-as-computation",
   "journal": "SciLayer Systems",
   "publishedAt": "2026-12-16",
@@ -30,7 +30,7 @@
       "affiliation": "Independent Researcher, Naperville, Illinois, USA"
     }
   ],
-  "manuscriptFile": "manuscript.md",
+  "manuscriptFile": "manuscript-v2.md",
   "versions": [
     {
       "version": 1,
@@ -38,16 +38,47 @@
       "commit": "content-v1",
       "createdAt": "2026-12-16",
       "summary": "Initial conceptual preprint; mathematical closure argument, illustrative numerical model, and open research hypotheses. AI-assisted drafting disclosed in manuscript; not peer reviewed or Lean verified."
+    },
+    {
+      "version": 2,
+      "manuscriptFile": "manuscript-v2.md",
+      "commit": "4ca2119f49b55d34842d5298feba9bd738eab527",
+      "createdAt": "2026-12-19",
+      "summary": "Expanded 109-page research monograph: all 112 UAC modules, 97 compiled Lean declarations including helpers, complete source and audit, explicit partial proof and open hypothesis classifications, exact rational reproducibility. Version 2 is all rights reserved; this does not purport to revoke any earlier license."
     }
   ],
   "repositoryLinks": [
     {
-      "label": "Paper PDF (CC BY 4.0)",
+      "label": "Version 2 — full expanded PDF (109 pages)",
+      "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2.pdf"
+    },
+    {
+      "label": "Version 2 — complete source and reproducibility package",
+      "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2_Source.zip"
+    },
+    {
+      "label": "Version 2 — canonical Lean source",
+      "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2.lean"
+    },
+    {
+      "label": "Version 2 — Lean axiom and compilation audit",
+      "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2_Lean_Audit.txt"
+    },
+    {
+      "label": "Version 2 — 112-module verification manifest (pinned evidence commit)",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4ca2119f49b55d34842d5298feba9bd738eab527/content/articles/universe-as-computation/status-v2.json"
+    },
+    {
+      "label": "Version 1 — original conceptual PDF",
       "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation.pdf"
     },
     {
-      "label": "Reproduce morphogen model (Python)",
-      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/universe-as-computation/reproduce_morphogen.py"
+      "label": "Version 1 — original manuscript and historical metadata",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/278ce8ca7829e3086824b6bb3c0adc79187d1a07/content/articles/universe-as-computation"
+    },
+    {
+      "label": "Version 1 — original morphogen script",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/278ce8ca7829e3086824b6bb3c0adc79187d1a07/content/articles/universe-as-computation/reproduce_morphogen.py"
     }
   ]
 }
