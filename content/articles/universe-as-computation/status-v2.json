@@ -1,0 +1,3156 @@
+{
+  "version": 2,
+  "counts": {
+    "D": 17,
+    "K": 37,
+    "P": 29,
+    "S": 17,
+    "H": 10,
+    "N": 2
+  },
+  "theorem_declarations": 97,
+  "native_theorems": [
+    "uac079_a",
+    "uac079_b",
+    "uac079_c",
+    "uac063",
+    "uac025_good",
+    "uac025_bad"
+  ],
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_sha256": "6ada1e577e8b1c81d32a9a81d25819ef1494fcfce022185093c70d862a4b1cb1",
+  "prs": [
+    {
+      "id": "UAC-001",
+      "title": "Typed multiscale state spaces",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a75.1",
+      "dependencies": [],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-001-typed-multiscale-state-spaces.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "System",
+        "ScaleFamily",
+        "CoarseLink",
+        "Observable"
+      ],
+      "declared_source_lines": {
+        "System": [
+          17,
+          19
+        ],
+        "ScaleFamily": [
+          956,
+          956
+        ],
+        "CoarseLink": [
+          957,
+          960
+        ],
+        "Observable": [
+          961,
+          962
+        ]
+      }
+    },
+    {
+      "id": "UAC-002",
+      "title": "Initial state and deterministic trajectory",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a71, \u00a72.1, \u00a79",
+      "dependencies": [
+        "UAC-001"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-002-initial-state-and-deterministic-trajectory.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "trajectory",
+        "uac002",
+        "trajectory_add"
+      ],
+      "declared_source_lines": {
+        "trajectory": [
+          20,
+          23
+        ],
+        "uac002": [
+          24,
+          29
+        ],
+        "trajectory_add": [
+          1077,
+          1082
+        ]
+      }
+    },
+    {
+      "id": "UAC-003",
+      "title": "Exact deterministic factor maps (commuting square)",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a75.1",
+      "dependencies": [
+        "UAC-001"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-003-exact-deterministic-factor-maps-commuting-square.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "ExactFactor",
+        "Congruence"
+      ],
+      "declared_source_lines": {
+        "ExactFactor": [
+          30,
+          32
+        ],
+        "Congruence": [
+          33,
+          35
+        ]
+      }
+    },
+    {
+      "id": "UAC-004",
+      "title": "Congruence iff quotient update exists",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.1",
+      "dependencies": [
+        "UAC-003"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-004-congruence-iff-quotient-update-exists.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac004"
+      ],
+      "declared_source_lines": {
+        "uac004": [
+          36,
+          51
+        ]
+      }
+    },
+    {
+      "id": "UAC-005",
+      "title": "One-step factorization implies all finite-time projection identities",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a75.1\u20135.2",
+      "dependencies": [
+        "UAC-002",
+        "UAC-003"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-005-one-step-factorization-implies-all-finite-time-projection-identities.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac005"
+      ],
+      "declared_source_lines": {
+        "uac005": [
+          52,
+          61
+        ]
+      }
+    },
+    {
+      "id": "UAC-006",
+      "title": "Composition of exact scale transitions",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.1",
+      "dependencies": [
+        "UAC-003",
+        "UAC-005"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-006-composition-of-exact-scale-transitions.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac006"
+      ],
+      "declared_source_lines": {
+        "uac006": [
+          62,
+          65
+        ]
+      }
+    },
+    {
+      "id": "UAC-007",
+      "title": "Observable factorization and predictive equivalence",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.1, \u00a77 H1",
+      "dependencies": [
+        "UAC-003",
+        "UAC-005"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-007-observable-factorization-and-predictive-equivalence.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac007"
+      ],
+      "declared_source_lines": {
+        "uac007": [
+          66,
+          70
+        ]
+      }
+    },
+    {
+      "id": "UAC-008",
+      "title": "Reachability and cycle images under factor maps",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a76, \u00a77 H4",
+      "dependencies": [
+        "UAC-005"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-008-reachability-and-cycle-images-under-factor-maps.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac008",
+        "uac010"
+      ],
+      "declared_source_lines": {
+        "uac008": [
+          71,
+          75
+        ],
+        "uac010": [
+          88,
+          92
+        ]
+      }
+    },
+    {
+      "id": "UAC-009",
+      "title": "Finite deterministic recurrence and eventual periodicity",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a76",
+      "dependencies": [
+        "UAC-002"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-009-finite-deterministic-recurrence-and-eventual-periodicity.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac009_repeat",
+        "uac009_period"
+      ],
+      "declared_source_lines": {
+        "uac009_repeat": [
+          76,
+          87
+        ],
+        "uac009_period": [
+          1083,
+          1095
+        ]
+      }
+    },
+    {
+      "id": "UAC-010",
+      "title": "Finite quotient with exact reachability certificate",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a75.1, \u00a78",
+      "dependencies": [
+        "UAC-004",
+        "UAC-005",
+        "UAC-007",
+        "UAC-009"
+      ],
+      "group": "A. Deterministic systems, symbolic dynamics and scale maps (001\u2013010)",
+      "file": "PRs/UAC-010-finite-quotient-with-exact-reachability-certificate.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac010"
+      ],
+      "declared_source_lines": {
+        "uac010": [
+          88,
+          92
+        ]
+      }
+    },
+    {
+      "id": "UAC-011",
+      "title": "Finite probability vector and row-stochastic transition kernel",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-011-finite-probability-vector-and-row-stochastic-transition-kernel.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "Prob",
+        "Kernel",
+        "evolve",
+        "comp"
+      ],
+      "declared_source_lines": {
+        "Prob": [
+          115,
+          115
+        ],
+        "Kernel": [
+          116,
+          116
+        ],
+        "evolve": [
+          117,
+          117
+        ],
+        "comp": [
+          118,
+          119
+        ]
+      }
+    },
+    {
+      "id": "UAC-012",
+      "title": "Stochastic evolution preserves normalization and positivity",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-011"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-012-stochastic-evolution-preserves-normalization-and-positivity.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac012"
+      ],
+      "declared_source_lines": {
+        "uac012": [
+          120,
+          129
+        ]
+      }
+    },
+    {
+      "id": "UAC-013",
+      "title": "Pushforward distribution along a finite coarse map",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.1\u20135.2",
+      "dependencies": [
+        "UAC-011"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-013-pushforward-distribution-along-a-finite-coarse-map.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "indicator",
+        "push",
+        "indicator_kernel",
+        "uac013",
+        "uac013_comp"
+      ],
+      "declared_source_lines": {
+        "indicator": [
+          130,
+          131
+        ],
+        "push": [
+          132,
+          133
+        ],
+        "indicator_kernel": [
+          134,
+          142
+        ],
+        "uac013": [
+          143,
+          145
+        ],
+        "uac013_comp": [
+          265,
+          273
+        ]
+      }
+    },
+    {
+      "id": "UAC-014",
+      "title": "Projected microscopic transition rows and lumpability predicate",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-011",
+        "UAC-013"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-014-projected-microscopic-transition-rows-and-lumpability-predicate.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "Row",
+        "Lumpable"
+      ],
+      "declared_source_lines": {
+        "Row": [
+          156,
+          156
+        ],
+        "Lumpable": [
+          157,
+          159
+        ]
+      }
+    },
+    {
+      "id": "UAC-015",
+      "title": "Representative-independent macro kernel",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-014"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-015-representative-independent-macro-kernel.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac015"
+      ],
+      "declared_source_lines": {
+        "uac015": [
+          160,
+          170
+        ]
+      }
+    },
+    {
+      "id": "UAC-016",
+      "title": "One-step intertwining of microscopic and macroscopic distributions",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-012",
+        "UAC-013",
+        "UAC-015"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-016-one-step-intertwining-of-microscopic-and-macroscopic-distributions.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac016"
+      ],
+      "declared_source_lines": {
+        "uac016": [
+          171,
+          182
+        ]
+      }
+    },
+    {
+      "id": "UAC-017",
+      "title": "All-time projection theorem",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-016"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-017-all-time-projection-theorem.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac017"
+      ],
+      "declared_source_lines": {
+        "uac017": [
+          183,
+          188
+        ]
+      }
+    },
+    {
+      "id": "UAC-018",
+      "title": "One-step closure necessity using point masses",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-013",
+        "UAC-014"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-018-one-step-closure-necessity-using-point-masses.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac018"
+      ],
+      "declared_source_lines": {
+        "uac018": [
+          189,
+          210
+        ]
+      }
+    },
+    {
+      "id": "UAC-019",
+      "title": "Strong lumpability iff exact predictive closure",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-015",
+        "UAC-016",
+        "UAC-018"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-019-strong-lumpability-iff-exact-predictive-closure.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac019"
+      ],
+      "declared_source_lines": {
+        "uac019": [
+          211,
+          230
+        ]
+      }
+    },
+    {
+      "id": "UAC-020",
+      "title": "Path probability and the macro Markov property",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2",
+      "dependencies": [
+        "UAC-011",
+        "UAC-014",
+        "UAC-015"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-020-path-probability-and-the-macro-markov-property.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac020"
+      ],
+      "declared_source_lines": {
+        "uac020": [
+          830,
+          833
+        ]
+      }
+    },
+    {
+      "id": "UAC-021",
+      "title": "Composition of stochastic kernels and matrix powers",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2, \u00a78",
+      "dependencies": [
+        "UAC-011",
+        "UAC-012"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-021-composition-of-stochastic-kernels-and-matrix-powers.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac021_assoc",
+        "uac021_kernel"
+      ],
+      "declared_source_lines": {
+        "uac021_assoc": [
+          146,
+          152
+        ],
+        "uac021_kernel": [
+          153,
+          155
+        ]
+      }
+    },
+    {
+      "id": "UAC-022",
+      "title": "Composition of strongly lumpable scales",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.1, \u00a75.2",
+      "dependencies": [
+        "UAC-016",
+        "UAC-021"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-022-composition-of-strongly-lumpable-scales.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac022",
+        "uac013_comp"
+      ],
+      "declared_source_lines": {
+        "uac022": [
+          274,
+          284
+        ],
+        "uac013_comp": [
+          265,
+          273
+        ]
+      }
+    },
+    {
+      "id": "UAC-023",
+      "title": "Stationary distribution projection",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.2, \u00a77 H4",
+      "dependencies": [
+        "UAC-016"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-023-stationary-distribution-projection.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac023",
+        "uac017"
+      ],
+      "declared_source_lines": {
+        "uac023": [
+          231,
+          234
+        ],
+        "uac017": [
+          183,
+          188
+        ]
+      }
+    },
+    {
+      "id": "UAC-024",
+      "title": "Partition refinement algorithm for coarsest compatible refinement",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a75.2, \u00a78",
+      "dependencies": [
+        "UAC-014",
+        "UAC-019"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-024-partition-refinement-algorithm-for-coarsest-compatible-refinement.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "Refinement",
+        "StablePartition",
+        "CoarsestStable"
+      ],
+      "declared_source_lines": {
+        "Refinement": [
+          963,
+          964
+        ],
+        "StablePartition": [
+          965,
+          968
+        ],
+        "CoarsestStable": [
+          969,
+          973
+        ]
+      }
+    },
+    {
+      "id": "UAC-025",
+      "title": "Executable rational lumpability checker and failure witness",
+      "category": "Verification",
+      "status": "Proposed executable/Lean certificate; not a compiled Lean result.",
+      "paper_section": "\u00a75.2, \u00a78",
+      "dependencies": [
+        "UAC-014",
+        "UAC-019"
+      ],
+      "group": "B. Exact finite stochastic coarse-graining (011\u2013025)",
+      "file": "PRs/UAC-025-executable-rational-lumpability-checker-and-failure-witness.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "checkPartition",
+        "uac025",
+        "uac025_good",
+        "uac025_bad"
+      ],
+      "declared_source_lines": {
+        "checkPartition": [
+          798,
+          799
+        ],
+        "uac025": [
+          800,
+          810
+        ],
+        "uac025_good": [
+          1128,
+          1128
+        ],
+        "uac025_bad": [
+          1129,
+          1131
+        ]
+      }
+    },
+    {
+      "id": "UAC-026",
+      "title": "Total variation distance for finite distributions",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-011"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-026-total-variation-distance-for-finite-distributions.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "TV"
+      ],
+      "declared_source_lines": {
+        "TV": [
+          235,
+          235
+        ]
+      }
+    },
+    {
+      "id": "UAC-027",
+      "title": "Total variation is a bounded metric",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-026"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-027-total-variation-is-a-bounded-metric.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "tv_nonneg",
+        "tv_symm",
+        "tv_triangle",
+        "tv_zero_iff",
+        "uac027_bound"
+      ],
+      "declared_source_lines": {
+        "tv_nonneg": [
+          236,
+          238
+        ],
+        "tv_symm": [
+          239,
+          241
+        ],
+        "tv_triangle": [
+          242,
+          247
+        ],
+        "tv_zero_iff": [
+          285,
+          296
+        ],
+        "uac027_bound": [
+          248,
+          257
+        ]
+      }
+    },
+    {
+      "id": "UAC-028",
+      "title": "Mixture convexity inequality",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-026"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-028-mixture-convexity-inequality.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac028"
+      ],
+      "declared_source_lines": {
+        "uac028": [
+          302,
+          323
+        ]
+      }
+    },
+    {
+      "id": "UAC-029",
+      "title": "Data processing by finite pushforward",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-013",
+        "UAC-026"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-029-data-processing-by-finite-pushforward.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac029"
+      ],
+      "declared_source_lines": {
+        "uac029": [
+          344,
+          346
+        ]
+      }
+    },
+    {
+      "id": "UAC-030",
+      "title": "Markov kernel contraction in total variation",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-012",
+        "UAC-026"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-030-markov-kernel-contraction-in-total-variation.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac030"
+      ],
+      "declared_source_lines": {
+        "uac030": [
+          324,
+          343
+        ]
+      }
+    },
+    {
+      "id": "UAC-031",
+      "title": "Fiber diameter as certified closure defect",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-014",
+        "UAC-026",
+        "UAC-027"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-031-fiber-diameter-as-certified-closure-defect.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "EpsLumpable",
+        "FiberBound"
+      ],
+      "declared_source_lines": {
+        "EpsLumpable": [
+          258,
+          260
+        ],
+        "FiberBound": [
+          974,
+          977
+        ]
+      }
+    },
+    {
+      "id": "UAC-032",
+      "title": "Approximate macro kernel by representative or mixture",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-015",
+        "UAC-028",
+        "UAC-031"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-032-approximate-macro-kernel-by-representative-or-mixture.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac032"
+      ],
+      "declared_source_lines": {
+        "uac032": [
+          261,
+          264
+        ]
+      }
+    },
+    {
+      "id": "UAC-033",
+      "title": "One-step approximate projection identity",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-028",
+        "UAC-032"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-033-one-step-approximate-projection-identity.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac033",
+        "uac033_bound"
+      ],
+      "declared_source_lines": {
+        "uac033": [
+          355,
+          369
+        ],
+        "uac033_bound": [
+          347,
+          354
+        ]
+      }
+    },
+    {
+      "id": "UAC-034",
+      "title": "Accumulated finite-time prediction error",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-012",
+        "UAC-027",
+        "UAC-030",
+        "UAC-033"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-034-accumulated-finite-time-prediction-error.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac034",
+        "uac034_finite"
+      ],
+      "declared_source_lines": {
+        "uac034": [
+          415,
+          425
+        ],
+        "uac034_finite": [
+          467,
+          493
+        ]
+      }
+    },
+    {
+      "id": "UAC-035",
+      "title": "Refined error bound under a contractive macro kernel",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3, \u00a77 H1",
+      "dependencies": [
+        "UAC-030",
+        "UAC-034"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-035-refined-error-bound-under-a-contractive-macro-kernel.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac035"
+      ],
+      "declared_source_lines": {
+        "uac035": [
+          426,
+          443
+        ]
+      }
+    },
+    {
+      "id": "UAC-036",
+      "title": "Bounded-observable prediction error from TV",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3, \u00a77 H1",
+      "dependencies": [
+        "UAC-026",
+        "UAC-034"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-036-bounded-observable-prediction-error-from-tv.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac036"
+      ],
+      "declared_source_lines": {
+        "uac036": [
+          370,
+          395
+        ]
+      }
+    },
+    {
+      "id": "UAC-037",
+      "title": "Exact rational approximation certificate and witness",
+      "category": "Verification",
+      "status": "Proposed executable/Lean certificate; not a compiled Lean result.",
+      "paper_section": "\u00a75.3, \u00a78",
+      "dependencies": [
+        "UAC-031",
+        "UAC-033",
+        "UAC-034"
+      ],
+      "group": "C. Approximate closure, certified error and compression (026\u2013037)",
+      "file": "PRs/UAC-037-exact-rational-approximation-certificate-and-witness.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "ApproxCertificate"
+      ],
+      "declared_source_lines": {
+        "ApproxCertificate": [
+          978,
+          981
+        ]
+      }
+    },
+    {
+      "id": "UAC-038",
+      "title": "Finite information measures and support conventions",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a72.1, \u00a75.3",
+      "dependencies": [
+        "UAC-011"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-038-finite-information-measures-and-support-conventions.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "entropy",
+        "jointEntropy",
+        "mutualInfo"
+      ],
+      "declared_source_lines": {
+        "entropy": [
+          985,
+          985
+        ],
+        "jointEntropy": [
+          986,
+          987
+        ],
+        "mutualInfo": [
+          988,
+          989
+        ]
+      }
+    },
+    {
+      "id": "UAC-039",
+      "title": "Finite entropy under deterministic relabeling",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-013",
+        "UAC-038"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-039-finite-entropy-under-deterministic-relabeling.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "EntropyMonotoneTarget"
+      ],
+      "declared_source_lines": {
+        "EntropyMonotoneTarget": [
+          990,
+          991
+        ]
+      }
+    },
+    {
+      "id": "UAC-040",
+      "title": "Data processing for deterministic statistics",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.1, \u00a75.3",
+      "dependencies": [
+        "UAC-038",
+        "UAC-039"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-040-data-processing-for-deterministic-statistics.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "DataProcessingTarget"
+      ],
+      "declared_source_lines": {
+        "DataProcessingTarget": [
+          994,
+          996
+        ]
+      }
+    },
+    {
+      "id": "UAC-041",
+      "title": "Predictive sufficiency via conditional independence",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a75.3",
+      "dependencies": [
+        "UAC-038",
+        "UAC-040"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-041-predictive-sufficiency-via-conditional-independence.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "PredictivelySufficient"
+      ],
+      "declared_source_lines": {
+        "PredictivelySufficient": [
+          997,
+          999
+        ]
+      }
+    },
+    {
+      "id": "UAC-042",
+      "title": "Finite quantum state and density matrix",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a72.1",
+      "dependencies": [],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-042-finite-quantum-state-and-density-matrix.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "Density",
+        "adjoint",
+        "trace"
+      ],
+      "declared_source_lines": {
+        "Density": [
+          1010,
+          1012
+        ],
+        "adjoint": [
+          1007,
+          1007
+        ],
+        "trace": [
+          1008,
+          1008
+        ]
+      }
+    },
+    {
+      "id": "UAC-043",
+      "title": "Unitary evolution preserves quantum state invariants",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.1",
+      "dependencies": [
+        "UAC-042"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-043-unitary-evolution-preserves-quantum-state-invariants.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "Unitary",
+        "Density"
+      ],
+      "declared_source_lines": {
+        "Unitary": [
+          1013,
+          1014
+        ],
+        "Density": [
+          1010,
+          1012
+        ]
+      }
+    },
+    {
+      "id": "UAC-044",
+      "title": "Kraus channel preserves density operators",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.1",
+      "dependencies": [
+        "UAC-042"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-044-kraus-channel-preserves-density-operators.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "KrausComplete",
+        "KrausMap",
+        "KrausPreservesTarget"
+      ],
+      "declared_source_lines": {
+        "KrausComplete": [
+          1015,
+          1016
+        ],
+        "KrausMap": [
+          1017,
+          1018
+        ],
+        "KrausPreservesTarget": [
+          1019,
+          1021
+        ]
+      }
+    },
+    {
+      "id": "UAC-045",
+      "title": "Composition of finite quantum channels",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.1, \u00a75.1",
+      "dependencies": [
+        "UAC-044"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-045-composition-of-finite-quantum-channels.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "KrausMap",
+        "KrausComplete"
+      ],
+      "declared_source_lines": {
+        "KrausMap": [
+          1017,
+          1018
+        ],
+        "KrausComplete": [
+          1015,
+          1016
+        ]
+      }
+    },
+    {
+      "id": "UAC-046",
+      "title": "Quantum exact coarse-graining through commuting channels",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a72.1, \u00a75.1",
+      "dependencies": [
+        "UAC-044",
+        "UAC-045"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-046-quantum-exact-coarse-graining-through-commuting-channels.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac046",
+        "ExactFactor"
+      ],
+      "declared_source_lines": {
+        "uac046": [
+          812,
+          815
+        ],
+        "ExactFactor": [
+          30,
+          32
+        ]
+      }
+    },
+    {
+      "id": "UAC-047",
+      "title": "Finite relational quantum coarse-graining with guarantees",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a77 H1,H3",
+      "dependencies": [
+        "UAC-042",
+        "UAC-043",
+        "UAC-044",
+        "UAC-045",
+        "UAC-046"
+      ],
+      "group": "D. Information and finite quantum dynamics (038\u2013047)",
+      "file": "PRs/UAC-047-finite-relational-quantum-coarse-graining-with-guarantees.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "QuantumCompression"
+      ],
+      "declared_source_lines": {
+        "QuantumCompression": [
+          865,
+          868
+        ]
+      }
+    },
+    {
+      "id": "UAC-048",
+      "title": "Finite tensor networks as contracted arrays",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a72.3, \u00a75.1",
+      "dependencies": [],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-048-finite-tensor-networks-as-contracted-arrays.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "TensorEvaluation",
+        "contract"
+      ],
+      "declared_source_lines": {
+        "TensorEvaluation": [
+          1025,
+          1026
+        ],
+        "contract": [
+          501,
+          502
+        ]
+      }
+    },
+    {
+      "id": "UAC-049",
+      "title": "Contraction order invariance for finite networks",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.3",
+      "dependencies": [
+        "UAC-048"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-049-contraction-order-invariance-for-finite-networks.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac049"
+      ],
+      "declared_source_lines": {
+        "uac049": [
+          503,
+          503
+        ]
+      }
+    },
+    {
+      "id": "UAC-050",
+      "title": "Matrix product representation and cut-rank bound",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.3",
+      "dependencies": [
+        "UAC-048",
+        "UAC-049"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-050-matrix-product-representation-and-cut-rank-bound.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "BondFactorization"
+      ],
+      "declared_source_lines": {
+        "BondFactorization": [
+          1027,
+          1028
+        ]
+      }
+    },
+    {
+      "id": "UAC-051",
+      "title": "Tensor-network gauge invariance on an internal bond",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.3",
+      "dependencies": [
+        "UAC-048",
+        "UAC-049"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-051-tensor-network-gauge-invariance-on-an-internal-bond.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac051",
+        "uac048_assoc"
+      ],
+      "declared_source_lines": {
+        "uac051": [
+          919,
+          921
+        ],
+        "uac048_assoc": [
+          1115,
+          1123
+        ]
+      }
+    },
+    {
+      "id": "UAC-052",
+      "title": "Low-rank approximation with certified observable error",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a72.3, \u00a77 H1",
+      "dependencies": [
+        "UAC-048",
+        "UAC-050"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-052-low-rank-approximation-with-certified-observable-error.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "LowRankErrorTarget"
+      ],
+      "declared_source_lines": {
+        "LowRankErrorTarget": [
+          1134,
+          1136
+        ]
+      }
+    },
+    {
+      "id": "UAC-053",
+      "title": "Relational graph and distance reconstruction candidates",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a72.3, \u00a73.3, \u00a77 H3",
+      "dependencies": [],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-053-relational-graph-and-distance-reconstruction-candidates.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "PathLength",
+        "ShortestPathSpec"
+      ],
+      "declared_source_lines": {
+        "PathLength": [
+          1036,
+          1038
+        ],
+        "ShortestPathSpec": [
+          1039,
+          1042
+        ]
+      }
+    },
+    {
+      "id": "UAC-054",
+      "title": "Shortest-path metric from positive weighted graph",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a73.3, \u00a77 H3",
+      "dependencies": [
+        "UAC-053"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-054-shortest-path-metric-from-positive-weighted-graph.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "GraphMetricAxioms",
+        "ShortestPathSpec"
+      ],
+      "declared_source_lines": {
+        "GraphMetricAxioms": [
+          1033,
+          1035
+        ],
+        "ShortestPathSpec": [
+          1039,
+          1042
+        ]
+      }
+    },
+    {
+      "id": "UAC-055",
+      "title": "Euclidean distance from a Gram matrix",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.3, \u00a77 H3",
+      "dependencies": [],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-055-euclidean-distance-from-a-gram-matrix.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac055_gram",
+        "uac055_scalar"
+      ],
+      "declared_source_lines": {
+        "uac055_gram": [
+          790,
+          793
+        ],
+        "uac055_scalar": [
+          789,
+          789
+        ]
+      }
+    },
+    {
+      "id": "UAC-056",
+      "title": "Correlation alone cannot guarantee metric reconstruction",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.3, \u00a77 H3",
+      "dependencies": [
+        "UAC-038",
+        "UAC-053"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-056-correlation-alone-cannot-guarantee-metric-reconstruction.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac056"
+      ],
+      "declared_source_lines": {
+        "uac056": [
+          533,
+          534
+        ]
+      }
+    },
+    {
+      "id": "UAC-057",
+      "title": "Identifiability of effective geometry from relational observables",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a72.3, \u00a73.3, \u00a77 H3",
+      "dependencies": [
+        "UAC-053",
+        "UAC-054",
+        "UAC-055",
+        "UAC-056"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-057-identifiability-of-effective-geometry-from-relational-observables.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "GeometryIdentifiable"
+      ],
+      "declared_source_lines": {
+        "GeometryIdentifiable": [
+          869,
+          872
+        ]
+      }
+    },
+    {
+      "id": "UAC-058",
+      "title": "Metric dynamics and continuum-limit reconstruction",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a73.3, \u00a77 H3",
+      "dependencies": [
+        "UAC-054",
+        "UAC-057"
+      ],
+      "group": "E. Tensor representations and relational geometry (048\u2013058)",
+      "file": "PRs/UAC-058-metric-dynamics-and-continuum-limit-reconstruction.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "LimitCompatible"
+      ],
+      "declared_source_lines": {
+        "LimitCompatible": [
+          873,
+          877
+        ]
+      }
+    },
+    {
+      "id": "UAC-059",
+      "title": "Coordinate tensor transformations and metric data",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a72.3, \u00a73.1",
+      "dependencies": [
+        "UAC-048"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-059-coordinate-tensor-transformations-and-metric-data.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "MetricChange"
+      ],
+      "declared_source_lines": {
+        "MetricChange": [
+          1137,
+          1137
+        ]
+      }
+    },
+    {
+      "id": "UAC-060",
+      "title": "Scalar invariance of contraction under basis changes",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.3, \u00a73.1",
+      "dependencies": [
+        "UAC-059"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-060-scalar-invariance-of-contraction-under-basis-changes.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac060"
+      ],
+      "declared_source_lines": {
+        "uac060": [
+          922,
+          924
+        ]
+      }
+    },
+    {
+      "id": "UAC-061",
+      "title": "Stress-energy, metric, Ricci and Einstein tensor interface",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a73.1",
+      "dependencies": [
+        "UAC-059"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-061-stress-energy-metric-ricci-and-einstein-tensor-interface.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "EinsteinComponent",
+        "curvature",
+        "ricci"
+      ],
+      "declared_source_lines": {
+        "EinsteinComponent": [
+          1047,
+          1049
+        ],
+        "curvature": [
+          777,
+          778
+        ],
+        "ricci": [
+          779,
+          780
+        ]
+      }
+    },
+    {
+      "id": "UAC-062",
+      "title": "Trace reversal of the four-dimensional Einstein equation",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a73.1",
+      "dependencies": [
+        "UAC-061"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-062-trace-reversal-of-the-four-dimensional-einstein-equation.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac062",
+        "uac062_tensor"
+      ],
+      "declared_source_lines": {
+        "uac062": [
+          509,
+          511
+        ],
+        "uac062_tensor": [
+          512,
+          518
+        ]
+      }
+    },
+    {
+      "id": "UAC-063",
+      "title": "Vacuum Ricci does not imply zero full curvature (algebraic model)",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a73.1",
+      "dependencies": [
+        "UAC-061"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-063-vacuum-ricci-does-not-imply-zero-full-curvature-algebraic-model.md",
+      "verification_status": "Finite native-decision certificate checked",
+      "status_code": "N",
+      "lean_declarations": [
+        "sectionWeight",
+        "curvature",
+        "ricci",
+        "uac063"
+      ],
+      "declared_source_lines": {
+        "sectionWeight": [
+          772,
+          776
+        ],
+        "curvature": [
+          777,
+          778
+        ],
+        "ricci": [
+          779,
+          780
+        ],
+        "uac063": [
+          781,
+          787
+        ]
+      }
+    },
+    {
+      "id": "UAC-064",
+      "title": "Vacuum gravity compatibility obligations for emergent models",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a73.1, \u00a73.3",
+      "dependencies": [
+        "UAC-061",
+        "UAC-062",
+        "UAC-063"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-064-vacuum-gravity-compatibility-obligations-for-emergent-models.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac062",
+        "uac063",
+        "GravityObligations"
+      ],
+      "declared_source_lines": {
+        "uac062": [
+          509,
+          511
+        ],
+        "uac063": [
+          781,
+          787
+        ],
+        "GravityObligations": [
+          878,
+          884
+        ]
+      }
+    },
+    {
+      "id": "UAC-065",
+      "title": "Spherical Newtonian surface-gravity identity",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a73.2",
+      "dependencies": [],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-065-spherical-newtonian-surface-gravity-identity.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac065"
+      ],
+      "declared_source_lines": {
+        "uac065": [
+          519,
+          525
+        ]
+      }
+    },
+    {
+      "id": "UAC-066",
+      "title": "Earth\u2013Mars gravity ratio from paper data",
+      "category": "Verification",
+      "status": "Proposed executable/Lean certificate; not a compiled Lean result.",
+      "paper_section": "\u00a73.2",
+      "dependencies": [
+        "UAC-065"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-066-earth-mars-gravity-ratio-from-paper-data.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "gravityRatio",
+        "uac066"
+      ],
+      "declared_source_lines": {
+        "gravityRatio": [
+          526,
+          526
+        ],
+        "uac066": [
+          528,
+          529
+        ]
+      }
+    },
+    {
+      "id": "UAC-067",
+      "title": "Distinguish gravitational acceleration and tidal gradient",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a73.2",
+      "dependencies": [
+        "UAC-065"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-067-distinguish-gravitational-acceleration-and-tidal-gradient.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "tidalRatio",
+        "uac067_numeric",
+        "TidalIdentityTarget"
+      ],
+      "declared_source_lines": {
+        "tidalRatio": [
+          527,
+          527
+        ],
+        "uac067_numeric": [
+          530,
+          532
+        ],
+        "TidalIdentityTarget": [
+          1138,
+          1139
+        ]
+      }
+    },
+    {
+      "id": "UAC-068",
+      "title": "Information-geometric gravity recovery with independent predictions",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a73.3, \u00a77 H3",
+      "dependencies": [
+        "UAC-057",
+        "UAC-058",
+        "UAC-060",
+        "UAC-061",
+        "UAC-064",
+        "UAC-065",
+        "UAC-067"
+      ],
+      "group": "F. Gravity, tensor geometry and physical consistency (059\u2013068)",
+      "file": "PRs/UAC-068-information-geometric-gravity-recovery-with-independent-predictions.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "GravityObligations",
+        "GravityRecovery"
+      ],
+      "declared_source_lines": {
+        "GravityObligations": [
+          878,
+          884
+        ],
+        "GravityRecovery": [
+          885,
+          888
+        ]
+      }
+    },
+    {
+      "id": "UAC-069",
+      "title": "Genetic sequence and parameterized developmental rule",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a74.1\u20134.2",
+      "dependencies": [
+        "UAC-001"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-069-genetic-sequence-and-parameterized-developmental-rule.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "Base",
+        "Genome",
+        "Development"
+      ],
+      "declared_source_lines": {
+        "Base": [
+          543,
+          543
+        ],
+        "Genome": [
+          544,
+          544
+        ],
+        "Development": [
+          545,
+          546
+        ]
+      }
+    },
+    {
+      "id": "UAC-070",
+      "title": "Context dependence despite identical genetic instruction",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.1\u20134.2, \u00a77 H2",
+      "dependencies": [
+        "UAC-069"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-070-context-dependence-despite-identical-genetic-instruction.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac070",
+        "fate"
+      ],
+      "declared_source_lines": {
+        "uac070": [
+          548,
+          550
+        ],
+        "fate": [
+          547,
+          547
+        ]
+      }
+    },
+    {
+      "id": "UAC-071",
+      "title": "Discrete diffusion-decay boundary value problem",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-071-discrete-diffusion-decay-boundary-value-problem.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "Steady"
+      ],
+      "declared_source_lines": {
+        "Steady": [
+          551,
+          554
+        ]
+      }
+    },
+    {
+      "id": "UAC-072",
+      "title": "Energy identity and uniqueness of diffusion-decay solution",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [
+        "UAC-071"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-072-energy-identity-and-uniqueness-of-diffusion-decay-solution.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac072_local",
+        "DiffusionUniqueTarget"
+      ],
+      "declared_source_lines": {
+        "uac072_local": [
+          794,
+          796
+        ],
+        "DiffusionUniqueTarget": [
+          1050,
+          1051
+        ]
+      }
+    },
+    {
+      "id": "UAC-073",
+      "title": "Discrete maximum principle and bounds 0\u2264u\u22641",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [
+        "UAC-071",
+        "UAC-072"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-073-discrete-maximum-principle-and-bounds-0-u-1.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac073_local",
+        "MaximumTarget"
+      ],
+      "declared_source_lines": {
+        "uac073_local": [
+          555,
+          562
+        ],
+        "MaximumTarget": [
+          1052,
+          1053
+        ]
+      }
+    },
+    {
+      "id": "UAC-074",
+      "title": "Monotone spatial concentration and exact linear limiting case",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [
+        "UAC-071",
+        "UAC-073"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-074-monotone-spatial-concentration-and-exact-linear-limiting-case.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac074_local",
+        "uac074_linear",
+        "MonotoneTarget"
+      ],
+      "declared_source_lines": {
+        "uac074_local": [
+          563,
+          571
+        ],
+        "uac074_linear": [
+          1110,
+          1112
+        ],
+        "MonotoneTarget": [
+          1054,
+          1055
+        ]
+      }
+    },
+    {
+      "id": "UAC-075",
+      "title": "Increasing decay decreases interior signal",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [
+        "UAC-071",
+        "UAC-072",
+        "UAC-073"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-075-increasing-decay-decreases-interior-signal.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac075_local",
+        "DecayOrderingTarget"
+      ],
+      "declared_source_lines": {
+        "uac075_local": [
+          572,
+          580
+        ],
+        "DecayOrderingTarget": [
+          1056,
+          1057
+        ]
+      }
+    },
+    {
+      "id": "UAC-076",
+      "title": "Threshold-based cell-fate map and spatial boundaries",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [
+        "UAC-069",
+        "UAC-071"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-076-threshold-based-cell-fate-map-and-spatial-boundaries.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "fate",
+        "countFates"
+      ],
+      "declared_source_lines": {
+        "fate": [
+          547,
+          547
+        ],
+        "countFates": [
+          630,
+          632
+        ]
+      }
+    },
+    {
+      "id": "UAC-077",
+      "title": "Contiguous fate regions under monotone gradient",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [
+        "UAC-074",
+        "UAC-076"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-077-contiguous-fate-regions-under-monotone-gradient.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac077"
+      ],
+      "declared_source_lines": {
+        "uac077": [
+          581,
+          592
+        ]
+      }
+    },
+    {
+      "id": "UAC-078",
+      "title": "Fate count changes under increased decay",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3",
+      "dependencies": [
+        "UAC-075",
+        "UAC-076"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-078-fate-count-changes-under-increased-decay.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac078"
+      ],
+      "declared_source_lines": {
+        "uac078": [
+          593,
+          599
+        ]
+      }
+    },
+    {
+      "id": "UAC-079",
+      "title": "Exact rational reproduction of 80-site signaling experiment",
+      "category": "Verification",
+      "status": "Proposed executable/Lean certificate; not a compiled Lean result.",
+      "paper_section": "\u00a74.3, Appendix A",
+      "dependencies": [
+        "UAC-071",
+        "UAC-072",
+        "UAC-076"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-079-exact-rational-reproduction-of-80-site-signaling-experiment.md",
+      "verification_status": "Finite native-decision certificate checked",
+      "status_code": "N",
+      "lean_declarations": [
+        "rawProfile",
+        "profile",
+        "countFates",
+        "certificate",
+        "uac079_a",
+        "uac079_b",
+        "uac079_c"
+      ],
+      "declared_source_lines": {
+        "rawProfile": [
+          623,
+          626
+        ],
+        "profile": [
+          627,
+          629
+        ],
+        "countFates": [
+          630,
+          632
+        ],
+        "certificate": [
+          633,
+          640
+        ],
+        "uac079_a": [
+          641,
+          641
+        ],
+        "uac079_b": [
+          642,
+          642
+        ],
+        "uac079_c": [
+          643,
+          644
+        ]
+      }
+    },
+    {
+      "id": "UAC-080",
+      "title": "Classification robustness under bounded perturbation",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3, \u00a77 H2",
+      "dependencies": [
+        "UAC-076"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-080-classification-robustness-under-bounded-perturbation.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac080"
+      ],
+      "declared_source_lines": {
+        "uac080": [
+          600,
+          620
+        ]
+      }
+    },
+    {
+      "id": "UAC-081",
+      "title": "Context-aware developmental prediction on measured tissue",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a74.2\u20134.4, \u00a77 H2",
+      "dependencies": [
+        "UAC-069",
+        "UAC-070",
+        "UAC-076",
+        "UAC-079",
+        "UAC-080"
+      ],
+      "group": "G. Biological information, diffusion, cellular fate and maintenance (069\u2013081)",
+      "file": "PRs/UAC-081-context-aware-developmental-prediction-on-measured-tissue.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "UAC081",
+        "Benchmark"
+      ],
+      "declared_source_lines": {
+        "UAC081": [
+          889,
+          892
+        ],
+        "Benchmark": [
+          857,
+          861
+        ]
+      }
+    },
+    {
+      "id": "UAC-082",
+      "title": "Symbolic itineraries of deterministic systems",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a76",
+      "dependencies": [
+        "UAC-001",
+        "UAC-002"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-082-symbolic-itineraries-of-deterministic-systems.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "word"
+      ],
+      "declared_source_lines": {
+        "word": [
+          646,
+          649
+        ]
+      }
+    },
+    {
+      "id": "UAC-083",
+      "title": "Itinerary concatenation and prefix refinement",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a76",
+      "dependencies": [
+        "UAC-082"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-083-itinerary-concatenation-and-prefix-refinement.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac083"
+      ],
+      "declared_source_lines": {
+        "uac083": [
+          656,
+          663
+        ]
+      }
+    },
+    {
+      "id": "UAC-084",
+      "title": "Symbolic residual state and exact suffix equivalence",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a75.1, \u00a76",
+      "dependencies": [
+        "UAC-007",
+        "UAC-082",
+        "UAC-083"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-084-symbolic-residual-state-and-exact-suffix-equivalence.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "Residual",
+        "uac084_equiv",
+        "uac084",
+        "uac084_coarsest"
+      ],
+      "declared_source_lines": {
+        "Residual": [
+          664,
+          665
+        ],
+        "uac084_equiv": [
+          666,
+          668
+        ],
+        "uac084": [
+          669,
+          674
+        ],
+        "uac084_coarsest": [
+          675,
+          684
+        ]
+      }
+    },
+    {
+      "id": "UAC-085",
+      "title": "Finite symbolic partition stabilization",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a76, \u00a78",
+      "dependencies": [
+        "UAC-009",
+        "UAC-083",
+        "UAC-084"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-085-finite-symbolic-partition-stabilization.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "RefinementWord",
+        "WordStableTarget",
+        "uac085_fixed"
+      ],
+      "declared_source_lines": {
+        "RefinementWord": [
+          1058,
+          1059
+        ],
+        "WordStableTarget": [
+          1060,
+          1062
+        ],
+        "uac085_fixed": [
+          1103,
+          1108
+        ]
+      }
+    },
+    {
+      "id": "UAC-086",
+      "title": "Collatz shortcut parity words depend on finite residue precision",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a76",
+      "dependencies": [
+        "UAC-082",
+        "UAC-083"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-086-collatz-shortcut-parity-words-depend-on-finite-residue-precision.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "shortcut",
+        "uac086_step",
+        "ParityResidueTarget"
+      ],
+      "declared_source_lines": {
+        "shortcut": [
+          685,
+          686
+        ],
+        "uac086_step": [
+          929,
+          935
+        ],
+        "ParityResidueTarget": [
+          1063,
+          1065
+        ]
+      }
+    },
+    {
+      "id": "UAC-087",
+      "title": "Fixed finite-modulus quotient obstruction for shortcut Collatz",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.1, \u00a76",
+      "dependencies": [
+        "UAC-003",
+        "UAC-086"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-087-fixed-finite-modulus-quotient-obstruction-for-shortcut-collatz.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac087"
+      ],
+      "declared_source_lines": {
+        "uac087": [
+          836,
+          855
+        ]
+      }
+    },
+    {
+      "id": "UAC-088",
+      "title": "Universal strict descent implies cycle entry by well-founded induction",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a76",
+      "dependencies": [
+        "UAC-002",
+        "UAC-008"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-088-universal-strict-descent-implies-cycle-entry-by-well-founded-induction.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac088"
+      ],
+      "declared_source_lines": {
+        "uac088": [
+          687,
+          708
+        ]
+      }
+    },
+    {
+      "id": "UAC-089",
+      "title": "Finite recursive branching, scaling and idealized dimension",
+      "category": "Definition",
+      "status": "Proposed definition; theorem obligations and API not yet compiled.",
+      "paper_section": "\u00a76",
+      "dependencies": [],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-089-finite-recursive-branching-scaling-and-idealized-dimension.md",
+      "verification_status": "Lean definition or typed interface checked",
+      "status_code": "D",
+      "lean_declarations": [
+        "BranchCount",
+        "ScaleDiameter"
+      ],
+      "declared_source_lines": {
+        "BranchCount": [
+          1066,
+          1066
+        ],
+        "ScaleDiameter": [
+          1067,
+          1067
+        ]
+      }
+    },
+    {
+      "id": "UAC-090",
+      "title": "Scaling exponent is invariant across idealized generation depths",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a76",
+      "dependencies": [
+        "UAC-089"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-090-scaling-exponent-is-invariant-across-idealized-generation-depths.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "ScalingTarget"
+      ],
+      "declared_source_lines": {
+        "ScalingTarget": [
+          1068,
+          1070
+        ]
+      }
+    },
+    {
+      "id": "UAC-091",
+      "title": "Persistence from invariance, Lyapunov descent and finite-time entry",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a74.4, \u00a77 H4",
+      "dependencies": [
+        "UAC-002",
+        "UAC-008",
+        "UAC-088"
+      ],
+      "group": "H. Fractals, persistence, symbolic strings and Collatz connections (082\u2013091)",
+      "file": "PRs/UAC-091-persistence-from-invariance-lyapunov-descent-and-finite-time-entry.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac091",
+        "uac091_invariant"
+      ],
+      "declared_source_lines": {
+        "uac091": [
+          709,
+          722
+        ],
+        "uac091_invariant": [
+          1096,
+          1102
+        ]
+      }
+    },
+    {
+      "id": "UAC-092",
+      "title": "H1 benchmark: predictive compression beyond exact toy models",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a77 H1, \u00a78",
+      "dependencies": [
+        "UAC-019",
+        "UAC-024",
+        "UAC-025",
+        "UAC-034",
+        "UAC-037",
+        "UAC-046"
+      ],
+      "group": "I. Cross-scale research hypotheses and acceptance program (092\u2013096)",
+      "file": "PRs/UAC-092-h1-benchmark-predictive-compression-beyond-exact-toy-models.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "UAC092"
+      ],
+      "declared_source_lines": {
+        "UAC092": [
+          893,
+          895
+        ]
+      }
+    },
+    {
+      "id": "UAC-093",
+      "title": "H2 benchmark: programmed form from inherited rules and context",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a77 H2",
+      "dependencies": [
+        "UAC-069",
+        "UAC-076",
+        "UAC-079",
+        "UAC-080",
+        "UAC-081"
+      ],
+      "group": "I. Cross-scale research hypotheses and acceptance program (092\u2013096)",
+      "file": "PRs/UAC-093-h2-benchmark-programmed-form-from-inherited-rules-and-context.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "UAC093"
+      ],
+      "declared_source_lines": {
+        "UAC093": [
+          896,
+          898
+        ]
+      }
+    },
+    {
+      "id": "UAC-094",
+      "title": "H3 benchmark: geometry emergence and recovery of known physics",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a77 H3",
+      "dependencies": [
+        "UAC-054",
+        "UAC-055",
+        "UAC-057",
+        "UAC-058",
+        "UAC-062",
+        "UAC-064",
+        "UAC-066",
+        "UAC-067",
+        "UAC-068"
+      ],
+      "group": "I. Cross-scale research hypotheses and acceptance program (092\u2013096)",
+      "file": "PRs/UAC-094-h3-benchmark-geometry-emergence-and-recovery-of-known-physics.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "GravityRecovery",
+        "GeometryIdentifiable",
+        "LimitCompatible"
+      ],
+      "declared_source_lines": {
+        "GravityRecovery": [
+          885,
+          888
+        ],
+        "GeometryIdentifiable": [
+          869,
+          872
+        ],
+        "LimitCompatible": [
+          873,
+          877
+        ]
+      }
+    },
+    {
+      "id": "UAC-095",
+      "title": "H4 benchmark: information, energy and geometry jointly predict persistence",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a74.4, \u00a77 H4",
+      "dependencies": [
+        "UAC-036",
+        "UAC-038",
+        "UAC-053",
+        "UAC-080",
+        "UAC-091"
+      ],
+      "group": "I. Cross-scale research hypotheses and acceptance program (092\u2013096)",
+      "file": "PRs/UAC-095-h4-benchmark-information-energy-and-geometry-jointly-predict-persistence.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "UAC095"
+      ],
+      "declared_source_lines": {
+        "UAC095": [
+          899,
+          903
+        ]
+      }
+    },
+    {
+      "id": "UAC-096",
+      "title": "Top-level evidence and dependency gate for the universe-as-computation framework",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a71, \u00a78\u201310",
+      "dependencies": [
+        "UAC-019",
+        "UAC-034",
+        "UAC-046",
+        "UAC-057",
+        "UAC-068",
+        "UAC-079",
+        "UAC-081",
+        "UAC-091",
+        "UAC-092",
+        "UAC-093",
+        "UAC-094",
+        "UAC-095"
+      ],
+      "group": "I. Cross-scale research hypotheses and acceptance program (092\u2013096)",
+      "file": "PRs/UAC-096-top-level-evidence-and-dependency-gate-for-the-universe-as-computation-framework.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac096",
+        "uac111_finite"
+      ],
+      "declared_source_lines": {
+        "uac096": [
+          910,
+          914
+        ],
+        "uac111_finite": [
+          396,
+          409
+        ]
+      }
+    },
+    {
+      "id": "UAC-097",
+      "title": "Finite Hamiltonian evolution from a supplied spectral decomposition",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.1",
+      "dependencies": [
+        "UAC-042",
+        "UAC-043"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-097-finite-hamiltonian-evolution-from-a-supplied-spectral-decomposition.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "PhaseGroupTarget"
+      ],
+      "declared_source_lines": {
+        "PhaseGroupTarget": [
+          1140,
+          1141
+        ]
+      }
+    },
+    {
+      "id": "UAC-098",
+      "title": "Trace invariance of local quantum operations on an unobserved subsystem",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.1",
+      "dependencies": [
+        "UAC-042",
+        "UAC-044"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-098-trace-invariance-of-local-quantum-operations-on-an-unobserved-subsystem.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "PartialTrace",
+        "LocalTraceTarget"
+      ],
+      "declared_source_lines": {
+        "PartialTrace": [
+          1022,
+          1022
+        ],
+        "LocalTraceTarget": [
+          1023,
+          1024
+        ]
+      }
+    },
+    {
+      "id": "UAC-099",
+      "title": "Discrete vibrating string: normal modes of a fixed-end chain",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.2, \u00a76",
+      "dependencies": [],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-099-discrete-vibrating-string-normal-modes-of-a-fixed-end-chain.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "NormalModeTarget"
+      ],
+      "declared_source_lines": {
+        "NormalModeTarget": [
+          1073,
+          1076
+        ]
+      }
+    },
+    {
+      "id": "UAC-100",
+      "title": "String-like excitation as an alternative microscopic implementation",
+      "category": "Hypothesis",
+      "status": "Open mathematical/empirical hypothesis; not a theorem.",
+      "paper_section": "\u00a72.2, \u00a73.3",
+      "dependencies": [
+        "UAC-097",
+        "UAC-099",
+        "UAC-068"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-100-string-like-excitation-as-an-alternative-microscopic-implementation.md",
+      "verification_status": "Open hypothesis; typed specification only",
+      "status_code": "H",
+      "lean_declarations": [
+        "UAC100"
+      ],
+      "declared_source_lines": {
+        "UAC100": [
+          904,
+          908
+        ]
+      }
+    },
+    {
+      "id": "UAC-101",
+      "title": "Geodesic-type equation under constant linear coordinate transformations",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.3, \u00a73.1",
+      "dependencies": [
+        "UAC-059",
+        "UAC-060"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-101-geodesic-type-equation-under-constant-linear-coordinate-transformations.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "GeodesicLinearTarget",
+        "uac101_algebra"
+      ],
+      "declared_source_lines": {
+        "GeodesicLinearTarget": [
+          1142,
+          1144
+        ],
+        "uac101_algebra": [
+          1145,
+          1151
+        ]
+      }
+    },
+    {
+      "id": "UAC-102",
+      "title": "Stress-energy conservation from contracted Bianchi identity",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a73.1, \u00a73.3",
+      "dependencies": [
+        "UAC-061",
+        "UAC-062"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-102-stress-energy-conservation-from-contracted-bianchi-identity.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac102"
+      ],
+      "declared_source_lines": {
+        "uac102": [
+          535,
+          540
+        ]
+      }
+    },
+    {
+      "id": "UAC-103",
+      "title": "Exact mesh reconstruction of line distances",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a73.3, \u00a77 H3",
+      "dependencies": [
+        "UAC-053",
+        "UAC-054"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-103-exact-mesh-reconstruction-of-line-distances.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "MeshDistanceTarget"
+      ],
+      "declared_source_lines": {
+        "MeshDistanceTarget": [
+          1071,
+          1072
+        ]
+      }
+    },
+    {
+      "id": "UAC-104",
+      "title": "Shortest-path sensitivity to edge-weight perturbation",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a73.3, \u00a77 H3",
+      "dependencies": [
+        "UAC-054"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-104-shortest-path-sensitivity-to-edge-weight-perturbation.md",
+      "verification_status": "Statement/interface checked; proof not checked in Lean",
+      "status_code": "S",
+      "lean_declarations": [
+        "PerturbationBoundTarget"
+      ],
+      "declared_source_lines": {
+        "PerturbationBoundTarget": [
+          1043,
+          1044
+        ]
+      }
+    },
+    {
+      "id": "UAC-105",
+      "title": "Open-system energy bookkeeping and cumulative budget",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.4, \u00a77 H4",
+      "dependencies": [
+        "UAC-002"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-105-open-system-energy-bookkeeping-and-cumulative-budget.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac105",
+        "uac105_bound"
+      ],
+      "declared_source_lines": {
+        "uac105": [
+          723,
+          730
+        ],
+        "uac105_bound": [
+          937,
+          940
+        ]
+      }
+    },
+    {
+      "id": "UAC-106",
+      "title": "Positive time stepping for discrete diffusion-decay",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.2\u20134.3",
+      "dependencies": [
+        "UAC-071"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-106-positive-time-stepping-for-discrete-diffusion-decay.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac106"
+      ],
+      "declared_source_lines": {
+        "uac106": [
+          731,
+          740
+        ]
+      }
+    },
+    {
+      "id": "UAC-107",
+      "title": "Convergence of positive diffusion-decay time stepping to steady state",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3, \u00a78",
+      "dependencies": [
+        "UAC-072",
+        "UAC-106"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-107-convergence-of-positive-diffusion-decay-time-stepping-to-steady-state.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac107_step",
+        "uac107_iter"
+      ],
+      "declared_source_lines": {
+        "uac107_step": [
+          741,
+          754
+        ],
+        "uac107_iter": [
+          942,
+          952
+        ]
+      }
+    },
+    {
+      "id": "UAC-108",
+      "title": "Quadratic diffusion energy as Lyapunov function",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a74.3\u20134.4, \u00a77 H4",
+      "dependencies": [
+        "UAC-071",
+        "UAC-072"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-108-quadratic-diffusion-energy-as-lyapunov-function.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac108",
+        "GradientFlowTarget"
+      ],
+      "declared_source_lines": {
+        "uac108": [
+          755,
+          756
+        ],
+        "GradientFlowTarget": [
+          1152,
+          1152
+        ]
+      }
+    },
+    {
+      "id": "UAC-109",
+      "title": "Quantum distinguishability via the trace-distance metric",
+      "category": "Reduction",
+      "status": "Conditional theorem or decomposition; Lean verification and stated premises pending.",
+      "paper_section": "\u00a72.1, \u00a75.3",
+      "dependencies": [
+        "UAC-042",
+        "UAC-044"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-109-quantum-distinguishability-via-the-trace-distance-metric.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac109_conditional"
+      ],
+      "declared_source_lines": {
+        "uac109_conditional": [
+          818,
+          828
+        ]
+      }
+    },
+    {
+      "id": "UAC-110",
+      "title": "Approximate quantum channel closure under trace distance",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a72.1, \u00a75.3",
+      "dependencies": [
+        "UAC-046",
+        "UAC-109"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-110-approximate-quantum-channel-closure-under-trace-distance.md",
+      "verification_status": "Partial or conditional Lean result; remaining obligations open",
+      "status_code": "P",
+      "lean_declarations": [
+        "uac110"
+      ],
+      "declared_source_lines": {
+        "uac110": [
+          444,
+          459
+        ]
+      }
+    },
+    {
+      "id": "UAC-111",
+      "title": "Composition of approximate coarse maps with error budgets",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a75.1, \u00a75.3",
+      "dependencies": [
+        "UAC-013",
+        "UAC-029",
+        "UAC-033"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-111-composition-of-approximate-coarse-maps-with-error-budgets.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac111_finite"
+      ],
+      "declared_source_lines": {
+        "uac111_finite": [
+          396,
+          409
+        ]
+      }
+    },
+    {
+      "id": "UAC-112",
+      "title": "Finite observations cannot uniquely determine a universal update law",
+      "category": "Proof",
+      "status": "Paper proof or proof sketch supplied; Lean verification pending.",
+      "paper_section": "\u00a71, \u00a79",
+      "dependencies": [
+        "UAC-001",
+        "UAC-002"
+      ],
+      "group": "J. Additional independent mathematical extensions (097\u2013112)",
+      "file": "PRs/UAC-112-finite-observations-cannot-uniquely-determine-a-universal-update-law.md",
+      "verification_status": "Core mathematical theorem checked in Lean",
+      "status_code": "K",
+      "lean_declarations": [
+        "uac112"
+      ],
+      "declared_source_lines": {
+        "uac112": [
+          757,
+          770
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib commit: 0df444a360eaa60ab8c11dca51a86af692955474
+'UAC.uac002' depends on axioms: [propext, Quot.sound]
+'UAC.uac004' depends on axioms: [Classical.choice, Quot.sound]
+'UAC.uac005' does not depend on any axioms
+'UAC.uac006' does not depend on any axioms
+'UAC.uac007' does not depend on any axioms
+'UAC.uac008' does not depend on any axioms
+'UAC.uac009_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac010' depends on axioms: [propext, Quot.sound]
+'UAC.mul_sum_uac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.sum_mul_uac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.delta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.indicator_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac013' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac021_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac021_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac016' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac017' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac019' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac023' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.tv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.tv_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.tv_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac027_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac013_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac022' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.tv_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.abs_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac033_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac033' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac111_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac034' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac035' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac034_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac049' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac062' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac062_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac066' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac067_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac056' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac070' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac073_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac074_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac075_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac077' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac078' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac080' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac079_a' depends on axioms: [propext, Classical.choice, Quot.sound, UAC.uac079_a._native.native_decide.ax_1_1]
+'UAC.uac079_b' depends on axioms: [propext, Classical.choice, Quot.sound, UAC.uac079_b._native.native_decide.ax_1_1]
+'UAC.uac079_c' depends on axioms: [propext, Classical.choice, Quot.sound, UAC.uac079_c._native.native_decide.ax_1_1]
+'UAC.trajectory_shift' does not depend on any axioms
+'UAC.uac083' depends on axioms: [propext]
+'UAC.uac084_equiv' does not depend on any axioms
+'UAC.uac084' does not depend on any axioms
+'UAC.uac084_coarsest' does not depend on any axioms
+'UAC.uac088' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac091' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac107_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac112' depends on axioms: [propext, Quot.sound]
+'UAC.uac063' depends on axioms: [propext, UAC.uac063._native.native_decide.ax_1_1]
+'UAC.uac055_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac055_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac072_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac025' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac046' does not depend on any axioms
+'UAC.uac109_conditional' does not depend on any axioms
+'UAC.uac020' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac087' depends on axioms: [propext, Quot.sound]
+'UAC.uac096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac051' depends on axioms: [propext]
+'UAC.uac060' depends on axioms: [propext]
+'UAC.uac086_step' depends on axioms: [propext, Quot.sound]
+'UAC.uac105_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac107_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.trajectory_add' does not depend on any axioms
+'UAC.uac009_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac091_invariant' does not depend on any axioms
+'UAC.uac085_fixed' does not depend on any axioms
+'UAC.uac074_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac048_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UAC.uac025_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ UAC.uac025_good._native.native_decide.ax_1_1]
+'UAC.uac025_bad' depends on axioms: [propext, Classical.choice, Quot.sound, UAC.uac025_bad._native.native_decide.ax_1_1]
+'UAC.uac101_algebra' depends on axioms: [propext]
+Audit exit: 0
