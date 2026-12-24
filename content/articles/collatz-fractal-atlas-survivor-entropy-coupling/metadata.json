@@ -1,0 +1,62 @@
+{
+  "slug": "collatz-fractal-atlas-survivor-entropy-coupling",
+  "title": "Exact Survivor Trees, Exceptional Adic Sets, and Coupled Dynamics in the Collatz–Fractal Atlas",
+  "abstract": "We extend classical Collatz and 59 fractal-inspired residue-affine maps to exact finite survivor enumeration, including nonunit branches, with a separate shortcut Collatz clock. Five new Lean declarations compile; 47 rational moment certificates give exceptional symbolic dimension bounds, and 2,400 bounded composition trials establish finite order-dependence evidence. We prove a one-step ellipsoidal contraction obstruction and derive conditional block certificates. Universal cycle entry and physical geometry hypotheses remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/paper.md",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-24",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "residue-affine dynamics",
+    "survivor trees",
+    "entropy",
+    "adic dimension",
+    "Lean",
+    "switching"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-24",
+      "summary": "Exact catalogue-wide experiments, conditional Lean reductions, rational entropy certificates, quadratic obstruction and ordered coupling. Open universal conjectures explicitly retained."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-fractal-atlas-survivor-entropy-coupling/paper.pdf"
+    },
+    {
+      "label": "Public research archive and manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/paper.md"
+    },
+    {
+      "label": "Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/FractalDynamicsAtlas.lean"
+    },
+    {
+      "label": "Reproduce exact finite experiments",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/experiments/phase2.py"
+    },
+    {
+      "label": "Finite experiment evidence",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/experiments/phase2-evidence.json"
+    }
+  ]
+}

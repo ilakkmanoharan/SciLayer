@@ -115,6 +115,7 @@ Nine-layer cognitive stack, in roadmap order.
 
 | Article | Slug |
 |---|---|
+| Exact Survivor Trees, Exceptional Adic Sets, and Coupled Dynamics in the Collatz–Fractal Atlas | `collatz-fractal-atlas-survivor-entropy-coupling` |
 | Collatz Geometry, Parity, and Descent | `collatz-geometry-parity-and-descent` |
 | The Backward Collatz Fractal and the Problem of Descent | `backward-collatz-fractal-descent` |
 | Three Dimensional Geometry and Collatz Descent | `three-dimensional-collatz-descent` |
