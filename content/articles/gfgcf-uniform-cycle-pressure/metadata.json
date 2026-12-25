@@ -48,6 +48,14 @@
     {
       "label": "Prior D5 preprint",
       "href": "https://doi.org/10.5281/zenodo.25631400"
+    },
+    {
+      "label": "Zenodo preprint DOI (CC BY 4.0)",
+      "href": "https://doi.org/10.5281/zenodo.25637508"
+    },
+    {
+      "label": "Verified Lean and reproducibility CI (70 tests)",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51824887212"
     }
   ]
 }
