@@ -1,0 +1,53 @@
+{
+  "slug": "gfgcf-depth-normalized-pressure-packing",
+  "title": "Depth-Normalized Adaptive Pressure Packing and Local Residence Time",
+  "abstract": "A depth-normalized stopped frontier salvages strict contraction slack from existing pressure–modulus certificates. Translation-invariant packing and a finite local residence theorem strengthen the reconstructed 60-map catalogue exponent from 0.004 to approximately 0.0043172891249. Exact Python audit: 540 translated intervals and 5,040 terminal-word checks, plus shortcut Collatz. All conclusions are conditional on the prior operator certificate; universal forced overlap and competing-cycle exclusion remain open; AI-assisted, not peer reviewed.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-depth-normalized-pressure-packing",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "residue-affine dynamics",
+    "adaptive packing",
+    "pressure",
+    "local residence",
+    "stopping frontier"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted research note: restricted theorems, exact finite certificate checks; universal D5E open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PR",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+    },
+    {
+      "label": "Pinned D5 research code",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/1831ff7cc2eeb9180493967e360bb0b27ea55f53"
+    },
+    {
+      "label": "R7-D preprint",
+      "href": "https://doi.org/10.5281/zenodo.25630113"
+    }
+  ]
+}
