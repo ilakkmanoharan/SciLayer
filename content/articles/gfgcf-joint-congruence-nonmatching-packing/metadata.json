@@ -1,7 +1,7 @@
 {
   "slug": "gfgcf-joint-congruence-nonmatching-packing",
   "title": "Joint Congruence Certificates, Nonmatching Packing and One-Sided Cycle Confinement",
-  "abstract": "Exact generalized CRT certificates distinguish endpoint integrality from branch realization for unit and non-unit residue-affine maps. Heterogeneous suffix-cell packing gives a finite nonmatching exclusion certificate. An independent supercritical pressure-tail argument excludes complete affine-offset cancellation. A maximum-state confinement theorem and exact enumeration exclude competing cycles of arbitrary period using only nonexpanding or only noncontracting slopes across 60 reconstructed maps and shortcut Collatz. Six local regression tests pass; finite Lean source provided for CI review. Universal plateau discharge and mixed-slope cycle exclusion remain open. AI-assisted working preprint, not peer reviewed.",
+  "abstract": "Exact generalized CRT certificates distinguish endpoint integrality from branch realization for unit and non-unit residue-affine maps. Heterogeneous suffix-cell packing gives a finite nonmatching exclusion certificate. An independent supercritical pressure-tail argument excludes complete affine-offset cancellation. A maximum-state confinement theorem and exact enumeration exclude competing cycles of arbitrary period using only nonexpanding or only noncontracting slopes across 60 reconstructed maps and shortcut Collatz. Six regression tests and six finite Lean declarations passed dedicated CI; axiom reports list only propext and Quot.sound. The full analytical arguments are not Lean-formalized. Universal plateau discharge and mixed-slope cycle exclusion remain open. AI-assisted working preprint, not peer reviewed.",
   "articleType": "Article",
   "version": 1,
   "status": "published_preprint",
@@ -46,6 +46,18 @@
     {
       "label": "Source PR #44",
       "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/44"
+    },
+    {
+      "label": "Successful Lean CI and regression tests",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51827148746"
+    },
+    {
+      "label": "Actual axiom audit",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/blob/9398d30db10d1e53e2aea5dc1ea5ddc19eba1372/research/gfgcf-s7lma-20261225/Lean_Verification.md"
+    },
+    {
+      "label": "CCChallenge bibliography entry",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-25d"
     }
   ]
 }
