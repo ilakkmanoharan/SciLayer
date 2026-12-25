@@ -1,0 +1,61 @@
+{
+  "slug": "gfgcf-arithmetic-run-excursion-compatibility",
+  "title": "Arithmetic Run–Excursion Compatibility: Two-Ended Residue Packing and Record-Gap Pressure",
+  "abstract": "Two-ended coprime-power residue-run divisibility gives exact layer packing, and telescoped run corrections combine with Matveev separation to prove a deterministic gap–height–run inequality for arbitrary injective bridges under a checked branch condition. Exact shortcut Collatz rational strips exclude restricted close-record bridges at five odd scales through 10^30+1. The audit covers 3,904 injective prefixes, 27,826 finite suffix-minimum bridges, 120,222 runs, five local tests, and five kernel-checked discrete Lean helpers. Universal forced violation, unrestricted competing cycles, and complete analytical formalization remain open. AI-assisted preprint, not peer reviewed.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC BY 4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-arithmetic-run-excursion-compatibility",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "residue-affine dynamics",
+    "record gap",
+    "excursion height",
+    "run complexity",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "Two-ended run packing and exact gap-height-run inequality; five discrete Lean helpers; restricted exclusion only."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical research PR",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+    },
+    {
+      "label": "Pinned source",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/commit/3c18a36dee5dbfe94be1cbf7bfa43852e62a591a"
+    },
+    {
+      "label": "Verified canonical CI",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51858151937"
+    },
+    {
+      "label": "Zenodo v1.0 CC BY 4.0",
+      "href": "https://doi.org/10.5281/zenodo.25642466"
+    },
+    {
+      "label": "CCChallenge bibliographic listing",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-25m"
+    }
+  ]
+}
