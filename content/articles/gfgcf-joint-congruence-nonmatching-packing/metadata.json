@@ -58,6 +58,10 @@
     {
       "label": "CCChallenge bibliography entry",
       "href": "https://ccchallenge.org/#Manoharan2026-12-25d"
+    },
+    {
+      "label": "Published Zenodo edition (CC BY 4.0)",
+      "href": "https://doi.org/10.5281/zenodo.25637870"
     }
   ]
 }
