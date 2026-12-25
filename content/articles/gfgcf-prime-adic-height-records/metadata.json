@@ -1,7 +1,7 @@
 {
   "slug": "gfgcf-prime-adic-height-records",
   "title": "Prime-Adic Height Separation, Tilted Future Records, and Six-Expansion Cycle Exclusion",
-  "abstract": "GFG-10P-R7-S7-L-M-A-H-I-J. Simultaneous real and prime-adic normalized heights, exact graph-centered homogeneous-block obstruction, positive-density tilted future records and scale-independent anchored orbit quotas. All-period competing-cycle exclusion for five and six strictly expanding steps across 60 reconstructed maps plus shortcut Collatz; 42,864,986 exact seed-threshold checks, counted with multiplicity. Seven regression tests passed; nine supporting Lean declarations submitted to CI. The universal pressure-height incompatibility and unrestricted competing cycles remain open. AI-assisted working preprint, not peer reviewed.",
+  "abstract": "GFG-10P-R7-S7-L-M-A-H-I-J. Simultaneous real and prime-adic normalized heights, exact graph-centered homogeneous-block obstruction, positive-density tilted future records and scale-independent anchored orbit quotas. All-period competing-cycle exclusion for five and six strictly expanding steps across 60 reconstructed maps plus shortcut Collatz; 42,864,986 exact seed-threshold checks, counted with multiplicity. Seven regression tests passed; nine supporting Lean declarations and exact replay passed CI. The universal pressure-height incompatibility and unrestricted competing cycles remain open. AI-assisted working preprint, not peer reviewed.",
   "articleType": "Article",
   "version": 1,
   "status": "published_preprint",
@@ -34,7 +34,7 @@
       "pdfFile": "paper.pdf",
       "commit": "content-v1",
       "createdAt": "2026-12-25",
-      "summary": "AI-assisted working preprint. Exact finite audit passes; supporting Lean source in CI. General convergence remains open."
+      "summary": "AI-assisted working preprint. Nine supporting Lean declarations, seven tests and exact evidence replay passed CI. General convergence remains open."
     }
   ],
   "repositoryLinks": [
@@ -53,6 +53,10 @@
     {
       "label": "Prior H-I paper",
       "href": "https://sci-layer.vercel.app/articles/gfgcf-joint-horizon-pressure-height"
+    },
+    {
+      "label": "CCChallenge bibliography entry",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-25i"
     }
   ]
 }
