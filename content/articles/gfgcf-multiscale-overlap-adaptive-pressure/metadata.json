@@ -1,7 +1,7 @@
 {
   "slug": "gfgcf-multiscale-overlap-adaptive-pressure",
   "title": "Arithmetic-Compatible Multiscale Overlap: Centered Cylinders and Adaptive Pressure–Modulus Stopping",
-  "abstract": "Exact centered congruence spacing for nonadjacent residue words and a jointly tilted pressure–modulus transfer operator give a finite adaptive stopping partition and an arithmetic overlap-counting bound. Exact rational certificates contract on all 60 reconstructed maps; a new variable-horizon orbit-compression inequality improves 13 sparsity exponents. Universal forced overlap, irregular supercritical exclusion, and competing cycles remain open.",
+  "abstract": "Exact centered congruence spacing for nonadjacent residue words and a jointly tilted pressure–modulus transfer operator give a finite adaptive stopping partition and an arithmetic overlap-counting bound. Exact rational certificates contract on all 60 reconstructed maps; a new variable-horizon orbit-compression inequality improves 13 direct catalogue sparsity certificate exponents (not a new best bound for classical Collatz). Universal forced overlap, irregular supercritical exclusion, and competing cycles remain open.",
   "articleType": "Article",
   "version": 1,
   "status": "published_preprint",
