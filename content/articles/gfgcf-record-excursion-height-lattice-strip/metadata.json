@@ -1,0 +1,65 @@
+{
+  "slug": "gfgcf-record-excursion-height-lattice-strip",
+  "title": "Arithmetic Record Excursions and Exact Near-Neutral Cycle Lattice Strips",
+  "abstract": "Conditional simultaneous record-gap and excursion-height restrictions, exact affine cylinder displacement, Euclidean floor-sum lattice strips and odd-run pressure. Eight supporting Lean declarations, 85 combined regression tests, 31,232 cylinder checks, 4,096 rational budget cases and 10B replay. The external published 2^71 minimum floor is distinct from the project's internal evidence. Universal R-F/R-G and full analytical formalization remain open. AI-assisted preprint, not peer reviewed.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC BY 4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-record-excursion-height-lattice-strip",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "residue-affine dynamics",
+    "record gaps",
+    "excursion height",
+    "lattice strips",
+    "finite cycle sieves"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "Conditional gap/height theorem, exact cycle sieves, eight kernel-checked finite supporting lemmas; universal conjectures remain open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PR",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+    },
+    {
+      "label": "Pinned R-F/G source",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/a58fa5310c6615306cce9f4f2171037f1f589559"
+    },
+    {
+      "label": "Verified canonical CI (85 tests; 8 Lean helpers; 10B replay)",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51832738399"
+    },
+    {
+      "label": "Zenodo CC BY 4.0 preprint",
+      "href": "https://doi.org/10.5281/zenodo.25638745"
+    },
+    {
+      "label": "CCChallenge bibliographic record; partial formalization only",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-25g"
+    },
+    {
+      "label": "Prior R-A through R-E preprint",
+      "href": "https://doi.org/10.5281/zenodo.25637969"
+    }
+  ]
+}
