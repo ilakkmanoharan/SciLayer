@@ -1,0 +1,55 @@
+{
+  "slug": "gfgcf-exponential-slope-matching-barrier",
+  "title": "Exponential Slope Separation and the Matching-Factor Barrier",
+  "abstract": "For residue-affine maps with a strictly positive limiting pressure, distinct affine prefix slopes separate uniformly at the exponential pressure rate. When the largest repeated-factor cylinder modulus grows strictly more slowly, signed matching-factor seed scores converge uniformly to the negative absolute limiting normalized offset. A biased full-support construction refutes the enlarged symbolic matching-floor conjecture for 46 reconstructed unit maps and shortcut Collatz, while actual positive-integer survivor exclusion remains open. Finite exact checks across 61 clocks; eight regression tests and six supporting Lean lemmas passed dedicated CI. The infinite analytical theorem is an ordinary proof, not Lean formalized. AI-assisted working preprint, not peer reviewed.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-exponential-slope-matching-barrier",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "functional graphs",
+    "arithmetic lifting",
+    "matching factors",
+    "symbolic dynamics",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfFile": "paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "pdfFile": "paper.pdf",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint; six supporting finite Lean declarations and eight regression tests verified; actual integer exclusion open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Pinned reproducibility packet",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6731777b4f84b1390134f6f7d2502773f56d8b3c/research/gfgcf/2026-12-25/r7-s7lm-matching-barrier"
+    },
+    {
+      "label": "Source PR #43",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/43"
+    },
+    {
+      "label": "Verified dedicated CI",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51824350636"
+    }
+  ]
+}
