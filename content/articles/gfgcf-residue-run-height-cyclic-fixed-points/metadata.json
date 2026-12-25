@@ -1,0 +1,57 @@
+{
+  "slug": "gfgcf-residue-run-height-cyclic-fixed-points",
+  "title": "Arithmetic Residue-Run Height Bounds and Cyclic Fixed-Point Congruences",
+  "abstract": "Exact residue-run height and duration bounds across 60 reconstructed maps and shortcut Collatz, an effective period cap for a prescribed odd-run count, and a complete exact finite-word cylinder fixed-point decision. Under Barina's published cutoff this proof route excludes at most 35 odd runs for all periods, weaker than Hercher's known 91-run theorem. 90,996 branches, 39,040 cylinder checks, 35,314 run checks, 1,048,574 binary words, 90 tests, nine Lean supporting declarations. Universal record-excursion and unrestricted competing-cycle exclusions remain open. AI-assisted preprint, not peer reviewed.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC BY 4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-residue-run-height-cyclic-fixed-points",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "residue-affine dynamics",
+    "excursion height",
+    "odd-run cycles",
+    "cyclic congruences",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "Exact run complexity and finite-word congruences; restricted cycle exclusion; nine kernel-checked helpers; universal conjectures open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PR",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+    },
+    {
+      "label": "Pinned source",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/ec341ac301d2c66b93cd98423c545cc4542f7534"
+    },
+    {
+      "label": "Canonical verified CI",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51851911503"
+    },
+    {
+      "label": "Prior R-F/G preprint",
+      "href": "https://doi.org/10.5281/zenodo.25638745"
+    }
+  ]
+}
