@@ -52,6 +52,14 @@
     {
       "label": "Prior R-F/G preprint",
       "href": "https://doi.org/10.5281/zenodo.25638745"
+    },
+    {
+      "label": "Zenodo v1.0 CC BY 4.0",
+      "href": "https://doi.org/10.5281/zenodo.25641762"
+    },
+    {
+      "label": "CCChallenge bibliography record (partial formalization)",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-25k"
     }
   ]
 }
