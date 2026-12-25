@@ -50,8 +50,16 @@
       "href": "https://doi.org/10.5281/zenodo.25637508"
     },
     {
-      "label": "Kernel and reproducibility CI",
+      "label": "Verified CI: five Lean declarations, 77 tests, ten-billion replay",
       "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51828036652"
+    },
+    {
+      "label": "Zenodo CC BY 4.0 preprint",
+      "href": "https://doi.org/10.5281/zenodo.25637969"
+    },
+    {
+      "label": "CCChallenge literature record",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-25e"
     }
   ]
 }
