@@ -1,0 +1,15 @@
+test_affinity_disintegration_exact (test_midpoint_obstruction.MidpointObstructionTests.test_affinity_disintegration_exact) ... ok
+test_factor_graph_row_sum (test_midpoint_obstruction.MidpointObstructionTests.test_factor_graph_row_sum) ... ok
+test_fundamental_tensor_invariants (test_midpoint_obstruction.MidpointObstructionTests.test_fundamental_tensor_invariants) ... ok
+test_gap_without_global_affinity (test_midpoint_obstruction.MidpointObstructionTests.test_gap_without_global_affinity) ... ok
+test_pointwise_positive_kernel_comparison (test_midpoint_obstruction.MidpointObstructionTests.test_pointwise_positive_kernel_comparison) ... ok
+test_positive_su2_convolution_coefficient (test_midpoint_obstruction.MidpointObstructionTests.test_positive_su2_convolution_coefficient) ... ok
+test_rare_history_affinity_budget (test_midpoint_obstruction.MidpointObstructionTests.test_rare_history_affinity_budget) ... ok
+test_rectangle_scaling_threshold (test_midpoint_obstruction.MidpointObstructionTests.test_rectangle_scaling_threshold) ... ok
+test_spectral_moment_jensen (test_midpoint_obstruction.MidpointObstructionTests.test_spectral_moment_jensen) ... ok
+test_transverse_mean_chebyshev (test_midpoint_obstruction.MidpointObstructionTests.test_transverse_mean_chebyshev) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK

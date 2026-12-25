@@ -1,0 +1,54 @@
+{
+  "slug": "wilson-midpoint-free-energy-obstruction",
+  "title": "Midpoint Free Energy of Global Center Transport on the Wilson Lattice: An Endpoint Obstruction and Localized Conditional Criterion",
+  "abstract": "We investigate YM-53B.7d-H2-W, the uniform bound on the signed-action midpoint free energy for gauge-aligned center transport. For the actual interacting SU(2) Wilson ground-transfer history, we prove a positive, transverse-volume-independent lower bound on the two-time correlation of a fixed-length winding character at each fixed coupling and finite time separation. Combining this with an elementary strong-coupling Gibbs comparison yields a rigorous obstruction: on rectangular spatial tori with fixed winding length and increasing transverse area, every full-history transport fixing the initial gauge orbit and twisting the final gauge orbit by the nontrivial center has diverging midpoint free energy whenever the transport satisfies the signed-action density identity. This holds even in a regime with uniform centered physical transfer contraction. It is not a counterexample to the four-dimensional mass gap, and does not settle the isotropic running-coupling continuum limit. We give an exact conditional affinity decomposition for projected observations and a sufficient localized entropy budget. The remaining weak-coupling estimates are explicitly separated from the established statements.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/wilson-midpoint-free-energy-obstruction",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang–Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "center twist",
+    "Hellinger affinity",
+    "strong coupling",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "Analytic rectangular strong-coupling global-affinity obstruction; conditional localized affinity criterion; audited six arithmetic certificates and finite calibrations. Weak-coupling continuum result remains open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/wilson-midpoint-free-energy-obstruction/YM53B7dH2W_Wilson_Midpoint_Free_Energy.pdf"
+    },
+    {
+      "label": "Public research source and exact CI receipt",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/b9641a417885b7d4fbae900c6e66e8e0e7aba7a2/research/yang-mills-wilson-2026-12-24"
+    },
+    {
+      "label": "Supporting Lean and regression evidence",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/wilson-midpoint-free-energy-obstruction"
+    }
+  ]
+}

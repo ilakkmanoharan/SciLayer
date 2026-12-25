@@ -1,0 +1,9 @@
+2026-12-25T18:44:27.5534104Z leanprover/lean4:v4.33.1 installed - Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-25T18:44:27.8656605Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-25T18:44:37.9095691Z 'LemmaPilot.MidpointObstruction.positive_integer_budget' depends on axioms: [propext, Quot.sound]
+2026-12-25T18:44:37.9118449Z 'LemmaPilot.MidpointObstruction.threshold_budget' does not depend on any axioms
+2026-12-25T18:44:37.9119916Z 'LemmaPilot.MidpointObstruction.finite_covariance_budget' does not depend on any axioms
+2026-12-25T18:44:37.9121318Z 'LemmaPilot.MidpointObstruction.double_tail_budget' depends on axioms: [propext, Quot.sound]
+2026-12-25T18:44:37.9122865Z 'LemmaPilot.MidpointObstruction.conditional_mass_budget' depends on axioms: [propext, Quot.sound]
+2026-12-25T18:44:37.9124325Z 'LemmaPilot.MidpointObstruction.nested_cost_budget' depends on axioms: [propext, Quot.sound]
+2026-12-25T18:44:41.1547702Z Ran 119 tests in 3.057s
