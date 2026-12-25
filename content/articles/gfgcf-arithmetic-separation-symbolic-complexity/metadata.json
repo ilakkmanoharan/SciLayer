@@ -1,0 +1,53 @@
+{
+  "slug": "gfgcf-arithmetic-separation-symbolic-complexity",
+  "title": "Arithmetic Separation and Symbolic Complexity in Supercritical Residue-Affine Dynamics",
+  "abstract": "Uniform prime-block separation and maximum-product residue-graph estimates imply a strict separation/growth ratio exceeding 6/5 for all 60 reconstructed maps and the Collatz shortcut. We deduce lower bounds on itinerary factor complexity, exclude early squares and Sturmian-complexity injective orbits, and derive a symbolic entropy/pressure trade-off. An explicit exponentially supercritical parity word has compatible finite prefixes but no positive-integer realization. Five arithmetic lemmas and 61 exact rate inequalities are Lean kernel-checked; the general aperiodic and competing-cycle exclusions remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-arithmetic-separation-symbolic-complexity",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "residue-affine dynamics",
+    "arithmetic separation",
+    "symbolic complexity",
+    "entropy",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint with exact catalogue certificates and verified supporting arithmetic; not peer reviewed; unrestricted convergence open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Pinned public reproducibility archive",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/f3c98b84552368f3960169be1918971382dd1f39/research/gfgcf/2026-12-25/r7-symbolic-separation"
+    },
+    {
+      "label": "Draft research PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    },
+    {
+      "label": "Related R7 preprint",
+      "href": "https://sci-layer.vercel.app/articles/gfgcf-supercritical-pressure-repetition-and-sparsity"
+    }
+  ]
+}

@@ -141,7 +141,8 @@
         "gfgcf-fractional-moments-survivor-counts",
         "gfgcf-pointwise-cycle-exclusions",
         "gfgcf-critical-pressure-and-orbit-sparsity",
-        "gfgcf-supercritical-pressure-repetition-and-sparsity"
+        "gfgcf-supercritical-pressure-repetition-and-sparsity",
+        "gfgcf-arithmetic-separation-symbolic-complexity"
       ]
     },
     {
