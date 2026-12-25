@@ -1,0 +1,52 @@
+{
+  "slug": "gfgcf-pointwise-cycle-exclusions",
+  "title": "Pointwise Pressure Bounds and Exact Competing-Cycle Exclusions in Residue-Affine Maps",
+  "abstract": "We derive exact mixed-cycle necessity, coefficient-histogram period inequalities, distinct-state packing and a logarithmic pressure bound for nonrepeating survivors. A direct audit covers one million seeds per reconstructed map and exact period exclusions are recorded for all 60 systems. Nine generic Lean lemmas support the arithmetic reductions. Larger mixed cycles and arbitrary aperiodic escape remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-pointwise-cycle-exclusions",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "functional graphs",
+    "residue-affine dynamics",
+    "Collatz",
+    "exact arithmetic",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint, exact conditions and open scope; not peer-reviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-pointwise-cycle-exclusions/paper.pdf"
+    },
+    {
+      "label": "Pinned complete reproducibility archive",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+    },
+    {
+      "label": "Research draft PR and verification provenance",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    }
+  ]
+}

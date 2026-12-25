@@ -1,0 +1,52 @@
+{
+  "slug": "gfgcf-critical-pressure-and-orbit-sparsity",
+  "title": "Critical Pressure Exclusion, Superlinear Escape, and Orbit Sparsity in Residue-Affine Dynamics",
+  "abstract": "Exact fractional-moment certificates and overlapping-window pressure balance give superlinear magnitude and positive-fraction quantile bounds for hypothetical nonrepeating survivors of 60 reconstructed maps. A same-time image-compression argument, following the orbit-sparsity precedent of Garcia and Tal, gives power-law first-N occupancy bounds, summable reciprocal magnitudes and convergent affine correction products. Regular critical pressure is excluded, while supercritical escape and unrestricted competing cycles remain open. Seven generic additive identities and budget lemmas are Lean-verified.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-critical-pressure-and-orbit-sparsity",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "functional graphs",
+    "residue-affine dynamics",
+    "Collatz",
+    "exact arithmetic",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint, exact conditions and open scope; not peer-reviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-critical-pressure-and-orbit-sparsity/paper.pdf"
+    },
+    {
+      "label": "Pinned complete reproducibility archive",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+    },
+    {
+      "label": "Research draft PR and verification provenance",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    }
+  ]
+}

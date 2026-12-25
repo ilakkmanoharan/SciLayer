@@ -1,0 +1,52 @@
+{
+  "slug": "gfgcf-fractional-moments-survivor-counts",
+  "title": "Arithmetic-Compatible Fractional Moments and Finite Survivor Counts",
+  "abstract": "Exact conditional residue distributions and finite-state adversarial abstractions yield rational fractional-moment bounds across 60 reconstructed residue-affine systems. These imply exponential finite-horizon survivor-density decay and finite-window counting estimates. An expanding-cylinder construction excludes a universal bounded descent horizon. The finite seed audit and a competing-cycle control clarify why density decay cannot establish pointwise convergence.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-fractional-moments-survivor-counts",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "functional graphs",
+    "residue-affine dynamics",
+    "Collatz",
+    "exact arithmetic",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint, exact conditions and open scope; not peer-reviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-fractional-moments-survivor-counts/paper.pdf"
+    },
+    {
+      "label": "Pinned complete reproducibility archive",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+    },
+    {
+      "label": "Research draft PR and verification provenance",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    }
+  ]
+}

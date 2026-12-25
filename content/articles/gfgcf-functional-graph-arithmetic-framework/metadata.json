@@ -1,0 +1,52 @@
+{
+  "slug": "gfgcf-functional-graph-arithmetic-framework",
+  "title": "Generalized Functional Graph Convergence: Graph Reductions and Arithmetic Itinerary Rigidity",
+  "abstract": "We organize classical Collatz and 59 reconstructed fractal-inspired integer maps within a common functional-graph framework. Reverse reachability and well-founded ranking characterize target entry; exact CRT cylinders encode compatible residue words. Prime-deficit certificates give itinerary separation and periodic rigidity for the reconstructed catalogue. Finite graph obstructions distinguish arithmetic liftability from abstract graph reachability. The paper states reusable reductions; universal convergence is not proved.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-functional-graph-arithmetic-framework",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "functional graphs",
+    "residue-affine dynamics",
+    "Collatz",
+    "exact arithmetic",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint, exact conditions and open scope; not peer-reviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-functional-graph-arithmetic-framework/paper.pdf"
+    },
+    {
+      "label": "Pinned complete reproducibility archive",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+    },
+    {
+      "label": "Research draft PR and verification provenance",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    }
+  ]
+}

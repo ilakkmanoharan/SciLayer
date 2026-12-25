@@ -136,7 +136,11 @@
         "collatz-geometry-parity-and-descent",
         "backward-collatz-fractal-descent",
         "three-dimensional-collatz-descent",
-        "collatz-geometric-descent-research-note"
+        "collatz-geometric-descent-research-note",
+        "gfgcf-functional-graph-arithmetic-framework",
+        "gfgcf-fractional-moments-survivor-counts",
+        "gfgcf-pointwise-cycle-exclusions",
+        "gfgcf-critical-pressure-and-orbit-sparsity"
       ]
     },
     {
