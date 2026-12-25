@@ -1,0 +1,54 @@
+{
+  "slug": "gfgcf-multiscale-overlap-adaptive-pressure",
+  "title": "Arithmetic-Compatible Multiscale Overlap: Centered Cylinders and Adaptive Pressure–Modulus Stopping",
+  "abstract": "Exact centered congruence spacing for nonadjacent residue words and a jointly tilted pressure–modulus transfer operator give a finite adaptive stopping partition and an arithmetic overlap-counting bound. Exact rational certificates contract on all 60 reconstructed maps; a new variable-horizon orbit-compression inequality improves 13 sparsity exponents. Universal forced overlap, irregular supercritical exclusion, and competing cycles remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-multiscale-overlap-adaptive-pressure",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "residue-affine dynamics",
+    "Collatz",
+    "multiscale overlap",
+    "Chinese remainder theorem",
+    "pressure",
+    "stopping time",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint, exact arithmetic and conditional analysis; not peer-reviewed, general conjecture open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical research PR",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+    },
+    {
+      "label": "Pinned reproducibility code",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/c4f2f91220507c10e825c6a469ed7020cc965bb0"
+    },
+    {
+      "label": "Previous R7 preprint",
+      "href": "https://sci-layer.vercel.app/articles/gfgcf-supercritical-pressure-repetition-and-sparsity"
+    }
+  ]
+}
