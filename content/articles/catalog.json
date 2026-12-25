@@ -145,7 +145,8 @@
         "gfgcf-arithmetic-separation-symbolic-complexity",
         "gfgcf-multiscale-overlap-adaptive-pressure",
         "gfgcf-lift-staircase-symbolic-entropy",
-        "gfgcf-depth-normalized-pressure-packing"
+        "gfgcf-depth-normalized-pressure-packing",
+        "gfgcf-uniform-cycle-pressure"
       ]
     },
     {
