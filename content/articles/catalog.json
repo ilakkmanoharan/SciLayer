@@ -146,7 +146,8 @@
         "gfgcf-multiscale-overlap-adaptive-pressure",
         "gfgcf-lift-staircase-symbolic-entropy",
         "gfgcf-depth-normalized-pressure-packing",
-        "gfgcf-uniform-cycle-pressure"
+        "gfgcf-uniform-cycle-pressure",
+        "gfgcf-arithmetic-near-neutrality-record-packing"
       ]
     },
     {
