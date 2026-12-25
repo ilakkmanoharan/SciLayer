@@ -1,0 +1,54 @@
+{
+  "slug": "gfgcf-lift-staircase-symbolic-entropy",
+  "title": "Arithmetic Lifting, Symbolic Entropy, and the Positive-Seed Obstruction in Collatz-Type Dynamics",
+  "abstract": "Under the previously certified strict arithmetic separation bound, the proposed symbolic complexity ceiling is equivalent to eventual periodicity. We give exact nested-cylinder stabilization and an information-to-positive-seed-growth theorem. Full-complexity supercritical symbolic words with cofinal positive finite-prefix witnesses and logarithmically short repetitions exist for 46 unit-coefficient reconstructed maps and the shortcut, yet almost surely admit no fixed positive seed. An explicit computable full-complexity shortcut control is also excluded. Five supporting Lean declarations and 3,666 exact lift checks accompany ordinary proofs. Unrestricted aperiodic escape and competing cycles remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-lift-staircase-symbolic-entropy",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "arithmetic lifting",
+    "symbolic entropy",
+    "residue-affine dynamics",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfFile": "paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "pdfFile": "paper.pdf",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint; five supporting Lean declarations verified; unrestricted conjecture open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Pinned reproducibility archive",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/0cacb5e9dbaba8bb0f0855c581837f80c4119e13/research/gfgcf/2026-12-25/r7-s7-lift-staircase"
+    },
+    {
+      "label": "Prior R7-S working preprint",
+      "href": "https://sci-layer.vercel.app/articles/gfgcf-arithmetic-separation-symbolic-complexity"
+    },
+    {
+      "label": "Formal conjectures personal fork draft",
+      "href": "https://github.com/ilakkmanoharan/formal-conjectures/pull/2"
+    }
+  ]
+}

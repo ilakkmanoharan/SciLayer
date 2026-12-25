@@ -143,7 +143,8 @@
         "gfgcf-critical-pressure-and-orbit-sparsity",
         "gfgcf-supercritical-pressure-repetition-and-sparsity",
         "gfgcf-arithmetic-separation-symbolic-complexity",
-        "gfgcf-multiscale-overlap-adaptive-pressure"
+        "gfgcf-multiscale-overlap-adaptive-pressure",
+        "gfgcf-lift-staircase-symbolic-entropy"
       ]
     },
     {
