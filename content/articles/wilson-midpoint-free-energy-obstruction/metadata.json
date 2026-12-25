@@ -49,6 +49,10 @@
     {
       "label": "Supporting Lean and regression evidence",
       "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/wilson-midpoint-free-energy-obstruction"
+    },
+    {
+      "label": "Zenodo (version 1 DOI)",
+      "href": "https://doi.org/10.5281/zenodo.25638541"
     }
   ]
 }
