@@ -1,0 +1,53 @@
+{
+  "slug": "gfgcf-supercritical-pressure-repetition-and-sparsity",
+  "title": "Arithmetic-Compatible Supercritical Pressure in Residue-Affine Dynamics: Repeating Cylinders, Template Defects, and Orbit Compression",
+  "abstract": "An exact square-admissibility dichotomy determines the congruence modulus of repeated residue words. Fractional-moment pressure implies a rational inequality relating the gain and reduced denominator of every square-admissible word. Finite displacement divisibility gives linear, square-root, and logarithmic deviation bounds relative to fixed periodic templates; recurrent same-orbit compression strengthens sparsity for all 60 reconstructed maps. A 154,019-motif arithmetic audit and seven kernel-checked supporting Lean declarations accompany the ordinary proofs. General irregular supercritical escape and unrestricted cycles remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-supercritical-pressure-repetition-and-sparsity",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "residue-affine dynamics",
+    "Collatz",
+    "CRT",
+    "supercritical pressure",
+    "orbit sparsity",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint: restricted exclusions, exact arithmetic audit and supporting Lean proofs; not peer-reviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Pinned public reproducibility archive",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e08a02ed821dd0e50ecb2c19152dec6db1b3b2a4/research/gfgcf/2026-12-25"
+    },
+    {
+      "label": "Draft research PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    },
+    {
+      "label": "Prior critical-pressure preprint",
+      "href": "https://sci-layer.vercel.app/articles/gfgcf-critical-pressure-and-orbit-sparsity"
+    }
+  ]
+}

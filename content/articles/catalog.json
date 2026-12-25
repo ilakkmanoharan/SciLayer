@@ -140,7 +140,8 @@
         "gfgcf-functional-graph-arithmetic-framework",
         "gfgcf-fractional-moments-survivor-counts",
         "gfgcf-pointwise-cycle-exclusions",
-        "gfgcf-critical-pressure-and-orbit-sparsity"
+        "gfgcf-critical-pressure-and-orbit-sparsity",
+        "gfgcf-supercritical-pressure-repetition-and-sparsity"
       ]
     },
     {
