@@ -1,7 +1,7 @@
 {
   "slug": "gfgcf-depth-normalized-pressure-packing",
   "title": "Depth-Normalized Adaptive Pressure Packing and Local Residence Time",
-  "abstract": "A depth-normalized stopped frontier salvages strict contraction slack from existing pressure–modulus certificates. Translation-invariant packing and a finite local residence theorem strengthen the reconstructed 60-map catalogue exponent from 0.004 to approximately 0.0043172891249. Exact Python audit: 540 translated intervals and 5,040 terminal-word checks, plus shortcut Collatz. All conclusions are conditional on the prior operator certificate; universal forced overlap and competing-cycle exclusion remain open; AI-assisted, not peer reviewed.",
+  "abstract": "A depth-normalized stopped frontier salvages strict contraction slack from existing pressure–modulus certificates. Translation-invariant packing and a finite local residence theorem strengthen the reconstructed 60-map catalogue exponent from 0.004 to approximately 0.0043172891249. Exact Python audit: 540 translated intervals and 5,040 terminal-word checks, plus shortcut Collatz; both CI jobs succeeded, 66 tests, four Lean-checked finite arithmetic helpers. All conclusions are conditional on the prior operator certificate; universal forced overlap and competing-cycle exclusion remain open; AI-assisted, not peer reviewed.",
   "articleType": "Article",
   "version": 1,
   "status": "published_preprint",
@@ -48,6 +48,14 @@
     {
       "label": "R7-D preprint",
       "href": "https://doi.org/10.5281/zenodo.25630113"
+    },
+    {
+      "label": "Zenodo preprint DOI",
+      "href": "https://doi.org/10.5281/zenodo.25631400"
+    },
+    {
+      "label": "Verified Lean and reproducibility CI (66 tests)",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51792554171"
     }
   ]
 }
