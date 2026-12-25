@@ -1,0 +1,58 @@
+{
+  "slug": "gfgcf-prime-adic-height-records",
+  "title": "Prime-Adic Height Separation, Tilted Future Records, and Six-Expansion Cycle Exclusion",
+  "abstract": "GFG-10P-R7-S7-L-M-A-H-I-J. Simultaneous real and prime-adic normalized heights, exact graph-centered homogeneous-block obstruction, positive-density tilted future records and scale-independent anchored orbit quotas. All-period competing-cycle exclusion for five and six strictly expanding steps across 60 reconstructed maps plus shortcut Collatz; 42,864,986 exact seed-threshold checks, counted with multiplicity. Seven regression tests passed; nine supporting Lean declarations submitted to CI. The universal pressure-height incompatibility and unrestricted competing cycles remain open. AI-assisted working preprint, not peer reviewed.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/gfgcf-prime-adic-height-records",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-25",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "residue-affine dynamics",
+    "prime-adic arithmetic",
+    "tilted future records",
+    "cycle exclusion",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfFile": "paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "pdfFile": "paper.pdf",
+      "commit": "content-v1",
+      "createdAt": "2026-12-25",
+      "summary": "AI-assisted working preprint. Exact finite audit passes; supporting Lean source in CI. General convergence remains open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Source draft PR #47",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/47"
+    },
+    {
+      "label": "Exact evidence and supporting Lean source",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/f35d5fd89879ed4e7e1315a32684426d6f913193/research/gfgcf-s7lmahij-20261225"
+    },
+    {
+      "label": "Dedicated CI run",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51846734565"
+    },
+    {
+      "label": "Prior H-I paper",
+      "href": "https://sci-layer.vercel.app/articles/gfgcf-joint-horizon-pressure-height"
+    }
+  ]
+}
