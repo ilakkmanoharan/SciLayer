@@ -1,0 +1,417 @@
+%PDF-1.4
+%ABCD ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 595 842 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 11 0 R /MediaBox [ 0 0 595 842 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595 842 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+>>
+endobj
+8 0 obj
+<<
+/Author (Ilakkuvaselvi Manoharan) /CreationDate (D:20261225210702-06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261225210702-06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Two Conditional Spectral Reductions in the Yang\205Mills Mass-Gap Program) /Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Count 3 /Kids [ 4 0 R 5 0 R 6 0 R ] /Type /Pages
+>>
+endobj
+10 0 obj
+<<
+/Length 5237
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 61 742 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F2 18 Tf 22 TL .952 0 Td (Two Conditional Spectral Reductions in the Yang\226Mills) Tj T* 153.027 0 Td (Mass-Gap Program) Tj T* -153.979 0 Td ET
+Q
+Q
+q
+1 0 0 1 61 731 cm
+Q
+q
+1 0 0 1 61 718 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Ilakkuvaselvi Manoharan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 699 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Independent Researcher, Naperville, Illinois, USA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 680 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (ORCID: 0009-0008-8073-5416 \(https://orcid.org/0009-0008-8073-5416\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (26 December 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 650 cm
+Q
+q
+1 0 0 1 61 628 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (Abstract) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 617 cm
+Q
+q
+1 0 0 1 61 487 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 121 Tm /F1 9 Tf 13 TL (We document two Lean-checked conditional reductions merged into LeftToSolve's Yang\226Mills) Tj T* (existence-and-mass-gap problem tree. The first reduces a centered one-field real-time criterion to \(H1\) a uniform raw) Tj T* (positive-energy Laplace-moment estimate for one-field vacuum vectors and \(H2\) a finite-measure spectral-band) Tj T* (exclusion lemma. The second reduces an orthogonal-sector bounded-real-time criterion to \(H1\) a uniform) Tj T* (half-contraction of diagonal spectral Laplace moments and \(H2\) a finite-measure Fourier-averaging lemma. Both) Tj T* (reductions are merged; the scalar H2 targets have also been solved upstream by other contributors. Separately) Tj T* (archived author proof files for the two H2 targets have recorded kernel-accepted checker receipts. The physical H1) Tj T* (statements, interacting Wilson estimates, continuum reconstruction, Yang\226Mills existence and a positive mass gap) Tj T* (remain open. This paper gives the exact logical interfaces, elementary proofs of the scalar mechanisms, and) Tj T* (provenance of the checked artifacts. AI-assisted research and formalization were used.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 476 cm
+Q
+q
+1 0 0 1 61 454 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (1. Scope and provenance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 443 cm
+Q
+q
+1 0 0 1 61 352 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 82 Tm /F1 9 Tf 13 TL (The LeftToSolve problem tree formalizes conditional steps toward the Yang\226Mills mass-gap problem. A merged) Tj T* (reduction proves an implication from its named hypotheses to a parent proposition; it does not prove those hypotheses) Tj T* (or the original problem. Our two merged reductions are PR #333550) Tj T* (\(https://github.com/lefttosolve2/open-math-agents/pull/333550\) and PR #336178) Tj T* (\(https://github.com/lefttosolve2/open-math-agents/pull/336178\). Their source files are the normative formal statements.) Tj T* -0.011667 Tw (We summarize them here without expanding the entire imported hierarchy of gauge groups, Wilson families, Wightman) Tj T* 0 Tw (reconstruction and spectral measures.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 341 cm
+Q
+q
+1 0 0 1 61 263 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 69 Tm /F1 9 Tf 13 TL (The exact author H2 proof files and recorded checker verdicts are in the public evidence archive \(https://github.com/ila) Tj T* (kkmanoharan/ilak-conjectures/blob/main/research/yang-mills-h2-verified-2026-12-25/README.md\). That archive) Tj T* (distinguishes a recorded checker result from a new independent replay. Its sources retain their original comments and) Tj T* (credit. A previous preprint \(https://doi.org/10.5281/zenodo.25641912\) reports the two kernel-checked finite-measure) Tj T* (implications. The present note focuses on the merged reductions, their precise hypotheses, and downstream) Tj T* (disposition. It does not claim a new proof of either upstream H2 target beyond the archived files.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 252 cm
+Q
+q
+1 0 0 1 61 230 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (2. Centered one-field reduction \(YM-32\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 219 cm
+Q
+q
+1 0 0 1 61 167 cm
+q
+BT 1 0 0 1 0 43 Tm 13 TL /F1 9 Tf 0 0 0 rg (Let mu_{l,f} be the diagonal energy\226momentum spectral measure of a one-field vacuum vector, and write) Tj T* (u\(p\)=operatorname{time}\(p\). The open physical hypothesis H1-32 asserts that under the formal gauge, Wilson,) Tj T* (hierarchy, curvature-field and stress-tensor assumptions, there are common a,tau) Tj (>) Tj (0 and 0le q) Tj (<) Tj (e^{-tau a} such that for) Tj T* (each label l and test function f there is a constant A_{l,f} with) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 156 cm
+Q
+q
+1 0 0 1 61 143 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (int_{u) Tj (>) Tj (0}e^{-ntau u},dmu_{l,f}le A_{l,f}q^nqquad\(ninmathbb N\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 132 cm
+Q
+q
+1 0 0 1 61 106 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg (The scalar H2-32 says that for any finite measure mu satisfying this inequality, mu\({0) Tj (<) Tj (u) Tj (<) Tj (a}\)=0. Its mechanism is) Tj T* (elementary: on 0) Tj (<) Tj (u) Tj (<) Tj (a, e^{-ntau u}ge e^{-ntau a}, hence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 95 cm
+Q
+q
+1 0 0 1 61 82 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (mu\({0) Tj (<) Tj (u) Tj (<) Tj (a}\),e^{-ntau a}le A q^n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 71 cm
+Q
+ 
+endstream
+endobj
+11 0 obj
+<<
+/Length 5522
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 61 721 cm
+q
+BT 1 0 0 1 0 56 Tm 13 TL /F1 9 Tf 0 0 0 rg (Because q e^{tau a}) Tj (<) Tj (1, the right-hand ratio tends to zero, proving band exclusion. The checked reduction uses H2-32) Tj T* (for every one-field generator, identifies vanishing diagonal band measure with vanishing spectral projection, extends) Tj T* (this through the linear span, removes the vacuum contribution, and invokes the existing local real-time cosine-escape) Tj T* (theorem. The resulting implication to the centered one-field parent criterion is merged PR #333550) Tj T* (\(https://github.com/lefttosolve2/open-math-agents/pull/333550\). H1-32 is not established by this argument.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 710 cm
+Q
+q
+1 0 0 1 61 645 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (The upstream H2-32 target was independently proved and merged in PR #368505) Tj T* (\(https://github.com/lefttosolve2/open-math-agents/pull/368505\), authored by a different contributor. The author's exact) Tj T* (H2-32 file and checker record \(https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/yang-mills-h2-v) Tj T* (erified-2026-12-25/README.md#ym-32--laplace-band-exclusion\) are archived separately and were not that merged) Tj T* (upstream file.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 634 cm
+Q
+q
+1 0 0 1 61 612 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (3. Orthogonal-sector bounded-time reduction \(YM-33\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 601 cm
+Q
+q
+1 0 0 1 61 575 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (For a vector v orthogonal to the one-field vacuum span and to the vacuum, let mu_v be its finite diagonal spectral) Tj T* (measure and) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 564 cm
+Q
+q
+1 0 0 1 61 551 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (F_v\(n\)=int e^{-ntau|u|},dmu_v.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 540 cm
+Q
+q
+1 0 0 1 61 514 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg (The open physical hypothesis H1-33 asserts a common tau) Tj (>) Tj (0 with F_v\(n+1\)letfrac12 F_v\(n\) for every eligible v and) Tj T* (every n. Induction gives F_v\(4\)le F_v\(0\)/16=mu_v\(X\)/16.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 503 cm
+Q
+q
+1 0 0 1 61 490 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (The scalar H2-33 says that if a finite positive measure mu satisfies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 479 cm
+Q
+q
+1 0 0 1 61 466 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (int e^{-s|u|},dmulemu\(X\)/16,) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 455 cm
+Q
+q
+1 0 0 1 61 442 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (then some tin[0,8s] satisfies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 431 cm
+Q
+q
+1 0 0 1 61 418 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (intcos\(tu\),dmulemu\(X\)/2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 407 cm
+Q
+q
+1 0 0 1 61 342 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (One route is to average cos\(tu\) over a bounded interval, exchange integrals using finiteness, and split the spectrum) Tj T* (into low- and high-frequency regions. The exact constants and all measure-theoretic side conditions are those of the) Tj T* (archived Lean proof, not an assertion that a heuristic averaging argument alone has been checked. Applying H2-33 at) Tj T* (s=4tau yields tin[0,32tau] and the parent cosine-correlation witness. The formal reassembly is merged PR #336178) Tj T* (\(https://github.com/lefttosolve2/open-math-agents/pull/336178\). H1-33 remains open.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 331 cm
+Q
+q
+1 0 0 1 61 266 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (The upstream H2-33 target was subsequently solved by a different contributor in merged PR #369410) Tj T* (\(https://github.com/lefttosolve2/open-math-agents/pull/369410\), using a different averaging bound. The author's) Tj T* (archived H2-33 proof file and checker record \(https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/y) Tj T* (ang-mills-h2-verified-2026-12-25/README.md#ym-33--fourier-averaging\) are distinct from that upstream merged) Tj T* (proof.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 255 cm
+Q
+q
+1 0 0 1 61 233 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (4. What remains open) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 222 cm
+Q
+q
+1 0 0 1 61 170 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (These reductions isolate finite-measure analytic steps from demanding physical input. Neither H1 is a consequence of) Tj T* (the scalar lemmas. In particular, a uniform estimate for actual interacting Wilson spectral measures, compatible) Tj T* (reconstruction, and the remaining problem-tree obligations would require separate results. No statement here) Tj T* (establishes the existence of a four-dimensional quantum Yang\226Mills theory or a positive mass gap.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 159 cm
+Q
+q
+1 0 0 1 61 137 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 7 Tm /F2 15 Tf 22 TL (5. Reproducibility and credit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 126 cm
+Q
+q
+1 0 0 1 61 61 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (The merged reduction files and their original checker reports are linked from the PRs above. The evidence archive \(htt) Tj T* (ps://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/yang-mills-h2-verified-2026-12-25/README.md\)) Tj T* -0.104875 Tw (gives pinned upstream commits, exact H2 file paths, blob identifiers, checker receipts and replay instructions. We credit) Tj T* 0 Tw (the earlier real-time criterion and cosine-escape results to William7743 and preserve all contributor credit in the source) Tj T* (files. Upstream H2-32 PR #368505 and H2-33 PR #369410 were authored by others; their merges are not attributed to) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+12 0 obj
+<<
+/Length 298
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 61 760 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (this paper's author. This manuscript was prepared with AI assistance and requires independent mathematical review) Tj T* (before any claim beyond its stated formal interfaces.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000515 00000 n 
+0000000709 00000 n 
+0000000903 00000 n 
+0000000971 00000 n 
+0000001321 00000 n 
+0000001392 00000 n 
+0000006681 00000 n 
+0000012255 00000 n 
+trailer
+<<
+/ID 
+[<6852f09e55a3d2bd32b56ad8cea92d0a><6852f09e55a3d2bd32b56ad8cea92d0a>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 8 0 R
+/Root 7 0 R
+/Size 13
+>>
+startxref
+12604
+%%EOF
