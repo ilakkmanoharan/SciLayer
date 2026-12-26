@@ -1,0 +1,54 @@
+{
+  "slug": "yang-mills-conditional-spectral-reductions",
+  "title": "Two Conditional Spectral Reductions in the Yang–Mills Mass-Gap Program",
+  "abstract": "Two merged LeftToSolve reductions isolate a centered one-field spectral-band criterion and an orthogonal-sector bounded-time criterion into open physical H1 hypotheses and finite-measure H2 lemmas. Both H2 targets were subsequently merged upstream through other contributors; the author's distinct exact proof files have archived checker receipts. The physical H1 estimates, Yang–Mills existence and mass gap remain open.",
+  "articleType": "Research Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "All rights reserved",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/yang-mills-conditional-spectral-reductions",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-26",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang–Mills",
+    "mass gap",
+    "spectral measure",
+    "Laplace moments",
+    "Fourier averaging",
+    "Lean 4",
+    "conditional reduction"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-26",
+      "summary": "Merged conditional reductions, archived proof evidence, and open physical hypotheses."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/yang-mills-conditional-spectral-reductions/yang-mills-conditional-spectral-reductions.pdf"
+    },
+    {
+      "label": "Public proof source and checker evidence",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/yang-mills-h2-verified-2026-12-25/README.md"
+    },
+    {
+      "label": "Prior finite-measure preprint",
+      "href": "https://doi.org/10.5281/zenodo.25641912"
+    }
+  ]
+}
