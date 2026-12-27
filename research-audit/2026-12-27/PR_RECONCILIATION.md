@@ -20,3 +20,10 @@ Snapshot: 2026-12-27 (America/Chicago). Owner PRs retrieved across all states. T
 - Paper: No exact manuscript match in scanned material; retrieve or draft if research.
 - Lean: No Lean source located in scanned files; determine whether formalization is applicable.
 - Publication: No publication reference identified; eligibility/review pending.
+
+## Remediation additions after inventory snapshot
+
+### SG and RS companion manuscripts
+
+- [Metric Distortion, Causal Boundaries and Dimension: Fifteen Scoped Reductions in Spacetime Geometry](https://github.com/ilakkmanoharan/SciLayer/blob/49d60b0358d88a4e7d866bc891746c1bf3b0cd5b/research-audit/2026-12-27/manuscripts/SG01-SG15_PAPER.md) — source-grounded archival research manuscript; covers all numbered results, with original Lean/test scope and pinned public provenance. [Existing public archive PR #24](https://github.com/ilakkmanoharan/lemmalib/pull/24). No new DOI or kernel run; SciLayer source staged pending venue release/review.
+- [Recursive Metric Refinement, Curvature and Spectral Dimension: Eleven Mathematical Reductions and Control Experiments](https://github.com/ilakkmanoharan/SciLayer/blob/6fc2804fe960a532eaf52cc8fb8ee139405c6cfd/research-audit/2026-12-27/manuscripts/RS01-RS11_PAPER.md) — source-grounded archival research manuscript; covers all numbered results, with original Lean/test scope and pinned public provenance. [Existing public archive PR #25](https://github.com/ilakkmanoharan/lemmalib/pull/25). No new DOI or kernel run; SciLayer source staged pending venue release/review.
