@@ -1,0 +1,46 @@
+{
+  "slug": "interaction-rotation-curvature",
+  "title": "Interaction, Rotation and Curvature: Vortices, Gauge Fields, Horizons and Causal Information",
+  "abstract": "We ask whether energy redistribution, angular momentum transport, curvature, horizons and causal information accessibility admit a common modular mathematical framework. A whirlpool illustrates distinct mechanisms: rotation plus inward flow produces spirals; pressure balance produces a depression; sufficiently fast inward flow creates an effective wave horizon. In classical Einstein–Yang–Mills (EYM), gauge-field stress-energy sources geometry, but spacetime is not thereby a literal fluid and black holes are not established garbage collectors. We formulate twelve Interaction–Rotation–Curvature (IRC) and six YM–GR objectives with precise restrictions, proof reductions, elementary analytic results, counterexamples, acceptance criteria and a finite/scalar Lean companion. We derive vortex profiles, conserved budgets, causal-closure and compactness-margin lemmas, and a conditional quadratic-form gap transfer criterion. The open problems concern interacting gauge fields, continuum horizons, redshift-sensitive energy spectra and observational discrimination. Exact finite tests are not quantum-gravity experiments.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/interaction-rotation-curvature",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Einstein–Yang–Mills",
+    "black holes",
+    "vortices",
+    "curvature",
+    "causal information",
+    "formal verification"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfUrl": "/papers/interaction-rotation-curvature/IRC_Einstein_Yang_Mills_Research.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "18 research objectives, elementary analytical and conditional reductions, 20 Lean-checked supporting theorems and 12 finite tests; continuum conjectures remain open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "title": "Research archive",
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/research/irc-2026-12-27/theory/interaction-rotation-curvature"
+    }
+  ]
+}
