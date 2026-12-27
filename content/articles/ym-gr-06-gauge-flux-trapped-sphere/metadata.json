@@ -1,0 +1,45 @@
+{
+  "slug": "ym-gr-06-gauge-flux-trapped-sphere",
+  "title": "YM-GR-06: Integrated Gauge Flux and a Conditional Trapped-Sphere Threshold",
+  "abstract": "For a regular outgoing null hypersurface in a smooth classical Einstein–Yang–Mills solution, we derive an integrated gauge-energy threshold sufficient to turn nonnegative outgoing expansion negative while the ingoing expansion remains negative. In spherical symmetry we strengthen the geometric interpretation with an areal-radius focusing formula and compactness error margin. The threshold is conditional on the actual null solution and regular evolution up to a sphere, not an initial-data existence or cosmic censorship theorem. A finite exact Lean companion verifies the cumulative inequality, strict threshold, and two-expansion sign test.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-gr-06-gauge-flux-trapped-sphere",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Einstein–Yang–Mills",
+    "mathematical physics",
+    "curvature",
+    "formal verification",
+    "trapped surfaces"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfUrl": "/papers/ym-gr-06-gauge-flux-trapped-sphere/YM_GR_06_Research.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Analytical restricted/conditional results; five Lean supporting declarations kernel-checked, four finite regression methods passed. Open EYM and quantum obligations remain."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "title": "Public research archive",
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/research/irc-2026-12-27/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-06"
+    }
+  ]
+}
