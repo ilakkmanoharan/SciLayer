@@ -1,0 +1,97 @@
+{
+  "slug": "computational-spacetime-biological-dynamics",
+  "title": "Computational Spacetime and Biological Agent Dynamics",
+  "abstract": "This program studies eight separable analogies between biological organization, information processing, causal geometry, barrier transmission, local conservation and inner speech. We supply 16 exact supporting statements checked using Lean 4.19.0 and 6,351 finite regression cases. These are elementary, explicitly scoped formal results and counterexamples, not proof of a simulated physical universe, an afterlife, black-hole garbage collection, quantum macroscopic traversal, antigravity, or an external origin of thoughts. Each standalone subpaper includes mathematical definitions, reductions, proofs, an open hypothesis, counterexamples, reproducibility and references.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/computational-spacetime-biological-dynamics",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "computational analogies",
+    "causal geometry",
+    "biological organization",
+    "information processing",
+    "local conservation",
+    "Lean formal verification"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "64b668fad6cba3078cd70406065ebbb61a71fceb",
+      "createdAt": "2026-12-27",
+      "summary": "Author-directed AI-assisted preprint, sixteen scoped Lean checked statements, 6,351 finite regressions and eight open hypotheses. No independent peer review or physical validation."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Full research paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/computational-spacetime-biological-dynamics/CSBAD_Research_Paper.pdf"
+    },
+    {
+      "label": "Reproducibility packet (all nine papers, Lean code, tests, checksums)",
+      "href": "https://sci-layer.vercel.app/papers/computational-spacetime-biological-dynamics/CSBAD_Research_Packet.zip"
+    },
+    {
+      "label": "alphaXiv AI Track preprint",
+      "href": "https://www.alphaxiv.org/abs/2612.computational-spacetime-biological-dynamics"
+    },
+    {
+      "label": "Pinned manuscript source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/manuscript.md"
+    },
+    {
+      "label": "Lean verification audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Open hypotheses",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/CONJECTURES.md"
+    },
+    {
+      "label": "CSBAD-01 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-01/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-02 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-02/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-03 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-03/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-04 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-04/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-05 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-05/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-06 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-06/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-07 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-07/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-08 supporting paper (PDF)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-08/Research_Paper.pdf"
+    }
+  ]
+}
