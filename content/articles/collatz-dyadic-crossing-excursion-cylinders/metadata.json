@@ -1,0 +1,64 @@
+{
+  "slug": "collatz-dyadic-crossing-excursion-cylinders",
+  "title": "Dyadic First Crossings and Finite Excursion Cylinders for Collatz",
+  "abstract": "A deterministic finite maximal inequality bounds parity-residue classes supporting upward Collatz excursions above a floor. Ten new Lean declarations are audited. Analytic first-crossing and sparse suffix-minimum reductions identify the fixed-integer obstruction that remains open; no claim of Collatz convergence.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC BY 4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-dyadic-crossing-excursion-cylinders",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "number theory",
+    "parity cylinders",
+    "dyadic first crossings",
+    "finite maximal inequality",
+    "Lean",
+    "discrete dynamics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfFile": "paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "pdfFile": "paper.pdf",
+      "commit": "902b05eb5e777eb8c524fb90972189883d029219",
+      "createdAt": "2026-12-28",
+      "summary": "CIRAC-08F v0.1, AI-assisted, not peer reviewed. Finite theorems verified; uniform drift ceiling and Collatz remain open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical manuscript source, Lean, tests and audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/902b05eb5e777eb8c524fb90972189883d029219/research/CIRAC-08F-2026-12-28"
+    },
+    {
+      "label": "Download paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-dyadic-crossing-excursion-cylinders/paper.pdf"
+    },
+    {
+      "label": "Research archive PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    },
+    {
+      "label": "Predecessor CIRAC-08E (Zenodo DOI)",
+      "href": "https://doi.org/10.5281/zenodo.25708151"
+    },
+    {
+      "label": "Author ORCID",
+      "href": "https://orcid.org/0009-0008-8073-5416"
+    }
+  ]
+}
