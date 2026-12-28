@@ -1,10 +1,3 @@
----
-title: "CSBAD-D | Operational Gravity, Emergent Curvature and Quantum Recovery"
-author: "Ilakkuvaselvi Manoharan, Independent Researcher (ORCID 0009-0008-8073-5416)"
-date: "2026-12-28 | Version 0.1 | Consolidated research draft"
-geometry: margin=0.9in
-fontsize: 11pt
----
 
 # Abstract
 

@@ -1,10 +1,3 @@
----
-title: "CSBAD-03D | Emergent Curved Spacetime from Interaction Graphs"
-author: "Ilakkuvaselvi Manoharan, Independent Researcher (ORCID 0009-0008-8073-5416)"
-date: "2026-12-28 | Version 0.1 | Research-stage preprint draft"
-geometry: margin=0.9in
-fontsize: 11pt
----
 
 # Abstract
 
@@ -38,8 +31,7 @@ $$0\leq\lambda t_n-\log a_n\leq T\lambda^2 h/2.$$
 
 With $a_n\geq1$, the reciprocal difference obeys $|a_n^{-1}-e^{-\lambda t_n}|\leq T\lambda^2h/2$ because $e^{-x}$ is 1-Lipschitz for nonnegative x. The maximum physical 1D advance during a tick is $\delta R_n$ and differs from $h/a_n$ by less than $\delta$. The cone radius between layers hence satisfies
 
-$$\left|\delta\sum_{l=n}^{m-1}R_l-\int_{t_n}^{t_m}e^{-\lambda t}dt\right|\leq
-(m-n)\delta+T^2\lambda^2h/2+T\lambda h.$$
+$$\left|\delta\sum_{l=n}^{m-1}R_l-\int_{t_n}^{t_m}e^{-\lambda t}dt\right|\leq (m-n)\delta+T^2\lambda^2h/2+T\lambda h.$$
 
 The last term bounds the left Riemann quadrature using the Lipschitz constant lambda. Since $\delta=h^2$, this is uniform $O(h)$ on compact time intervals. Causal reachability therefore converges off the null boundary (a strict interior/exterior margin eventually fixes the decision); the null boundary itself may have rounding ambiguity at finite h.
 
@@ -53,8 +45,7 @@ Indeed the cone slopes determine the ratio of spatial and temporal coefficients,
 
 For the inferred 1+1 metric, the only nonzero connection coefficients (up to lower-index symmetry) are $\Gamma^0_{11}=aa'$ and $\Gamma^1_{01}=a'/a$. Under the convention yielding positive de Sitter scalar curvature, direct substitution gives $R_{00}=-a''/a, R_{11}=aa''$ and scalar $R=2a''/a=2\lambda^2$. This is strictly nonflat for lambda>0. Define a graph-label curvature estimator on interior layers:
 
-$$\mathcal R_h(n)=2\frac{a_{n+1}-2a_n+a_{n-1}}{h^2a_n}
-=\frac{2\lambda^2}{1+\lambda h}.$$
+$$\mathcal R_h(n)=2\frac{a_{n+1}-2a_n+a_{n-1}}{h^2a_n} =\frac{2\lambda^2}{1+\lambda h}.$$
 
 The equality is exact by substituting neighboring scale ratios; its error is $2\lambda^3h/(1+\lambda h)$. This proves uniform curvature convergence for the *label-based* estimator, not convergence of arbitrary graph curvature. Inferring second derivatives directly from rounded adjacency speeds would amplify rounding noise and is not justified by cone convergence alone.
 

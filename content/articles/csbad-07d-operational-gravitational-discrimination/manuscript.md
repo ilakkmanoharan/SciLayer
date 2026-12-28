@@ -1,10 +1,3 @@
----
-title: "CSBAD-07D | Operational Gravitational Discrimination"
-author: "Ilakkuvaselvi Manoharan, Independent Researcher (ORCID 0009-0008-8073-5416)"
-date: "2026-12-28 | Version 0.1 | Research-stage preprint draft"
-geometry: margin=0.9in
-fontsize: 11pt
----
 
 # Abstract
 
@@ -38,9 +31,7 @@ where dimensionless $z_i$ is the independently acquired, centered workload contr
 
 For arbitrary observations, let X be the nuisance design matrix and let P be its orthogonal projector. If $z\in \operatorname{col}(X)$, an apparent effect can be absorbed into nuisance coefficients; $\alpha$ is not identifiable. Otherwise $z_\perp=(I-P)z$ is nonzero and the least-squares estimator, after subtracting the conventional signal, is
 
-$$\hat\alpha=\frac{z_\perp^T y}{s_0\|z_\perp\|^2},\qquad
-|\hat\alpha-\alpha|\leq
-\frac{\|(I-P)u\|}{|s_0|\|z_\perp\|}.$$
+$$\hat\alpha=\frac{z_\perp^T y}{s_0\|z_\perp\|^2},\qquad |\hat\alpha-\alpha|\leq \frac{\|(I-P)u\|}{|s_0|\|z_\perp\|}.$$
 
 Proof: multiply by $z_\perp^T$, use orthogonality to X and $z_\perp^Tz=\|z_\perp\|^2$, then Cauchy-Schwarz. If z is collinear with energy or thermal covariates, no sample size resolves this failure.
 
@@ -48,8 +39,7 @@ Proof: multiply by $z_\perp^T$, use orthogonality to X and $z_\perp^Tz=\|z_\perp
 
 For equally spaced gates $t_i=i\Delta t$ with contrasts $(+1,-1,-1,+1)$, define $C(y)=y_0-y_1-y_2+y_3$. Both $C(1)=0$ and $C(t)=0$. Thus
 
-$$\hat\alpha=C(y)/(4s_0),\qquad
-|\hat\alpha-\alpha|\leq\epsilon/|s_0|$$
+$$\hat\alpha=C(y)/(4s_0),\qquad |\hat\alpha-\alpha|\leq\epsilon/|s_0|$$
 
 if each residual error is bounded by $\epsilon$. Proof: the workload contrast has C(z)=4 and the triangle inequality bounds $|C(u)|\leq4\epsilon$. If independent zero-mean noise has common standard deviation $\sigma$, the variance of the estimator is $\sigma^2/(4s_0^2)$ per block; averaging B independent blocks divides variance by B. A two-sided normal approximation with systematic contrast bound $\epsilon_{\rm sys}$ yields the planning half-width
 

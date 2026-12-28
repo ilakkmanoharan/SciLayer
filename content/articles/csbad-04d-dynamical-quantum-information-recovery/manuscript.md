@@ -1,10 +1,3 @@
----
-title: "CSBAD-04D | Dynamical Quantum Information Recovery"
-author: "Ilakkuvaselvi Manoharan, Independent Researcher (ORCID 0009-0008-8073-5416)"
-date: "2026-12-28 | Version 0.1 | Research-stage preprint draft"
-geometry: margin=0.9in
-fontsize: 11pt
----
 
 # Abstract
 
@@ -20,8 +13,7 @@ Fix finite routes r in a causal graph, independently sampled with weights $w_r\g
 
 On $d$-dimensional logical Hilbert space, $d\geq2$, enlarge receiver B and environment E by orthogonal erasure flags $|e\rangle$. At each observation p=$p_t$, define an isometry
 
-$$V_p|\psi\rangle=\sqrt{1-p}|\psi\rangle_B|e\rangle_E+
-\sqrt p|e\rangle_B|\psi\rangle_E.$$
+$$V_p|\psi\rangle=\sqrt{1-p}|\psi\rangle_B|e\rangle_E+ \sqrt p|e\rangle_B|\psi\rangle_E.$$
 
 The cross terms vanish in inner products because flags are orthogonal to the logical space; $V_p^\dagger V_p=I$. Tracing E gives the flagged erasure channel
 
