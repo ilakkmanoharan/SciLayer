@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w6-likelihood-budgets",
+  "title": "Quadratic conditional likelihood budgets for Wilson endpoint mixtures",
+  "abstract": "We derive a squared log-oscillation criterion for conditional inverse moments and a weaker entropy criterion for averaged twist overlap. We identify a finite Gibbs interpolation reduction; uniform estimates for actual weak-coupling Wilson separators remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-likelihood-budgets",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "eb918981011ac63f540a2414a46b0e38f609a889",
+      "createdAt": "2026-12-28",
+      "summary": "W6-D1: review preprint. Finite analytic and conditional results; the actual continuum-uniform Wilson hypotheses remain open. Discrete certificate audit passed. Author and independent mathematical review not yet recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-likelihood-budgets/Research_Paper.pdf"
+    },
+    {
+      "label": "Review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/11"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/eb918981011ac63f540a2414a46b0e38f609a889/research/ym-wilson-w6-20261228/W6-D1/manuscript.md"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52277719505"
+    }
+  ]
+}

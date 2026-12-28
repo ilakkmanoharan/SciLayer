@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w6-spectral-witness",
+  "title": "Local SU(2) variance and a dual finite-energy spectral witness",
+  "abstract": "We prove a polynomial lower bound for the variance of a single normalized SU(2) plaquette trace under a finite Wilson measure, and a spectral criterion using a separate low-energy probe rather than a full energy bound on the target observable. Nonzero continuum local observables and uniform moment and probe bounds remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-spectral-witness",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "939c507879a6e7bed7666c4cc8f32f69d4d8f5e9",
+      "createdAt": "2026-12-28",
+      "summary": "W6-54: review preprint. Finite analytic and conditional results; the actual continuum-uniform Wilson hypotheses remain open. Discrete certificate audit passed. Author and independent mathematical review not yet recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-spectral-witness/Research_Paper.pdf"
+    },
+    {
+      "label": "Review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/12"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/939c507879a6e7bed7666c4cc8f32f69d4d8f5e9/research/ym-wilson-w6-20261228/W6-54/manuscript.md"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52278042031"
+    }
+  ]
+}

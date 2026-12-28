@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w6-rotation-matching",
+  "title": "Covariant link deformation normalization and conditional rotation matching",
+  "abstract": "We derive the classical normalization of a plaquette-based link deformation, show coherent accumulation over loops of bounded physical length, and identify quantitative stochastic matching conditions for actual Wilson measures. This does not establish continuous rotational covariance or Osterwalder–Schrader reconstruction.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-rotation-matching",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "e5a097e126fa7cd790e09ee2b2994dde9bb8afb4",
+      "createdAt": "2026-12-28",
+      "summary": "W6-55: review preprint. Finite analytic and conditional results; the actual continuum-uniform Wilson hypotheses remain open. Discrete certificate audit scheduled for final formatting revision. Author and independent mathematical review not yet recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-rotation-matching/Research_Paper.pdf"
+    },
+    {
+      "label": "Review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/9"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e5a097e126fa7cd790e09ee2b2994dde9bb8afb4/research/ym-wilson-w6-20261228/W6-55/manuscript.md"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52278093174"
+    }
+  ]
+}
