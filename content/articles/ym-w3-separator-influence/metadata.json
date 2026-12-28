@@ -58,8 +58,8 @@
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/ym-wilson-w3-20261228/research/ym-wilson-w3-20261228/PUBLICATION_RECEIPTS.md"
     },
     {
-      "label": "Lean 4.33.1 hosted verification (restricted discrete declarations)",
-      "href": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52241616559"
+      "label": "Public Lean compiler and axiom extract",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/ym-wilson-w3-20261228/research/ym-wilson-w3-20261228/evidence/lean-compiler-extract.txt"
     }
   ]
 }
