@@ -1,0 +1,56 @@
+{
+  "slug": "ccgv-11-yang-mills-gravitational-curvature",
+  "title": "CCGV-11: Yang-Mills field interactions and gravitational curvature",
+  "abstract": "A classical local Yang–Mills stress-energy identity bounds momentum flux by energy density, and explains why scalar curvature need not grow monotonically with classical gauge energy. Coupled EYM dynamics remain open; no Lean kernel check or quantum Yang–Mills mass-gap solution is claimed.",
+  "articleType": "Research Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ccgv-11-yang-mills-gravitational-curvature",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Einstein–Yang–Mills",
+    "classical gauge theory",
+    "curvature",
+    "conditional analysis",
+    "open research"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Original historical manuscript and unchanged PDF; preprint, not independently peer reviewed. Original mathematical scope and author-review disclaimer retained."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (original historical draft)",
+      "href": "https://sci-layer.vercel.app/papers/ccgv-11-yang-mills-gravitational-curvature/ccgv-11-yang-mills-gravitational-curvature.pdf"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/15"
+    },
+    {
+      "label": "Hypothesis and verification matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/3747721c84a298b2e0ef6c6bfd52cafcd1608df5/theory/EYM-THEORY-01/research-areas/01-classical-curvature/lemmas/CCGV-11/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/1"
+    }
+  ]
+}

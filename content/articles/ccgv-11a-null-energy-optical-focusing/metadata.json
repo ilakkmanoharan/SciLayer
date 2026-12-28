@@ -1,0 +1,56 @@
+{
+  "slug": "ccgv-11a-null-energy-optical-focusing",
+  "title": "CCGV-11A: Yang-Mills null-energy budgets and conditional optical focusing",
+  "abstract": "Under the stated classical Einstein–Yang–Mills assumptions, null Ricci contraction is nonnegative and an integrated null energy budget gives conditional optical focusing. Two exact integer companion declarations have historical Lean evidence; a compatible coupled flux estimate remains open. Original research draft, not independently reviewed.",
+  "articleType": "Research Note",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ccgv-11a-null-energy-optical-focusing",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Einstein–Yang–Mills",
+    "classical gauge theory",
+    "curvature",
+    "conditional analysis",
+    "open research"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Original historical manuscript and unchanged PDF; preprint, not independently peer reviewed. Original mathematical scope and author-review disclaimer retained."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (original historical draft)",
+      "href": "https://sci-layer.vercel.app/papers/ccgv-11a-null-energy-optical-focusing/ccgv-11a-null-energy-optical-focusing.pdf"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/14"
+    },
+    {
+      "label": "Hypothesis and verification matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b94fc69c54eb15f63a304610c89873808702b3a8/theory/EYM-THEORY-01/research-areas/03-null-focusing/lemmas/CCGV-11A/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/3"
+    }
+  ]
+}

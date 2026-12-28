@@ -48,6 +48,18 @@
     {
       "label": "Public Lean audit",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/0e945fbf4f420a8e7b88e18ee7f92ee88215cc13/research/ym-53b7d-h2-w-l5/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/20"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4fd69f47421b9735a8483a020bc6038858e19092/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/L5F/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/8"
     }
   ]
 }

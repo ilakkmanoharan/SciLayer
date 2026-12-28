@@ -60,6 +60,18 @@
     {
       "label": "Public catalog publication register",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/PUBLICATION_REGISTER.md"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/3"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/102ba671b32bd00d02eb9e9f7fdd99e5ba944cb0/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/YM-54-W4/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/34"
     }
   ]
 }

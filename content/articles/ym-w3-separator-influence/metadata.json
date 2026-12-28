@@ -64,6 +64,18 @@
     {
       "label": "Zenodo published preprint bundle — CC BY 4.0, verified file checksums",
       "href": "https://doi.org/10.5281/zenodo.25708119"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/36"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8324aeac9edc1ceaa51c2e8e03bb2bc348ecb49e/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/L5E3-W3/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/22"
     }
   ]
 }

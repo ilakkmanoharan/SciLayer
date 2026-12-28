@@ -48,6 +48,18 @@
     {
       "label": "Public Lean audit",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/852b107dfffbf109c7fa6533d2d7b39f8b7f925c/research/ym-uniform-continuum-20261227/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/24"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/c2449523d52bb58e863a079a75ed2cc6258b337f/theory/YM-THEORY-01/research-areas/01-labels-and-affinity/lemmas/L5C2/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/10"
     }
   ]
 }

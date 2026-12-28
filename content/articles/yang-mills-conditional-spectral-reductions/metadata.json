@@ -53,6 +53,18 @@
     {
       "label": "Zenodo version 2 — both research PDFs (CC BY 4.0)",
       "href": "https://doi.org/10.5281/zenodo.25646017"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/44"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e25ef0cae17e9e0c7c44ccc3a2aa3afcf8294f23/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CONDITIONAL-SPECTRAL/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/43"
     }
   ]
 }

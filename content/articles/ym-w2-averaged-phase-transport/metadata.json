@@ -64,6 +64,18 @@
     {
       "label": "Publication receipts",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/129e31bd312ea5491a911d69e16c7693e93679f2/research/ym-wilson-w2-20261227/L5D3-W2/PUBLICATION_RECEIPTS.md"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/31"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/bab8363d8d207497bd544f5d1af282f4c16293ad/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/L5D3-W2/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/21"
     }
   ]
 }

@@ -56,6 +56,14 @@
     {
       "label": "Lean CI run",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52277718758"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/97758619b3a887a3f2b5d1441556b752ad440a93/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/42"
     }
   ]
 }

@@ -56,6 +56,18 @@
     {
       "label": "Zenodo four-paper collection DOI",
       "href": "https://doi.org/10.5281/zenodo.25706511"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/28"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/57e040035a8769117672d357a3ae473b156fa6a9/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/YM-55-W/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/17"
     }
   ]
 }

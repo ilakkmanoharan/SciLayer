@@ -40,6 +40,18 @@
     {
       "title": "Public research archive",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/research/irc-2026-12-27/theory/interaction-rotation-curvature/ym-gr-followup/ym-gr-04"
+    },
+    {
+      "label": "Historical lemma review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/42"
+    },
+    {
+      "label": "Numbered hypothesis and proof-status matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/442a2967f872281ec112737e78ea756a8319fdd1/theory/EYM-THEORY-01/research-areas/02-feedback-and-gap/lemmas/ym-gr-04/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Public Yang–Mills Mass Gap Lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/28"
     }
   ]
 }

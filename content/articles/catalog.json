@@ -166,6 +166,67 @@
         "single-reality-commit-model-vi-srcm-55-57",
         "single-reality-commit-model-vi-srcm-58-60"
       ]
+    },
+    {
+      "id": "yang-mills-mass-gap",
+      "title": "Yang–Mills — Quantum mass-gap program",
+      "description": "Original conditional reductions, fixed-cutoff analyses, spectral obstructions and open continuum hypotheses. Proof status is linked individually; no solution of the mass gap is claimed.",
+      "order": 13,
+      "articles": [
+        "ym-l5a-center-equivariant-labels",
+        "ym-l5b-unit-seed-affinity",
+        "ym-l5c-exceptional-fiber-affinity",
+        "ym-l5d-charged-sector-coercivity",
+        "ym-l5e-neutral-poincare-reduction",
+        "ym-l5f-conditional-spectral-gap",
+        "ym-uniform-l5c2-affinity-obstruction",
+        "ym-uniform-l5d3-charged-holonomy",
+        "ym-uniform-l5e3-neutral-sweep",
+        "ym-uniform-54-schwinger-compactness",
+        "ym-uniform-55-spectral-reconstruction",
+        "ym-actual-wilson-cut-coercivity",
+        "ym-actual-wilson-gibbs-influence",
+        "ym-actual-wilson-action-entropy",
+        "ym-actual-wilson-time-reconstruction",
+        "ym-w2-averaged-phase-transport",
+        "ym-w2-overlapping-block-coercivity",
+        "ym-w2-variance-spectral-witness",
+        "ym-w2-dense-rotation-reconstruction",
+        "ym-w3-defect-transport",
+        "ym-w3-separator-influence",
+        "ym-w3-smeared-observables",
+        "ym-w3-rotation-ward-defects",
+        "ym-w4-endpoint-entropy",
+        "ym-w4-separator-coercivity",
+        "ym-w4-correlation-persistence",
+        "ym-w4-rotation-score",
+        "ym-w5-endpoint-likelihood",
+        "ym-w5-physical-innovation",
+        "ym-w5-compact-spectral",
+        "ym-w5-rotation-score",
+        "ym-w6-innovation-gram",
+        "ym-w6-rotation-matching",
+        "ym-w6-likelihood-budgets",
+        "ym-w6-spectral-witness",
+        "wilson-midpoint-free-energy-obstruction",
+        "yang-mills-conditional-spectral-reductions"
+      ]
+    },
+    {
+      "id": "einstein-yang-mills",
+      "title": "Classical Einstein–Yang–Mills — Curvature and focusing",
+      "description": "Separate classical gauge-field stress-energy, curvature, feedback and conditional focusing analyses.",
+      "order": 14,
+      "articles": [
+        "ccgv-11-yang-mills-gravitational-curvature",
+        "ccgv-11a-null-energy-optical-focusing",
+        "ccgv-11b-double-null-flux-thresholds",
+        "interaction-rotation-curvature",
+        "ym-gr-01-stress-energy-curvature",
+        "ym-gr-04-weighted-energy-feedback",
+        "ym-gr-05-curved-spacetime-spectral-gap",
+        "ym-gr-06-gauge-flux-trapped-sphere"
+      ]
     }
   ]
 }
