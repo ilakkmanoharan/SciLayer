@@ -1,0 +1,53 @@
+{
+  "slug": "ym-uniform-l5d3-charged-holonomy",
+  "title": "Phase-holonomy path comparison for charged Wilson sectors",
+  "abstract": "We derive a charged-sector Poincare criterion that does not require matched transition overlap. A probability-weighted collection of relative-increment cycles with nontrivial character holonomy yields a coercive estimate from a computable directed-edge congestion constant. We give the simpler constant-phase local Fourier alternative and distinguish the remaining physical Wilson construction.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-uniform-l5d3-charged-holonomy",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "spectral gap",
+    "conditional reductions",
+    "Lean 4",
+    "continuum reconstruction"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Analytical restricted or conditional theorem; four discrete companion declarations checked in Lean 4.33.1. Actual uniform Wilson and continuum estimates open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-uniform-l5d3-charged-holonomy/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/852b107dfffbf109c7fa6533d2d7b39f8b7f925c/research/ym-uniform-continuum-20261227/L5D3"
+    },
+    {
+      "label": "Public Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/852b107dfffbf109c7fa6533d2d7b39f8b7f925c/research/ym-uniform-continuum-20261227/LEAN_AUDIT.md"
+    }
+  ]
+}

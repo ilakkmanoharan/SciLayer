@@ -1,0 +1,53 @@
+{
+  "slug": "ym-uniform-l5c2-affinity-obstruction",
+  "title": "Global twist affinity obstruction and entropy-controlled collective revelation",
+  "abstract": "We show that exact unit seed affinity, positivity, and a uniform transfer gap do not imply uniform global twist affinity. A fully explicit reversible product family has gap 2/5 for all dimensions and affinity (4/5)^n after resolving the global twist; this rules out deriving the desired affinity from those assumptions alone. A relative-entropy chain rule and finite-prefix estimate give alternative sufficient criteria that isolate the unresolved Wilson collective-tail estimate.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-uniform-l5c2-affinity-obstruction",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "spectral gap",
+    "conditional reductions",
+    "Lean 4",
+    "continuum reconstruction"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Analytical restricted or conditional theorem; four discrete companion declarations checked in Lean 4.33.1. Actual uniform Wilson and continuum estimates open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-uniform-l5c2-affinity-obstruction/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/852b107dfffbf109c7fa6533d2d7b39f8b7f925c/research/ym-uniform-continuum-20261227/L5C2"
+    },
+    {
+      "label": "Public Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/852b107dfffbf109c7fa6533d2d7b39f8b7f925c/research/ym-uniform-continuum-20261227/LEAN_AUDIT.md"
+    }
+  ]
+}

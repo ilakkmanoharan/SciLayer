@@ -1,0 +1,53 @@
+{
+  "slug": "ym-uniform-54-schwinger-compactness",
+  "title": "Diagonal Schwinger limits and nontriviality witnesses for a continuum construction",
+  "abstract": "We give a countable-core compactness criterion for gauge-invariant Euclidean correlation functionals, establish passage of finite reflection positivity to compatible limits, and show a positive-time lower bound that prevents an entirely trivial or infinite-energy excited sector. The hypotheses demand actual renormalized correlation control; they do not follow from a transfer spectral gap.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-uniform-54-schwinger-compactness",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "spectral gap",
+    "conditional reductions",
+    "Lean 4",
+    "continuum reconstruction"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Analytical restricted or conditional theorem; four discrete companion declarations checked in Lean 4.33.1. Actual uniform Wilson and continuum estimates open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-uniform-54-schwinger-compactness/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/852b107dfffbf109c7fa6533d2d7b39f8b7f925c/research/ym-uniform-continuum-20261227/YM-54"
+    },
+    {
+      "label": "Public Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/852b107dfffbf109c7fa6533d2d7b39f8b7f925c/research/ym-uniform-continuum-20261227/LEAN_AUDIT.md"
+    }
+  ]
+}
