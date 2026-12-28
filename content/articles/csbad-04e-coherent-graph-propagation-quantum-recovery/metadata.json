@@ -1,0 +1,68 @@
+{
+  "slug": "csbad-04e-coherent-graph-propagation-quantum-recovery",
+  "title": "CSBAD-04E | Coherent Graph Propagation and Quantum Recovery",
+  "abstract": "Finite evolving-graph single-excitation propagation derives an amplitude-damping channel, recovery lower bound and coherent global revival. Eleven supporting Lean statements, 2,702 synthetic checks. No physical black-hole channel or complete operator formalization. AI assistance disclosed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/a3a168433b076ba38be2d69248a165b20865d4be/theory/CSBAD-04E",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "mathematical physics",
+    "causal geometry",
+    "quantum information",
+    "Lean",
+    "computational gravity"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "a3a168433b076ba38be2d69248a165b20865d4be",
+      "createdAt": "2026-12-28",
+      "summary": "Paper-first E-stage focal lemma; analytic restrictions, locally verified real algebra, synthetic experiments and open physical hypotheses distinguished."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PDF",
+      "href": "https://sci-layer.vercel.app/papers/csbad-04e-coherent-graph-propagation-quantum-recovery/CSBAD_04E_Research_Paper.pdf"
+    },
+    {
+      "label": "Editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/a3a168433b076ba38be2d69248a165b20865d4be/theory/CSBAD-04E/manuscript.md"
+    },
+    {
+      "label": "Pinned canonical research batch",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/a3a168433b076ba38be2d69248a165b20865d4be/theory/CSBAD-04E"
+    },
+    {
+      "label": "Lean axiom audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/a3a168433b076ba38be2d69248a165b20865d4be/theory/CSBAD-04E/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/a3a168433b076ba38be2d69248a165b20865d4be/theory/CSBAD-04E/lean/CSBAD04E.lean"
+    },
+    {
+      "label": "Open hypotheses",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/a3a168433b076ba38be2d69248a165b20865d4be/theory/CSBAD-04E/CONJECTURES.md"
+    },
+    {
+      "label": "Corresponding review PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/75"
+    }
+  ]
+}

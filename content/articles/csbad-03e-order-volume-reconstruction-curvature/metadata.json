@@ -1,0 +1,68 @@
+{
+  "slug": "csbad-03e-order-volume-reconstruction-curvature",
+  "title": "CSBAD-03E | Order-Volume Reconstruction and Four-Dimensional Curvature",
+  "abstract": "Causal order and calibrated volume identify a continuum conformal factor under standard conditions. Conditional 4D curvature consistency and noise amplification. Seven supporting Lean statements, 3,022 synthetic assertions. Generic graph reconstruction and Einstein dynamics open. AI assistance disclosed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/33decaf16d9e0f828a974331dad10f0e2b64b4c1/theory/CSBAD-03E",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "mathematical physics",
+    "causal geometry",
+    "quantum information",
+    "Lean",
+    "computational gravity"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "33decaf16d9e0f828a974331dad10f0e2b64b4c1",
+      "createdAt": "2026-12-28",
+      "summary": "Paper-first E-stage focal lemma; analytic restrictions, locally verified real algebra, synthetic experiments and open physical hypotheses distinguished."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PDF",
+      "href": "https://sci-layer.vercel.app/papers/csbad-03e-order-volume-reconstruction-curvature/CSBAD_03E_Research_Paper.pdf"
+    },
+    {
+      "label": "Editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/33decaf16d9e0f828a974331dad10f0e2b64b4c1/theory/CSBAD-03E/manuscript.md"
+    },
+    {
+      "label": "Pinned canonical research batch",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/33decaf16d9e0f828a974331dad10f0e2b64b4c1/theory/CSBAD-03E"
+    },
+    {
+      "label": "Lean axiom audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/33decaf16d9e0f828a974331dad10f0e2b64b4c1/theory/CSBAD-03E/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/33decaf16d9e0f828a974331dad10f0e2b64b4c1/theory/CSBAD-03E/lean/CSBAD03E.lean"
+    },
+    {
+      "label": "Open hypotheses",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/33decaf16d9e0f828a974331dad10f0e2b64b4c1/theory/CSBAD-03E/CONJECTURES.md"
+    },
+    {
+      "label": "Corresponding review PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/77"
+    }
+  ]
+}

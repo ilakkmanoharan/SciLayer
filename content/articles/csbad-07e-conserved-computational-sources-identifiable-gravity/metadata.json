@@ -1,0 +1,68 @@
+{
+  "slug": "csbad-07e-conserved-computational-sources-identifiable-gravity",
+  "title": "CSBAD-07E | Conserved Computational Sources and Identifiable Gravity",
+  "abstract": "A covariant scalar proxy and projected identifiability theorem with robust conditional confidence bounds. Eight supporting Lean 4.33.1 statements, 5,827 synthetic assertions. No measured anomalous gravitational coupling; author and independent review outstanding. AI assistance disclosed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6790706373f8827cc9d1b84d62e03319e600f2e0/theory/CSBAD-07E",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "mathematical physics",
+    "causal geometry",
+    "quantum information",
+    "Lean",
+    "computational gravity"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "6790706373f8827cc9d1b84d62e03319e600f2e0",
+      "createdAt": "2026-12-28",
+      "summary": "Paper-first E-stage focal lemma; analytic restrictions, locally verified real algebra, synthetic experiments and open physical hypotheses distinguished."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PDF",
+      "href": "https://sci-layer.vercel.app/papers/csbad-07e-conserved-computational-sources-identifiable-gravity/CSBAD_07E_Research_Paper.pdf"
+    },
+    {
+      "label": "Editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6790706373f8827cc9d1b84d62e03319e600f2e0/theory/CSBAD-07E/manuscript.md"
+    },
+    {
+      "label": "Pinned canonical research batch",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6790706373f8827cc9d1b84d62e03319e600f2e0/theory/CSBAD-07E"
+    },
+    {
+      "label": "Lean axiom audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6790706373f8827cc9d1b84d62e03319e600f2e0/theory/CSBAD-07E/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6790706373f8827cc9d1b84d62e03319e600f2e0/theory/CSBAD-07E/lean/CSBAD07E.lean"
+    },
+    {
+      "label": "Open hypotheses",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6790706373f8827cc9d1b84d62e03319e600f2e0/theory/CSBAD-07E/CONJECTURES.md"
+    },
+    {
+      "label": "Corresponding review PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/76"
+    }
+  ]
+}
