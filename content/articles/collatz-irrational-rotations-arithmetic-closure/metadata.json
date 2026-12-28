@@ -1,0 +1,57 @@
+{
+  "slug": "collatz-irrational-rotations-arithmetic-closure",
+  "title": "Irrational Rotations, Arithmetic Closure and Conditional Divergence Obstructions for Collatz",
+  "abstract": "The accelerated odd Collatz map is an irrational circle rotation with a positive state-dependent logarithmic correction. We derive the exact closure equation, an integer affine cycle test, and a sharpened finite cycle inequality using distinct positive odd terms. For a hypothetical divergent orbit, we establish quantitative Fourier averaging and uniform recurrence to every open mantissa arc. These conditions complement arithmetic residue-context restrictions from AR-E6. We prove a fixed-point exclusion and a finite exponent-word census, while explaining why irrationality and equidistribution alone do not exclude divergence. The accompanying Lean 4.19.0 file verifies ten discrete declarations; real logarithms, Fourier sums, and full mechanical-word arguments are analytic only.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC BY 4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-irrational-rotations-arithmetic-closure",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "irrational rotations",
+    "arithmetic closure",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfFile": "paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "pdfFile": "paper.pdf",
+      "commit": "c2de1773a75b18cf5ca53a97a624d57937f2141c",
+      "createdAt": "2026-12-27",
+      "summary": "CIRAC v0.1 — AI-assisted research preprint; discrete Lean checks and restricted results; unrestricted Collatz remains open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Pinned source and original verification evidence",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/c2de1773a75b18cf5ca53a97a624d57937f2141c/research/CIRAC-2026-12-27"
+    },
+    {
+      "label": "Hosted Lean replay",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/52213553931"
+    },
+    {
+      "label": "Zenodo canonical DOI",
+      "href": "https://doi.org/10.5281/zenodo.25703590"
+    },
+    {
+      "label": "alphaXiv AI Track",
+      "href": "https://www.alphaxiv.org/abs/2612.collatz-irrational-rotations-arithmetic-closure"
+    }
+  ]
+}
