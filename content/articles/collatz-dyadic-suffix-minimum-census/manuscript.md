@@ -20,10 +20,13 @@ A *strict suffix minimum* is a state $x_j$ satisfying $x_j\lt x_{j+s}$ for every
 **Theorem 2.1 (kernel verified).** Suppose $n\ge32$, $k\ge0$, $S^i(n)\ge32$ for $0\le i\lt 8k$, and $S^{8k}(n)\ge n$. Then $o_{8k}\ge5k$.
 
 For even $x$ one has $64S(x)=32x$. For odd $x\ge32$, $64S(x)=96x+32\le97x$. Multiplying the successive inequalities gives
+
 $$64^{8k}S^{8k}(n)\le n\,32^{8k-o}97^o,$$
+
 where $o=o_{8k}$. The endpoint inequality and positivity imply $64^{8k}\le32^{8k-o}97^o$. If $o\lt 5k$, set $d=5k-o\gt 0$. Then
-$$32^{8k-o}97^o=32^{3k}97^o32^d
-\lt 32^{3k}97^{5k}\le64^{8k},$$
+
+$$32^{8k-o}97^o=32^{3k}97^o32^d \lt 32^{3k}97^{5k}\le64^{8k},$$
+
 because $32^3 97^5\le64^8$ (equivalently $97^5\le256\,32^5$), verified by exact integer evaluation. This is a contradiction. This deliberately rational threshold needs neither real logarithms nor numerical approximations.
 
 # 3. Weighted finite census
@@ -31,7 +34,9 @@ because $32^3 97^5\le64^8$ (equivalently $97^5\le256\,32^5$), verified by exact 
 For a binary word $w$ of length $8k$ with $o$ ones, assign weight $W(w)=3^{8k-o}5^o$. The total weight over all length-$8k$ words is $(3+5)^{8k}=8^{8k}$ by two-branch recursion. Let $A_k$ count words with at least $5k$ ones. Their weights are at least $3^{3k}5^{5k}=84375^k$, since replacing a zero by a one increases the weight. Thus:
 
 **Theorem 3.1 (kernel verified).**
+
 $$84375^k A_k\le8^{8k}.$$
+
 The exact count is $A_k=\sum_{i=5k}^{8k}\binom{8k}{i}$. Lean defines the enumerator, proves the weight sum, counts membership, and links the actual reverse parity trace to the admitted word set. The binomial expression is also checked in the experiment. No independence assumption on a single trajectory is needed.
 
 # 4. Exact shell-local transfer
@@ -41,8 +46,11 @@ The exact count is $A_k=\sum_{i=5k}^{8k}\binom{8k}{i}$. Lean defines the enumera
 For inputs differing by a multiple of $2^L$, induction shows that the first $L$ parities agree, because each step multiplies their difference by 1 or 3 and divides by 2. Conversely, equality of the first $L$ parities implies $2^L(S^L(a)-S^L(b))=3^o(a-b)$, where $o$ is their shared odd count. Coprimality gives $2^L\mid a-b$. Thus the map on the $2^L$ residues into the equally sized set of binary words is bijective. Reversing the trace does not change this conclusion.
 
 **Theorem 4.2 (shell census; analytic residue transfer, kernel-verified arithmetic).** For $m\ge5$, put $k=\lfloor m/8\rfloor$. Then
+
 $$C_m\le 2^{m-8k}A_k,$$
+
 $$84375^k C_m\le 2^m 65536^k.$$
+
 Indeed, each length-$8k$ residue occurs exactly $2^{m-8k}$ times in the shell and Theorem 2.1 is necessary for the finite nondecrease condition. Multiply the first bound by $84375^k$, apply Theorem 3.1, and use $8^{8k}=2^{8k}65536^k$. In particular $C_m/2^m\le(65536/84375)^k\to0$. This is a finite census in an aligned shell, not an asymptotic equidistribution assertion for iterates of one seed. The shell arithmetic is checked in Lean conditional on the residue-counting premise.
 
 # 5. Deterministic last-exit geometry

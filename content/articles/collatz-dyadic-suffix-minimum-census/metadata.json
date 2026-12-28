@@ -72,8 +72,16 @@
       "href": "https://doi.org/10.5281/zenodo.25711091"
     },
     {
-      "label": "Publication register (research PR branch)",
-      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/cirac-08g-20261228/research/publication-register/CIRAC-08G-2026-12-28.md"
+      "label": "Publication register",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/030c56e7b8dd87e5c84ffb469990721ede1d7ca9/research/publication-register/CIRAC-08G-2026-12-28.md"
+    },
+    {
+      "label": "Zenodo DOI (CC BY 4.0)",
+      "href": "https://doi.org/10.5281/zenodo.25712322"
+    },
+    {
+      "label": "Google Scholar profile entry",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:5nxA0vEk-isC"
     }
   ]
 }

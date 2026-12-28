@@ -79,6 +79,14 @@
     {
       "label": "Zenodo published preprint (CC BY 4.0)",
       "href": "https://doi.org/10.5281/zenodo.25711091"
+    },
+    {
+      "label": "Google Scholar profile entry",
+      "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=15tm5G8AAAAJ&citation_for_view=15tm5G8AAAAJ:8k81kl-MbHgC"
+    },
+    {
+      "label": "Zenodo repair receipt",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/553ec2962e2443f9d48ca7ad2d44480c3fec5b8b/research/publication-register/CIRAC-08F-ZENODO-2026-12-28.md"
     }
   ]
 }
