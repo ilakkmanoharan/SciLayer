@@ -19,7 +19,13 @@ For a joint law of $X,Y$, define $r(X,Y)$ as the supremum of $|\mathbb E[f(X)\ov
 ## 2. Separator factorization
 
 **Theorem 1.** If $X,Y$ are conditionally independent given $S$, then $r(X,Y)\le r(X,S)r(S,Y)$. Indeed the covariance of centered $f,g$ equals the inner product of their conditional expectations on $S$; Cauchy--Schwarz and their operator norms give the claim. Repeating for a Markov chain gives
-$$r(X_0,X_k)\le\prod_{j=0}^{k-1}r(X_j,X_{j+1}).$$
+
+
+$$
+r(X_0,X_k)\le\prod_{j=0}^{k-1}r(X_j,X_{j+1}).
+$$
+
+
 The same proof works on centered invariant subspaces when the joint laws have compatible symmetry and conditional expectation intertwines it. This qualification cannot be dropped.
 
 The Wilson layer density factors into single-layer and neighbor-layer potentials (any fixed exterior enters as parameters). Integrating the left and right factors proves independence given the intervening separator, hence Markov factorization. Marginalizing hidden separator variables or arbitrary gauge fixing may destroy this conditional independence. A full-law bound applies to gauge-invariant functions; a sharper invariant-space bound requires symmetry even with the fixed boundary.
@@ -27,28 +33,58 @@ The Wilson layer density factors into single-layer and neighbor-layer potentials
 ## 3. Finite boundary-sensitive influence
 
 **Theorem 2.** Let $m_j$ count plaquettes meeting both $X_j,X_{j+1}$, possibly also fixed exterior variables. The conditional distribution $K(x,dy)$ of $X_{j+1}$ given $X_j=x$ has density proportional to $w(y)\exp(\beta W(x,y))$ where $w$ includes the integrated right-side weight and $|W|\le m_j$. For any $x,x'$, the exponential ratios and normalizer ratios both lie in $[e^{-2\beta m_j},e^{2\beta m_j}]$. Therefore
-$$K(x,dy)\ge e^{-4\beta m_j}K(x',dy).$$
+
+
+$$
+K(x,dy)\ge e^{-4\beta m_j}K(x',dy).
+$$
+
+
 Averaging $x'$ with its marginal gives $K(x,dy)\ge\epsilon_j\nu(dy)$, where $\epsilon_j=e^{-4\beta m_j}$ and $\nu$ is the output marginal.
 
 **Minorization lemma.** If $K\ge\epsilon\nu$ and input marginal is $\lambda$, put $R=(K-\epsilon\nu)/(1-\epsilon)$ for $\epsilon<1$. Then $R$ is Markov and $\lambda R=\nu$. For centered $g$, $Kg=(1-\epsilon)Rg$. Jensen gives $\|Rg\|_{2,\lambda}\le\|g\|_{2,\nu}$. For $\epsilon=1$ the centered operator vanishes. Combining with Theorem 1,
-$$r(X_0,X_k)\le\prod_{j=0}^{k-1}(1-e^{-4\beta m_j})
-\le\exp[-\sum_{j=0}^{k-1}e^{-4\beta m_j}].$$
+
+
+$$
+r(X_0,X_k)\le\prod_{j=0}^{k-1}(1-e^{-4\beta m_j})
+\le\exp[-\sum_{j=0}^{k-1}e^{-4\beta m_j}].
+$$
+
+
 This holds for all fixed exterior values obeying the factorization. When separator areas grow like a power of $1/a$ and $\beta(a)$ increases, the certified accumulated loss can converge to zero even with $k=O(1/a)$; the bound then tends to one. That is failure of the sufficient estimate, not evidence of failure of the actual gap.
 
 ## 4. Physical-time energy comparison
 
 Use the positive self-adjoint stationary Wilson ground transfer $P$ on gauge-invariant functions and $\pi=h^2dU$ as in L5D3-W3. The stationary time chain factors using $T$ and endpoint $h$ factors, not an arbitrary spatial conditional marginal. On a compatible center-invariant mean-zero space suppose time separators have conditional-expectation norms at most $1-\eta_{a,j}$, $0\le\eta_{a,j}\le1$. By Theorem 1,
-$$\langle f,P^bf\rangle\le e^{-\sum_j\eta_{a,j}}\|f\|^2.$$
+
+
+$$
+\langle f,P^bf\rangle\le e^{-\sum_j\eta_{a,j}}\|f\|^2.
+$$
+
+
 A uniform cumulative lower bound $\sum_j\eta_{a,j}\ge\kappa>0$ for $b=\lceil\tau/a\rceil$ supplies a scale-independent neutral gap $1-e^{-\kappa}$. This is a sufficient condition on the actual time law. Spatial conditional influence under fixed exterior cannot simply be substituted without the unconditional comparison and control of boundary and ground-state effects.
 
 **Theorem 3 (endpoint-block energy).** For stationary $X\sim\pi,Y\sim P^b(X,\cdot)$, conditional variance and reversibility give
-$$\begin{split}
+
+
+$$
+\begin{split}
 \mathbb E\operatorname{Var}(f(Y)|X)&=\|f\|^2-\|P^bf\|^2\\
 &=\langle f,(I-P^{2b})f\rangle\le2\mathcal E_b(f),
-\end{split}$$
+\end{split}
+$$
+
+
 where $\mathcal E_b(f)=\langle f,(I-P^b)f\rangle$; the final inequality is $1-\lambda^{2b}\le2(1-\lambda^b)$ on the transfer spectrum $[0,1]$. For any endpoint block $A$, conditioning on $X,Y_{A^c}$ and using total variance gives
-$$D_A(f)=\mathbb E\operatorname{Var}(f(Y)|X,Y_{A^c})
-\le\mathbb E\operatorname{Var}(f(Y)|X).$$
+
+
+$$
+D_A(f)=\mathbb E\operatorname{Var}(f(Y)|X,Y_{A^c})
+\le\mathbb E\operatorname{Var}(f(Y)|X).
+$$
+
+
 Consequently for nonnegative block-selection weights summing to one, $\sum_A w_A D_A(f)\le2\mathcal E_b(f)$, allowing overlap and any physical partition. Unweighted sums may have a number-of-blocks factor. If one proves the missing lower comparison $\operatorname{Var}_\pi(f)\le C\sum_A w_A D_A(f)$ with $C$ uniform on the neutral subspace, then $\mathcal E_b(f)\ge(2C)^{-1}\operatorname{Var}_\pi(f)$. This is not automatic from a local heat-bath gap.
 
 ## 5. Open objectives and reproducibility

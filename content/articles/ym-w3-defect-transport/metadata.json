@@ -37,7 +37,7 @@
       "manuscriptFile": "manuscript.md",
       "commit": "content-v1",
       "createdAt": "2026-12-28",
-      "summary": "Finite-cutoff analytical arguments and conditional reductions; discrete Lean audit tracked separately. Uniform Wilson and continuum obligations open."
+      "summary": "Finite-cutoff analytical arguments and conditional reductions; four discrete Lean declarations per paper compiled and axiom-audited in LemmaPilot CI. Actual uniform Wilson and continuum hypotheses open."
     }
   ],
   "repositoryLinks": [
@@ -56,6 +56,10 @@
     {
       "label": "Publication and verification register",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/ym-wilson-w3-20261228/research/ym-wilson-w3-20261228/PUBLICATION_RECEIPTS.md"
+    },
+    {
+      "label": "Lean 4.33.1 hosted verification (restricted discrete declarations)",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52241616559"
     }
   ]
 }
