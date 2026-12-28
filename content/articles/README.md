@@ -132,6 +132,11 @@ Nine-layer cognitive stack, in roadmap order.
 |---|---|
 | A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise | `retrocausal-erasure-capacity` |
 
+| Single-Reality Commit Model VI: Laboratory Readiness, Experimental Gates and Partial Rate Identification | `single-reality-commit-model-vi` |
+| SRCM-51-54: Laboratory Feasibility, Coherence Headroom and Independent Calibration | `single-reality-commit-model-vi-srcm-51-54` |
+| SRCM-55-57: Pilot, Prospective Registration and Blinded Acquisition Protocol | `single-reality-commit-model-vi-srcm-55-57` |
+| SRCM-58-60: Partial Rate Identification, Cross-Laboratory Replication and Theory Revision | `single-reality-commit-model-vi-srcm-58-60` |
+
 ## Adding a new article
 
 1. Create `content/articles/{slug}/metadata.json` and `manuscript.md`.

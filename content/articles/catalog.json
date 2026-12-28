@@ -160,7 +160,11 @@
       "description": "Channel coding and causal models.",
       "order": 12,
       "articles": [
-        "retrocausal-erasure-capacity"
+        "retrocausal-erasure-capacity",
+        "single-reality-commit-model-vi",
+        "single-reality-commit-model-vi-srcm-51-54",
+        "single-reality-commit-model-vi-srcm-55-57",
+        "single-reality-commit-model-vi-srcm-58-60"
       ]
     }
   ]

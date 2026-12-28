@@ -1,0 +1,78 @@
+{
+  "slug": "single-reality-commit-model-vi-srcm-51-54",
+  "title": "SRCM-51-54: Laboratory Feasibility, Coherence Headroom and Independent Calibration",
+  "abstract": "Prospective feasibility, unconditional coherence headroom, independent noise calibration and matched record/sham controls. No signed collaborator or calibration. Extensive AI assistance disclosed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/single-reality-commit-model-vi-srcm-51-54",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "quantum interferometry",
+    "objective collapse",
+    "quantum measurement",
+    "mathematical physics",
+    "quantum mechanics",
+    "computational physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Prospective methods preprint; restricted Lean and synthetic checks; physical work unperformed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/single-reality-commit-model-vi-srcm-51-54/single-reality-commit-model-vi-srcm-51-54.pdf"
+    },
+    {
+      "label": "Pinned research packet",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/081b2214e8b7d0dfcd201d9d11d534bc574de913/theory/SRCM-51-60-2026-12-28/"
+    },
+    {
+      "label": "Editable source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/081b2214e8b7d0dfcd201d9d11d534bc574de913/theory/SRCM-51-60-2026-12-28/modules/SRCM-51-54/manuscript.md"
+    },
+    {
+      "label": "Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/081b2214e8b7d0dfcd201d9d11d534bc574de913/theory/SRCM-51-60-2026-12-28/lean/SRCMVI.lean"
+    },
+    {
+      "label": "Audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/081b2214e8b7d0dfcd201d9d11d534bc574de913/theory/SRCM-51-60-2026-12-28/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Prior phase V",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-v"
+    },
+    {
+      "label": "SRCM-VI",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-vi"
+    },
+    {
+      "label": "SRCM-55-57",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-vi-srcm-55-57"
+    },
+    {
+      "label": "SRCM-58-60",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-vi-srcm-58-60"
+    }
+  ]
+}
