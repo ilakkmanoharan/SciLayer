@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w3-separator-influence",
+  "title": "Separator maximal correlation and physical-time variance comparison",
+  "abstract": "For the finite interacting Wilson Gibbs specification, plaquette-incidence separators give an exact conditional-expectation factorization. We bound maximal correlation by products of layer influences, derive a boundary-sensitive minorization and a physical-time bridge variance comparison for the actual ground-state transfer. Scale-independent weak-coupling separator bounds remain unresolved.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w3-separator-influence",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Finite-cutoff analytical arguments and conditional reductions; discrete Lean audit tracked separately. Uniform Wilson and continuum obligations open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w3-separator-influence/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/8142a5e4c9b6272a7887685af88fd0fae3dbb151/research/ym-wilson-w3-20261228/L5E3-W3"
+    },
+    {
+      "label": "W2 predecessor DOI (not W3)",
+      "href": "https://doi.org/10.5281/zenodo.25707413"
+    },
+    {
+      "label": "Publication and verification register",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/ym-wilson-w3-20261228/research/ym-wilson-w3-20261228/PUBLICATION_RECEIPTS.md"
+    }
+  ]
+}
