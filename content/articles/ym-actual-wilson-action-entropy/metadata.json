@@ -1,0 +1,57 @@
+{
+  "slug": "ym-actual-wilson-action-entropy",
+  "title": "Wilson partition entropy, bare plaquette moment bounds and a renormalized tightness gate",
+  "abstract": "A direct small-ball lower bound on the actual finite-volume Wilson partition function yields a uniform action-density estimate of order log(beta)/beta at weak coupling. We obtain all unrenormalized smeared plaquette moment bounds and subsequential tightness of positive action measures at a logarithmically corrected normalization. The bare observables vanish in the weak-coupling limit. This demonstrates why nonzero renormalized local correlations require additional estimates, not compactness alone.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-actual-wilson-action-entropy",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Restricted actual Wilson or conditional analytical result. Five scoped Lean supporting declarations checked in Lean 4.33.1; weak-coupling continuum problem open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-actual-wilson-action-entropy/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/9a5b61c01e1804c29324185699e5c822f56b97a1/research/ym-wilson-actual-20261227/YM-54-W"
+    },
+    {
+      "label": "Public Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/9a5b61c01e1804c29324185699e5c822f56b97a1/research/ym-wilson-actual-20261227/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Predecessor DOI",
+      "href": "https://doi.org/10.5281/zenodo.25704849"
+    }
+  ]
+}
