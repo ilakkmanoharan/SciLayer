@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w5-physical-innovation",
+  "title": "Martingale innovation Gram bounds for physical-block coercivity",
+  "abstract": "We give an exact cutoff-dependent decomposition of the fixed-time conditional expectation on gauge-invariant terminal observables and a non-diluting Gram row-sum criterion for coercivity. The analytic inequality is valid without independent blocks. It reduces uniform neutral-sector coercivity to quantitative physical-block diagonal and cross-influence bounds for the actual Wilson measure; those remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w5-physical-innovation",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "83a4d87f81ee7f382b86d33ec367ba4f73cd3395",
+      "createdAt": "2026-12-28",
+      "summary": "W5-E1: standalone review preprint, three discrete Lean declarations compiled; actual continuum-uniform Wilson hypothesis remains open, manuscript-specific author review not yet recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w5-physical-innovation/Research_Paper.pdf"
+    },
+    {
+      "label": "Review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/7"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/83a4d87f81ee7f382b86d33ec367ba4f73cd3395/research/ym-wilson-w5-20261228/W5-E1/manuscript.md"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52270003772"
+    }
+  ]
+}

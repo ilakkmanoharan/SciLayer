@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w5-compact-spectral",
+  "title": "Compact-time spectral filtering and local nonvanishing criteria",
+  "abstract": "An actual bounded local gauge-invariant plaquette at finite cutoff has positive variance, by a conditional Haar comparison. A finite-time Cesaro filter yields an energy upper bound and preserves moments with finite time support. We quantify its nonvanishing in terms of the original local observable spectral weight and a positive fixed-time connected correlation. Uniform local spectral weight and renormalized moments for Wilson theory remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w5-compact-spectral",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "8fc95ce70bf1db1094e43e5cf65734e1cae415ef",
+      "createdAt": "2026-12-28",
+      "summary": "W5-54: standalone review preprint, three discrete Lean declarations compiled; actual continuum-uniform Wilson hypothesis remains open, manuscript-specific author review not yet recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w5-compact-spectral/Research_Paper.pdf"
+    },
+    {
+      "label": "Review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/6"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8fc95ce70bf1db1094e43e5cf65734e1cae415ef/research/ym-wilson-w5-20261228/W5-54/manuscript.md"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52269998509"
+    }
+  ]
+}

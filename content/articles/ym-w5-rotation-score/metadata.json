@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w5-rotation-score",
+  "title": "Gauge-covariant plaquette score fields and the rotation-matching obstruction",
+  "abstract": "We construct explicitly local gauge-equivariant Wilson link vector fields from based plaquettes and derive their conditional score cancellation and an averaged score bound. We isolate a scaling obstruction to identifying this average with the actual coordinate-rotation derivative, and show that reflection positivity survives compatible correlation limits. Full rotation matching and corrected Osterwalder--Schrader reconstruction remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w5-rotation-score",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "d2e1c3f50d6de359c1e098d9c80d56638e33f3c5",
+      "createdAt": "2026-12-28",
+      "summary": "W5-55: standalone review preprint, three discrete Lean declarations compiled; actual continuum-uniform Wilson hypothesis remains open, manuscript-specific author review not yet recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w5-rotation-score/Research_Paper.pdf"
+    },
+    {
+      "label": "Review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/8"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d2e1c3f50d6de359c1e098d9c80d56638e33f3c5/research/ym-wilson-w5-20261228/W5-55/manuscript.md"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52270011388"
+    }
+  ]
+}

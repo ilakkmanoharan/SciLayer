@@ -1,0 +1,61 @@
+{
+  "slug": "ym-w5-endpoint-likelihood",
+  "title": "Sequential likelihood budgets and charged-sector endpoint overlap",
+  "abstract": "We prove a finite-cutoff posterior-tail reduction using conditional inverse likelihood moments on an endpoint filtration, and an explicit charged-sector bound from the terminal marginal of the common twisted law. The latter distinguishes averaged overlap from the operator inequality actually needed. The required uniform conditional moment budgets and terminal domination remain open for weak-coupling Wilson measures.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w5-endpoint-likelihood",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "0c9e864e6614ca381a591a7f4352a3f1314d36e0",
+      "createdAt": "2026-12-28",
+      "summary": "W5-D1: standalone review preprint, three discrete Lean declarations compiled; actual continuum-uniform Wilson hypothesis remains open, manuscript-specific author review not yet recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w5-endpoint-likelihood/Research_Paper.pdf"
+    },
+    {
+      "label": "Review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/5"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/0c9e864e6614ca381a591a7f4352a3f1314d36e0/research/ym-wilson-w5-20261228/W5-D1/manuscript.md"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52269974082"
+    }
+  ]
+}
