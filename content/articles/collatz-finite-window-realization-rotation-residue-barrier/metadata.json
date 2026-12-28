@@ -1,0 +1,54 @@
+{
+  "slug": "collatz-finite-window-realization-rotation-residue-barrier",
+  "title": "Exact Finite-Window Realization, Rotation-Residue Barriers and Cyclic Balance in Collatz Dynamics",
+  "abstract": "Every length-L shortcut parity word is realized in every interval of 2^L consecutive integers. Every finite accelerated valuation word is compatible with a prescribed open logarithmic phase arc at arbitrarily large starts. A bounded canonical residue criterion identifies fixed integer realizability; a complete analytical cyclic balance argument excludes competing primitive balanced cycles. Thirteen new Lean declarations and thirty replayed declarations passed kernel verification. The unrestricted Collatz conjecture remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC BY 4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-finite-window-realization-rotation-residue-barrier",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "parity cylinders",
+    "rotation",
+    "cyclic balance",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfFile": "paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "pdfFile": "paper.pdf",
+      "commit": "516189e76cb4a9f1eb46225c7fd53d90972ee09e",
+      "createdAt": "2026-12-27",
+      "summary": "CIRAC-F04 v0.2; AI-assisted research preprint; 13 new Lean declarations; analytical cyclic balanced closure only; general divergence and cycles open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical source, Lean, tests and audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/516189e76cb4a9f1eb46225c7fd53d90972ee09e/research/CIRAC-F04-2026-12-27"
+    },
+    {
+      "label": "Download paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-finite-window-realization-rotation-residue-barrier/paper.pdf"
+    },
+    {
+      "label": "Research archive PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    }
+  ]
+}
