@@ -1,0 +1,45 @@
+{
+  "slug": "uqsd-12-universal-substrate-v01",
+  "title": "UQSD-12: Matched-control contrast cancellation and bias",
+  "abstract": "When b=0, C=e. In general C=e+b, so differential bias cannot be distinguished from effect by this contrast alone. The residual physical hypothesis remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/ebbc1251956ffa46d68562e88c5334a407510f4a/research/UQSD-12",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted preprint; 2 restricted Lean theorem entries. Physical unification open."
+    }
+  ],
+  "keywords": [
+    "quantum substrate",
+    "discrete geometry",
+    "formal verification"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/uqsd-12-universal-substrate-v01/uqsd-12-universal-substrate-v01.pdf"
+    },
+    {
+      "label": "Individual manuscript PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/61"
+    }
+  ]
+}

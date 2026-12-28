@@ -1,0 +1,45 @@
+{
+  "slug": "uqsd-00-universal-substrate-v01",
+  "title": "UQSD-00: Universal Quantum Substrate Dynamics",
+  "abstract": "A conjectural research program for a common microscopic quantum substrate. Twelve restricted supporting notes, no established physical unification.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/cead4516ecf4fc39913a462b6cdf7dcc1df4e9a2/theory/UQSD",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted preprint; 0 restricted Lean theorem entries. Physical unification open."
+    }
+  ],
+  "keywords": [
+    "quantum substrate",
+    "discrete geometry",
+    "formal verification"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/uqsd-00-universal-substrate-v01/uqsd-00-universal-substrate-v01.pdf"
+    },
+    {
+      "label": "Individual manuscript PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/51"
+    }
+  ]
+}

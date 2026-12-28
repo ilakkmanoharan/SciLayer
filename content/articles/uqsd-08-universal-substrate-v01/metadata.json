@@ -1,0 +1,45 @@
+{
+  "slug": "uqsd-08-universal-substrate-v01",
+  "title": "UQSD-08: Centered stencil parity and cancellation of odd terms",
+  "abstract": "S_f(-k)=S_f(k); if f(-k)=-f(k) and f(0)=0, then S_f(k)=0. The residual physical hypothesis remains open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6bf387d3716d0574cade9fdf099d807d11a40219/research/UQSD-08",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted preprint; 2 restricted Lean theorem entries. Physical unification open."
+    }
+  ],
+  "keywords": [
+    "quantum substrate",
+    "discrete geometry",
+    "formal verification"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/uqsd-08-universal-substrate-v01/uqsd-08-universal-substrate-v01.pdf"
+    },
+    {
+      "label": "Individual manuscript PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/60"
+    }
+  ]
+}
