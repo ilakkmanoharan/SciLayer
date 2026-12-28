@@ -52,6 +52,10 @@
     {
       "label": "Predecessor DOI",
       "href": "https://doi.org/10.5281/zenodo.25704849"
+    },
+    {
+      "label": "Zenodo four-paper collection DOI",
+      "href": "https://doi.org/10.5281/zenodo.25706511"
     }
   ]
 }
