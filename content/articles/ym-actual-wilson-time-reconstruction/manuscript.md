@@ -25,15 +25,27 @@ The first three concern time-semigroup construction, the next two gap and nontri
 ## 2. Constructing the Hilbert space and the semigroup
 
 By H1, $K$ is positive semidefinite; Cauchy–Schwarz follows from positivity of every two-vector Gram matrix. Quotient by the null space $\mathcal N=\{F:K(F,F)=0\}$ and complete to a Hilbert space $\mathcal H$. The vacuum vector is $\Omega=[1]$. Lattice contractions and H2 give
-$$K(\sigma_t F,\sigma_t F)\le K(F,F).$$
+
+$$
+K(\sigma_t F,\sigma_t F)\le K(F,F).
+$$
+
 Therefore $\sigma_t$ preserves null vectors and induces a contraction $T(t)$ on the dense quotient, extending uniquely to $\mathcal H$. The formal shift identities show the semigroup law and $T(0)=I$ by density. The limits of the lattice quadratic forms imply $T(t)$ is self-adjoint and positive for each $t$; this follows by polarization, with positivity inherited for all quotient vectors. H3 yields at the dense vectors
-$$\|T(t)[F]-[F]\|^2\le2(K(F,F)-\operatorname{Re}K(F,\sigma_t F))\longrightarrow0.$$
+
+$$
+\|T(t)[F]-[F]\|^2\le2(K(F,F)-\operatorname{Re}K(F,\sigma_t F))\longrightarrow0.
+$$
+
 Contraction and density extend this convergence to every Hilbert vector; the semigroup law gives strong continuity at all $t\ge0$. By the self-adjoint contraction semigroup theorem there is a positive self-adjoint generator $H$ with $T(t)=e^{-tH}$. The preservation of 1 gives $H\Omega=0$. This constructs time evolution without *assuming* a continuum Hamiltonian. Actual verification of H1–H3 for renormalized fields remains necessary.
 
 ## 3. Transfer of the mass-gap bound
 
 For $F^0=F-K(1,F)1$, subtract the corresponding lattice vacuum coefficient. H1/H2 make squared norms, vacuum coefficients and shifted forms converge. H4 therefore yields $\langle [F^0],T(\tau)[F^0]\rangle\le q\|[F^0]\|^2$. Centered quotient words are dense in $\Omega^\perp$, so this extends to all centered vectors. For $0<q<1$, applying the spectral theorem to $H$,
-$$\operatorname{spec}(H|_{\Omega^\perp})\subset[-\log(q)/\tau,\infty).$$
+
+$$
+\operatorname{spec}(H|_{\Omega^\perp})\subset[-\log(q)/\tau,\infty).
+$$
+
 Indeed for energies below the claimed threshold by any positive $\delta$, their spectral projection would have form $\ge q e^{\tau\delta}$ times squared norm, contradiction. H5 ensures this centered space is nonzero. Strong continuity gives a nonzero finite-energy spectral projection (spectral projections of $[0,R]$ increase strongly to identity), and for a normalized centered vector its positive-time autocorrelation is strictly positive at every finite time. The vacuum is unique by the gap. If $q=0$, $T(\tau)$ vanishes on the centered subspace, impossible for a nonzero vector since $e^{-\tau H}$ is injective for a self-adjoint $H\ge0$; H4 with $q=0$ contradicts H5. Thus no degenerate infinite-mass solution is admitted.
 
 If the uniform actual weak-coupling sector estimates from D3-W/E3-W and the predecessor's physical full-space comparison hold, H4 follows for some strictly subunit $q$. Strong-coupling fixed-$\beta$ results alone do not suffice: in E3-W, $\|P_n^{\lceil t/a_n\rceil}\|_{1^\perp}\le\rho^{\lceil t/a_n\rceil}\to0$ for each $t>0$. Any compatible centered nonzero finite-norm limit would then contradict strong continuity at zero. In this scaling, H3 or H5 must fail; this identifies the divergence of energy in unrescaled physical units.
