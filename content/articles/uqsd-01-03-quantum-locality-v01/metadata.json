@@ -1,0 +1,46 @@
+{
+  "slug": "uqsd-01-03-quantum-locality-v01",
+  "title": "UQSD-01.03: Quantum Locality, Unitary Propagation and Operational Graph Distance",
+  "abstract": "This paper develops the finite-dimensional mathematical foundation for Universal Quantum Substrate Dynamics (UQSD). We prove disjoint-factor commutation for arbitrary complex matrices on finite tensor-product Hilbert spaces, unitary tensor products, invariant remote observables, and Born-probability conservation. In a separate single-excitation graph Hilbert space, we derive exact support propagation for time-dependent local unitary circuits. For a reflexive, symmetric connected transition relation, we construct edge-swap unitary circuits realizing every walk and prove that minimum controlled quantum arrival time equals shortest-path graph distance. This is operational reconstruction of a supplied interaction graph, not dynamical or Lorentzian spacetime emergence. Thirty-five named formal theorems compile with Lean 4.33.1 and pinned Mathlib; deterministic synthetic tests exhaust all 1,099 labeled simple graphs of one to five vertices and pass 144,204 assertions. These are supporting mathematical results, not a claim of new fundamental physics.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/f79c989a4004f91c029fb56622db0a8606b40266/research/UQSD-01.03",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "AI-assisted preprint v0.1; 35 kernel-checked theorems, 144,204 synthetic assertions; autonomous geometry and physical unification open."
+    }
+  ],
+  "keywords": [
+    "quantum locality",
+    "operational geometry",
+    "quantum walks",
+    "formal verification"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/uqsd-01-03-quantum-locality-v01/uqsd-01-03-quantum-locality-v01.pdf"
+    },
+    {
+      "label": "Individual manuscript PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/82"
+    }
+  ]
+}
