@@ -1,0 +1,52 @@
+{
+  "slug": "ym-w2-variance-spectral-witness",
+  "title": "Finite Wilson variance and nonzero spectral correlation witnesses",
+  "abstract": "A finite Wilson plaquette has positive variance with an explicit Haar lower bound. We construct a normalized gauge-invariant observable, quantify its deteriorating moment estimate, and derive a criterion whereby one positive fixed physical-time spectral witness propagates and survives a weak limit. Actual continuum compactness and the witness remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w2-variance-spectral-witness",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Restricted analytical results and conditional reductions; four discrete supporting declarations compiled with Lean 4.33.1; continuum hypotheses open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w2-variance-spectral-witness/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/319019938d0083ab0e6d8827faf9cbd4700a857a/research/ym-wilson-w2-20261227/YM-54-W2"
+    },
+    {
+      "label": "Predecessor DOI (not W2)",
+      "href": "https://doi.org/10.5281/zenodo.25706511"
+    }
+  ]
+}
