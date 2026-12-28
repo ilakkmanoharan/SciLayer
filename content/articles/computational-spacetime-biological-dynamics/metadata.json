@@ -92,6 +92,14 @@
     {
       "label": "CSBAD-08 supporting paper (PDF)",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD/modules/CSBAD-08/Research_Paper.pdf"
+    },
+    {
+      "label": "Author-origin conceptual questions and preserved AI disclosure (provenance addendum)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/f5ac8595d3625dea9ae3521015e25b3141f38e7b/theory/CSBAD/PUBLICATION_REGISTER_2026-12-27.md#author-origin-conceptual-model-and-research-questions--provenance-addendum-2026-12-27"
+    },
+    {
+      "label": "Zenodo v1.0 — all nine published PDFs (DOI 10.5281/zenodo.25704476)",
+      "href": "https://doi.org/10.5281/zenodo.25704476"
     }
   ]
 }
