@@ -1,18 +1,3 @@
----
-title: "Martingale innovation Gram bounds for physical-block coercivity"
-author: "Ilakkuvaselvi Manoharan (ORCID 0009-0008-8073-5416)"
-date: "December 28, 2026"
-geometry: margin=0.82in
-fontsize: 10pt
-documentclass: article
-colorlinks: true
-linkcolor: blue
-header-includes:
-  - \usepackage{xurl}
-  - \setlength{\emergencystretch}{4em}
-  - \sloppy
----
-
 **Research ID:** W5-E1 | **Version:** 0.1 | Preprint for author and mathematical review
 
 **Status:** proved finite-cutoff analytic statements and conditional reductions; actual continuum-uniform Wilson hypothesis OPEN.
@@ -20,7 +5,6 @@ header-includes:
 ## Abstract
 
 We give an exact cutoff-dependent decomposition of the fixed-time conditional expectation on gauge-invariant terminal observables and a non-diluting Gram row-sum criterion for coercivity. The analytic inequality is valid without independent blocks. It reduces uniform neutral-sector coercivity to quantitative physical-block diagonal and cross-influence bounds for the actual Wilson measure; those remain open.
-
 
 ## 1. Hilbert-space setup
 
@@ -31,8 +15,9 @@ Write $E_i$ for conditional expectation onto $\mathcal F_i$ and $\Pi_i=E_i-E_{i-
 ## 2. R1: exact block operator matrix and Gram bound
 
 For nonzero innovation spaces $H_i=\operatorname{ran}\Pi_i$, suppose positive bounds $d_i$ and symmetric nonnegative $c_{ij}=c_{ji}$ ($i\ne j$) satisfy
-$$\|T u\|^2\le d_i\|u\|^2\quad(u\in H_i),\qquad
-|\langle Tu,Tv\rangle|\le c_{ij}\|u\|\|v\|\quad(u\in H_i,v\in H_j).$$
+
+$$\|T u\|^2\le d_i\|u\|^2\quad(u\in H_i),\qquad |\langle Tu,Tv\rangle|\le c_{ij}\|u\|\|v\|\quad(u\in H_i,v\in H_j).$$
+
 These can be taken as $d_i=\|\Pi_i P_a^{2b}\Pi_i\|$ and $c_{ij}=\|\Pi_i P_a^{2b}\Pi_j\|$. Zero spaces cause no difficulty.
 
 **Theorem 1.** With $R=\max_i(d_i+\sum_{j\ne i}c_{ij})$, $\|Tf\|^2\le R\|f\|^2$.
@@ -44,11 +29,15 @@ For instance, if $d_i\le d$ and blocks are ordered so that $c_{ij}\le A q^{|i-j|
 ## 3. R2: conditional diagonal, physical energy, and obstruction
 
 For $u\in H_i$, $E[u\mid\mathcal F_{i-1}]=0$. If the conditional maximal correlation between $X$ and $\mathcal F_i$ given $\mathcal F_{i-1}$ is bounded by $r_i$, then
+
 $$\|E[u\mid X,\mathcal F_{i-1}]\|^2\le r_i^2\|u\|^2.$$
+
 Project further onto $X$ to obtain $d_i\le r_i^2$. This uses the conditional law, not an unconditional approximation. Cross-influence is not inferred from the diagonal bounds. Cross entries are the actual transported conditional correlations, and all constants must apply on the common innovation spaces.
 
 If $R\le1-\kappa$ with $0<\kappa\le1$, then for $f\in H$,
+
 $$\langle f,(I-P_a^b)f\rangle\ge(1-\sqrt{1-\kappa})\|f\|^2,$$
+
 by Cauchy--Schwarz. The spectral inequality $1-\lambda^b\le b(1-\lambda)$ ($0\le\lambda\le1$) implies a one-step lower bound divided by $b$. Since $a b\to t$, the physical spectral bound survives refinement if the row loss is uniform. This reasoning does not assume independence, does not average $1/J$ single-site Dirichlet forms, and does not establish the needed row losses.
 
 Counterexample to diagonal-only reasoning: in $\mathbb R^2$ take orthogonal coordinate innovations and $T$ the orthogonal projection onto $(1,1)/\sqrt2$. Both diagonal squared operator norms are $1/2$, but the cross entry is $1/2$ and $T$ has norm one. A uniform diagonal bound by itself is insufficient. This finite operator example is not the Wilson operator.
