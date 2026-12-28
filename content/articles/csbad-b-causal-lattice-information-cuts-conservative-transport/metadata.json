@@ -1,0 +1,89 @@
+{
+  "slug": "csbad-b-causal-lattice-information-cuts-conservative-transport",
+  "title": "CSBAD-B: Causal Lattice Geometry, Information Cuts, and Conservative Continuum Transport",
+  "abstract": "Three linked research modules establish exact null-lattice causal reachability, mesh-scale directed information boundaries and recovery obstructions, arbitrary finite conservative edge ledgers, and analytical clock quadrature and continuum advection bounds. Twenty-eight supporting statements are locally Lean-checked, and 84,381 synthetic regression cases and benchmark runs passed. Covariant scalar-field conservation is an analytical conditional candidate; the independent physical computational interpretation remains unproved. AI-assisted; no peer review or empirical physical validation.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "causal lattice",
+    "finite volume",
+    "information boundaries",
+    "Lean formal verification",
+    "continuum transport",
+    "stress-energy conservation"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "6a0be99d73483ae6ae75e31bd4ead2cedeb3e264",
+      "createdAt": "2026-12-27",
+      "summary": "AI-assisted scoped proofs and synthetic experiments, 28 Lean checked statements, 84,381 cases, nine open hypotheses; continuum/tensor analysis not Lean verified."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Parent research PDF",
+      "href": "https://sci-layer.vercel.app/papers/csbad-b-causal-lattice-information-cuts-conservative-transport/CSBAD_B_Research_Paper.pdf"
+    },
+    {
+      "label": "Full reproducibility packet (all 4 PDFs, source, tests, audit)",
+      "href": "https://sci-layer.vercel.app/papers/csbad-b-causal-lattice-information-cuts-conservative-transport/CSBAD_B_Research_Packet.zip"
+    },
+    {
+      "label": "Pinned canonical release",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B"
+    },
+    {
+      "label": "Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Open conjectures",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/CONJECTURES.md"
+    },
+    {
+      "label": "Prior CSBAD v1.0 (not this milestone's DOI)",
+      "href": "https://doi.org/10.5281/zenodo.25704476"
+    },
+    {
+      "label": "CSBAD-03B paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/modules/CSBAD-03B/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-03B Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/lean/CSBAD03B.lean"
+    },
+    {
+      "label": "CSBAD-04B paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/modules/CSBAD-04B/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-04B Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/lean/CSBAD04B.lean"
+    },
+    {
+      "label": "CSBAD-07B paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/modules/CSBAD-07B/Research_Paper.pdf"
+    },
+    {
+      "label": "CSBAD-07B Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/6a0be99d73483ae6ae75e31bd4ead2cedeb3e264/theory/CSBAD-B/lean/CSBAD07B.lean"
+    }
+  ]
+}
