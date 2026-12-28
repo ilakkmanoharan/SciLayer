@@ -1,0 +1,97 @@
+{
+  "slug": "single-reality-commit-model-iii",
+  "title": "Single-Reality Commit Model III: Calibrated Tests, Covariant Record Dynamics and Conditional Model Exclusion",
+  "abstract": "Ten modules develop calibrated environment/commit identifiability, conditional covariant instruments, invariant stochastic triggers, refinement-based Born weights, conservation constraints, record gluing, nested reversal, macroscopic interference thresholds, model testing and conditional exclusion. Thirty-three supporting declarations compile in Lean 4.19.0 and 17,625 exact synthetic checks pass. Physical dynamics, calibration and empirical validation remain open; no multiverse exclusion theorem. Extensive AI assistance documented.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/single-reality-commit-model-iii",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "quantum measurement",
+    "objective collapse",
+    "model discrimination",
+    "formal verification",
+    "physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Ten modular preprints, 33 audited supporting declarations, synthetic verification; physical hypotheses remain open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Synthesis PDF",
+      "href": "https://sci-layer.vercel.app/papers/single-reality-commit-model-iii/single-reality-commit-model-iii.pdf"
+    },
+    {
+      "label": "Prior SRCM-II paper",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-ii"
+    },
+    {
+      "label": "Pinned research packet",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27"
+    },
+    {
+      "label": "Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/lean/SRCMIII.lean"
+    },
+    {
+      "label": "SRCM-21 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-21/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-22 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-22/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-23 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-23/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-24 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-24/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-25 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-25/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-26 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-26/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-27 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-27/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-28 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-28/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-29 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-29/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-30 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93bfa4ac9ada13b49c92b36e53315dbf96981295/theory/SRCM-21-30-2026-12-27/modules/SRCM-30/Research_Paper.pdf"
+    }
+  ]
+}
