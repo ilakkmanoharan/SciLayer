@@ -1,0 +1,57 @@
+{
+  "slug": "single-reality-actualization",
+  "title": "From Quantum Potentiality to Single Reality: An Information-Theoretic Actualization Hypothesis",
+  "abstract": "We develop the author’s Single-Reality Commit Model as ten modular objectives. A finite perfect-record theorem, logical countermodels, reversible-record example, binary amplitude normalization, causal commutation, and a coherence witness clarify the boundary between conditional information and physical ontology. Nineteen supporting declarations were kernel checked in Lean 4.19.0, and 1,839 exact finite checks passed. Global uniqueness and unconditional branching exclusion remain open; no cosmological multiverse is excluded.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/single-reality-actualization",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "measurement",
+    "decoherence",
+    "information theory",
+    "single reality",
+    "Lean formal verification"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Initial preprint with analytical and kernel-checked restricted results; global physical uniqueness open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Full paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/single-reality-actualization/single-reality-actualization.pdf"
+    },
+    {
+      "label": "Pinned editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93604894ea1c1c5de1e7e30cb4255e010b73028e/theory/SRCM-2026-12-27/manuscript.md"
+    },
+    {
+      "label": "Lean verification and source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93604894ea1c1c5de1e7e30cb4255e010b73028e/theory/SRCM-2026-12-27/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Original theory (proposed hypothesis)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/93604894ea1c1c5de1e7e30cb4255e010b73028e/theory/SRCM-2026-12-27/ORIGINAL_THEORY.md"
+    }
+  ]
+}
