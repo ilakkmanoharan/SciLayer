@@ -60,6 +60,10 @@
     {
       "label": "Public Lean compiler and axiom extract",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/ym-wilson-w3-20261228/research/ym-wilson-w3-20261228/evidence/lean-compiler-extract.txt"
+    },
+    {
+      "label": "Zenodo published preprint bundle — CC BY 4.0, verified file checksums",
+      "href": "https://doi.org/10.5281/zenodo.25708119"
     }
   ]
 }
