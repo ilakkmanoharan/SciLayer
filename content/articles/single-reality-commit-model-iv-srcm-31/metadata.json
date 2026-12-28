@@ -1,0 +1,68 @@
+{
+  "slug": "single-reality-commit-model-iv-srcm-31",
+  "title": "SRCM-31: Independently Calibrated Record-Commit Interferometry",
+  "abstract": "We specify an operational, pre-registered record-sensitive visibility contrast and derive identification intervals under independently bounded nuisance and statistical errors. Calibration is the decisive unresolved physical task.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/single-reality-commit-model-iv-srcm-31",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "matter-wave interferometry",
+    "objective collapse",
+    "quantum measurement",
+    "mathematical physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Initial preprint, finite/abstract Lean supporting results; physical hypotheses open, extensive AI assistance disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/single-reality-commit-model-iv-srcm-31/single-reality-commit-model-iv-srcm-31.pdf"
+    },
+    {
+      "label": "Pinned research packet",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27"
+    },
+    {
+      "label": "Editable source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27/modules/SRCM-31/manuscript.md"
+    },
+    {
+      "label": "Lean source and audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27/lean/SRCMIV.lean"
+    },
+    {
+      "label": "Data provenance",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27/evidence/DATA_PROVENANCE.md"
+    },
+    {
+      "label": "Prior SRCM-III preprint",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-iii"
+    },
+    {
+      "label": "SRCM-IV synthesis",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-iv"
+    }
+  ]
+}
