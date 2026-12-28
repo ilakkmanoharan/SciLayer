@@ -20,9 +20,9 @@ Let $T(n)=n/2$ for even positive integers and $T(n)=(3n+1)/2$ for odd positive i
 **Theorem 13.2 (rectangular finite certificate).** For integers $K,N\ge1$, $N\ge2$, set
 
 
-$
+$$
 A_{N,K}=\sum_{n=2}^N v_n\min(d(n),K),\qquad V_{k,N}=\sum_{2\le n\le N:d(n)>k}v_n.
-$
+$$
 
 
 Then $A_{N,K}=\sum_{k=0}^{K-1}V_{k,N}$ and
@@ -33,9 +33,9 @@ Proof: every finite or infinite $d$ has $\min(d,K)=\sum_{k<K}1_{d>k}$. Swap the 
 **Theorem 13.3 (infinite identity and obstruction).** By monotone convergence of nonnegative series,
 
 
-$
+$$
 \sum_{n\ge2}v_n d(n)=\sum_{k\ge0}V_k\in[0,\infty].
-$
+$$
 
 
 Here $v_n d(n)=\infty$ if $d(n)=\infty$. Indeed both sides are suprema of rectangular partial sums. If one persistent seed exists, its term alone forces divergence. The reverse inference is invalid: even a family of finite positive stopping times can yield a divergent weighted moment (for example abstract times $d(n)=n^2$, not actual Collatz times). Thus first-moment finiteness is a sufficient, potentially stronger target. A bound $V_k\to0$ alone would also suffice by positivity and strong induction.

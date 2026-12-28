@@ -18,9 +18,9 @@ Let $T(n)=n/2$ for even positive integers and $T(n)=(3n+1)/2$ for odd positive i
 **Theorem 14.1 (multiplicative drift).** Suppose $n\ge4$ and $T^j(n)\ge n$ for $0\le j\le k$. Let $o$ be the number of odd inputs among the first $k$ steps. For every even input $x$, $8T(x)=4x$; for every odd $x\ge n\ge4$, $8T(x)=12x+4\le13x$. Multiplying the successive inequalities yields
 
 
-$
+$$
 8^k T^k(n)\le4^{k-o}13^o n.
-$
+$$
 
 
 Since $T^k(n)\ge n>0$, cancellation gives $2^k4^o\le13^o$. The proof is integer arithmetic and is checked in Lean through the scaled odd requirement (the product form is represented recursively).

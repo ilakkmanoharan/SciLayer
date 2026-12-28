@@ -20,9 +20,9 @@ For integers $j\ge2$, define the dyadic shell $I_j=[2^j,2^{j+1})\cap\mathbb{N}$.
 **Theorem 16.1 (deterministic shell count).** Every survivor at time $k$ in $I_j$ survives its first $7m_j$ steps. Every seed in $I_j$ is at least 4, and the shell length $2^j$ is a multiple of $2^{7m_j}$. The proof of CSAD-14 is included here in brief: for surviving inputs $x\ge4$, even steps obey $8T(x)=4x$ and odd steps obey $8T(x)\le13x$, yielding $2^{7m}4^o\le13^o$; $13^4<2^74^4$ forces $o>4m$. Weighted count with factor 3 for an even input and 4 for an odd input gives total $7^{7m}$; each admissible word has weight at least $3^{3m}4^{4m}$. Each word labels one residue by the parity-lift induction. Hence
 
 
-$
+$$
 |I_j\cap S_k|\le2^j\rho^{m_j}.
-$
+$$
 
 
 No independence assumption or asymptotic density interchange enters this inequality.

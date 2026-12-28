@@ -18,9 +18,9 @@ Let $T(n)=n/2$ for even positive integers and $T(n)=(3n+1)/2$ for odd positive i
 Let a branch-specific prefix send $n$ to $x$, and a suffix send $x$ to $y$. Assume the exact scaled affine relations
 
 
-$
+$$
 d x=a n+b,\qquad e y=c x+f,
-$
+$$
 
 
 where all constants are nonnegative integers and $d,e>0$. For Collatz, $d,e$ are powers of 2, while $a,c$ are powers of 3. These relations hold only for seeds realizing the specified parity words. Concatenation gives $de y=ca n+cb+df$ by substitution; the Lean theorem `compose_affine` checks this algebra.
@@ -28,9 +28,9 @@ where all constants are nonnegative integers and $d,e>0$. For Collatz, $d,e$ are
 **Theorem 15.1 (suffix excursion reset).** Suppose $x\le H n$ for a nonnegative integer $H$. If $y\ge n$, then
 
 
-$
+$$
 (e-cH)n\le f
-$
+$$
 
 
 with the difference interpreted as truncated subtraction on naturals. Indeed $en\le ey=cx+f\le cHn+f$. Thus $f<(e-cH)n$ forces $y<n$; no positivity of the truncated difference is assumed separately, since the strict inequality implies it.
