@@ -11,23 +11,59 @@ Let $T_a=D_aK_aD_a$ be the positive Wilson transfer kernel, with ground-state ei
 
 ## 2. Conditional influence theorem
 If $r_A(c)\le r_*\le1$ a.e., then
-$$D_A\ge(1-r_*^2)d_A.$$
+
+
+$$
+D_A\ge(1-r_*^2)d_A.
+$$
+
+
 For fixed $c$, total variance separates the conditional residual variance and variance of the conditional expectation given $X$. The latter is at most $r_*^2$ times the total variance by maximal correlation. Integrate. Also, for real $f$,
-$$D_A\le\|f\|^2-\|P_a^bf\|^2\le2\langle f,(I-P_a^b)f\rangle,$$
+
+
+$$
+D_A\le\|f\|^2-\|P_a^bf\|^2\le2\langle f,(I-P_a^b)f\rangle,
+$$
+
+
 using self-adjointness and spectrum in $[-1,1]$. A nonnegative weighted average of the $D_A$ with weights summing to one satisfies the same upper bound.
 
 ## 3. Actual Wilson local estimate
 Use temporal-kernel convention
-$$K(x,y)=\int \exp\{\beta\sum_\ell\operatorname{ReTr}(x_\ell V_{\ell^+}y_\ell^{-1}V_{\ell^-}^{-1})/N\}\,dV.$$
+
+
+$$
+K(x,y)=\int \exp\{\beta\sum_\ell\operatorname{ReTr}(x_\ell V_{\ell^+}y_\ell^{-1}V_{\ell^-}^{-1})/N\}\,dV.
+$$
+
+
 Changing terminal links in $A$ changes at most $|A|$ temporal factors; normalized traces lie in $[-1,1]$. The pointwise ratio before integration lies in $[e^{-2\beta|A|},e^{2\beta|A|}]$; positivity preserves this bound through integration and the multiplication defining $T^b(x,y)/D(y)$. The terminal spatial and ground-state factors cancel in the reverse conditional density $X\mid Y=y$ after normalization. Two terminal configurations with equal complement therefore have normalized reverse density ratio bounded below by $e^{-4\beta|A|}$. Averaging over $Y_A\mid C$ yields
-$$Q(dx\mid Y=y)\ge\epsilon_A Q(dx\mid C=c),\qquad \epsilon_A=e^{-4\beta|A|}.$$
+
+
+$$
+Q(dx\mid Y=y)\ge\epsilon_A Q(dx\mid C=c),\qquad \epsilon_A=e^{-4\beta|A|}.
+$$
+
+
 Subtracting the independent component leaves a Markov kernel with the same conditional marginal on average; its conditional expectation is an $L^2$ contraction. Consequently $r_A(c)\le1-\epsilon_A$ and
-$$D_A\ge(2\epsilon_A-\epsilon_A^2)d_A.$$
+
+
+$$
+D_A\ge(2\epsilon_A-\epsilon_A^2)d_A.
+$$
+
+
 This is an actual finite-cutoff inequality for the stated ungauge-fixed kernel convention. It deteriorates as beta or block size grows and is not a continuum-uniform influence estimate.
 
 ## 4. Aggregate energy and physical time
 **Theorem 2.** For complementary blocks $A,B$, suppose maximal correlation of their sigma-algebras under $\pi_a$ is at most $r_\pi$. For mean-zero $f$, conditional expectations are orthogonal projections onto the two centered subspaces. The synthesis map $(g,h)\mapsto g+h$ obeys $\|g+h\|^2\le(1+r_\pi)(\|g\|^2+\|h\|^2)$. Its product with its adjoint equals the sum of projections, so the sum has norm at most $1+r_\pi$. Therefore $d_A+d_B\ge(1-r_\pi)\|f\|^2$. Average Theorem 1 for the two blocks:
-$$\langle f,(I-P_a^b)f\rangle\ge\tfrac14(1-r_\pi)(1-r_*^2)\|f\|^2.$$
+
+
+$$
+\langle f,(I-P_a^b)f\rangle\ge\tfrac14(1-r_\pi)(1-r_*^2)\|f\|^2.
+$$
+
+
 A general block family needs a uniform aggregate restriction $\sum_A\theta_A d_A\ge c\|f\|^2$, with $\theta_A\ge0$, sum one; the analogous coefficient is $c(1-r_*^2)/2$. If a common physical sector has $0\le P_a\le I$, then $1-\lambda^b\le b(1-\lambda)$, so a fixed-time coercivity constant yields a one-step constant divided by $b\sim t/a$.
 
 If successive physical separator contractions have norms $r_j$ on the correctly transported centered spaces, their product has norm at most $\prod_j r_j\le \exp(-\sum_j(1-r_j))$ by $\log r\le r-1$ (a zero factor is immediate). The composition and domain compatibility must be proved; no claim of such a Wilson product is made here.

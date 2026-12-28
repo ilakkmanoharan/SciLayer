@@ -15,30 +15,71 @@ Let $G=SU(N)$, $N\ge2$, and let a finite central group $Z$ of order $m\ge2$ act 
 
 ## 2. Exact endpoint reduction
 For path laws $M,N$ with endpoint laws $Q,Q_z$, disintegrate bridges $M_e,N_e$. The chain rule for relative entropy gives
-$$D(M\Vert N)=D(Q\Vert Q_z)+\int D(M_e\Vert N_e)\,Q(de).$$
+
+
+$$
+D(M\Vert N)=D(Q\Vert Q_z)+\int D(M_e\Vert N_e)\,Q(de).
+$$
+
+
 Indeed the density derivative factors into an endpoint ratio and a conditional bridge ratio; integrate their logarithms. When both path and bridge entropies are finite, the difference is precisely endpoint entropy. Subtraction of two infinite quantities is invalid.
 
 **Theorem 1.** Equivariance and invariance give $D(Q_g\Vert Q_{gz})=D(Q\Vert Q_z)$ for each $g$. Averaging these identities and substituting densities yields
-$$D(Q\Vert Q_z)=\int\sum_gw_g\log(w_g/w_{gz})\,d\bar Q.$$
+
+
+$$
+D(Q\Vert Q_z)=\int\sum_gw_g\log(w_g/w_{gz})\,d\bar Q.
+$$
+
+
 The common overlap of all twisted endpoint laws is exactly
-$$\mu=\int\min_g p_g\,d\nu=\mathbb E_{\bar Q}[m\min_g w_g].$$
+
+
+$$
+\mu=\int\min_g p_g\,d\nu=\mathbb E_{\bar Q}[m\min_g w_g].
+$$
+
+
 Both are finite-cutoff identities; neither asserts cutoff-uniform estimates.
 
 ## 3. Sufficient uniform posterior bounds
 **Theorem 2.** Set $J_a=\mathbb E_{\bar Q}[-\log(m\min_g w_g)]$. Since $\sum_g w_g\log w_g\le0$ and each permuted coordinate is at least $\min w$,
-$$D(Q\Vert Q_z)\le\log m+J_a.$$
+
+
+$$
+D(Q\Vert Q_z)\le\log m+J_a.
+$$
+
+
 By the layer-cake formula,
-$$J_a=\int_0^\infty\bar Q(m\min w<e^{-s})\,ds.$$
+
+
+$$
+J_a=\int_0^\infty\bar Q(m\min w<e^{-s})\,ds.
+$$
+
+
 A uniform bound $\bar Q(m\min w<e^{-s})\le A e^{-\alpha s}$, $\alpha>0$, would imply $D(Q\Vert Q_z)\le\log m+A/\alpha$. Jensen also gives $\mu\ge e^{-J_a}$.
 
 **Theorem 3.** A weaker sufficient condition is $\bar Q(m\min w\ge c)\ge\eta>0$, which implies $\mu\ge c\eta$. The posterior variance gives an alternative:
-$$\mu\ge1-\sqrt{(m-1)\mathbb E_{\bar Q}\chi^2(w\Vert u)},\quad
-\chi^2(w\Vert u)=m\sum_g(w_g-1/m)^2.$$
+
+
+$$
+\mu\ge1-\sqrt{(m-1)\mathbb E_{\bar Q}\chi^2(w\Vert u)},\quad \chi^2(w\Vert u)=m\sum_g(w_g-1/m)^2.
+$$
+
+
 To prove this, put $d=1/m-\min w$. The other $m-1$ deviations sum to $d$; Cauchy–Schwarz gives $\chi^2\ge m^2d^2/(m-1)$. Average and apply Jensen. The bound is useful when its right side is positive. A positive uniform common component can feed the W3 charged-sector reduction only after checking the actual orbit averaging and physical normalization.
 
 ## 4. Counterexample
 On a four-point space with two two-point twist orbits, let $\bar Q$ assign mass $1/4$ to each point. Take posterior $(1/2,1/2)$ on one orbit and $(1-\epsilon,\epsilon)$ and its swap on the other. Then $\mu=1/2+\epsilon$, while
-$$D(Q\Vert Q_z)=\tfrac12(1-2\epsilon)\log((1-\epsilon)/\epsilon)\to\infty.$$
+
+
+$$
+D(Q\Vert Q_z)=\tfrac12(1-2\epsilon)\log((1-\epsilon)/\epsilon)\to\infty.
+$$
+
+
 Thus uniform entropy is not necessary for uniform overlap. This is an exact finite equivariant example, not a Wilson counterexample.
 
 ## 5. Open conjecture W4-D and next steps

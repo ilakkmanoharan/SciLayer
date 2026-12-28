@@ -8,24 +8,52 @@ A resolvent average of a centered Wilson observable has a universal physical-sca
 
 ## 1. Actual finite-cutoff observable
 Let $0\le P_a\le I$ be the self-adjoint ground-state Wilson transfer Markov operator on $L^2(\pi_a)$, with physical time step $a>0$. Let $F_a$ be a centered gauge-invariant square-integrable observable, such as a consistently smeared, centered combination of plaquette traces with deterministic normalization. Define
-$$G_a=a(aI+I-P_a)^{-1}F_a
-=\sum_{j\ge0}\frac{a}{(1+a)^{j+1}}P_a^j F_a.$$
+
+
+$$
+G_a=a(aI+I-P_a)^{-1}F_a =\sum_{j\ge0}\frac{a}{(1+a)^{j+1}}P_a^j F_a.
+$$
+
+
 The convergent Neumann series has positive weights summing to one. Stationarity and gauge equivariance preserve centering and gauge invariance. Jensen and Markov contraction yield $\|G_a\|_p\le\|F_a\|_p$ for all $1\le p\le\infty$ with finite input norm. This proves moment inheritance, not uniform input moments. Objectives: energy estimate, nonvanishing characterization, local continuum construction.
 
 ## 2. Energy theorem
 Let $x=1-\lambda$ for $\lambda\in[0,1]$ and let $\mu_{F_a}$ be the spectral measure of total mass $\|F_a\|^2$. Spectral calculus gives
-$$\|G_a\|^2=\int\frac{a^2}{(a+x)^2}\,d\mu_{F_a},\qquad
-\langle G_a,(I-P_a)G_a\rangle=\int\frac{xa^2}{(a+x)^2}\,d\mu_{F_a}.$$
+
+
+$$
+\|G_a\|^2=\int\frac{a^2}{(a+x)^2}\,d\mu_{F_a},\qquad \langle G_a,(I-P_a)G_a\rangle=\int\frac{xa^2}{(a+x)^2}\,d\mu_{F_a}.
+$$
+
+
 Since $(a+x)^2\ge4ax$, we obtain the unconditional bound
-$$\langle G_a,(I-P_a)G_a\rangle\le(a/4)\|F_a\|^2.$$
+
+
+$$
+\langle G_a,(I-P_a)G_a\rangle\le(a/4)\|F_a\|^2.
+$$
+
+
 If $\|F_a\|^2\le V$ and $\|G_a\|^2\ge v>0$, this implies the requested energy estimate with $M=V/(4v)$:
-$$\langle G_a,(I-P_a)G_a\rangle\le Ma\|G_a\|^2.$$
+
+
+$$
+\langle G_a,(I-P_a)G_a\rangle\le Ma\|G_a\|^2.
+$$
+
+
 
 ## 3. Exact spectral obstruction and correlation
 Normalize $\mu_{F_a}$ to a probability measure when $F_a\ne0$. If its mass on $x\le La$ is at least $\rho>0$, then the multiplier in the norm formula is at least $(1+L)^{-2}$ on that band, giving $\|G_a\|^2/\|F_a\|^2\ge\rho/(1+L)^2$. Conversely if this ratio is at least $\delta$, split the integral into $x\le La$ and its complement. The multiplier is at most one inside and $(1+L)^{-2}$ outside. Thus the band mass is at least $\delta-(1+L)^{-2}$. Choose fixed $L$ large enough for positivity. Uniform norm ratio and finite physical-energy spectral mass are equivalent up to constants.
 
 Under the two norm bounds, $P_a\ge0$ and $Ma\le1$, Jensen applied to the normalized spectral measure of $G_a$ gives for integer $b=\lfloor t/a\rfloor\ge1$
-$$\langle G_a,P_a^bG_a\rangle\ge \|G_a\|^2(1-Ma)^b.$$
+
+
+$$
+\langle G_a,P_a^bG_a\rangle\ge \|G_a\|^2(1-Ma)^b.
+$$
+
+
 Hence the liminf at every fixed positive physical time is at least $v e^{-Mt}>0$. A convergent subsequence has nonzero correlation; moment inheritance supports uniform integrability if input higher-moment bounds have separately been proved.
 
 ## 4. Counterexample
