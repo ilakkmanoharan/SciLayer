@@ -1,9 +1,3 @@
----
-title: "Arithmetic Lane Projection and Record-Drift Obstructions for Collatz"
-author: "Ilakkuvaselvi Manoharan (ORCID 0009-0008-8073-5416)"
-date: "28 December 2026 | CIRAC-08E v0.4"
----
-
 **AI-assisted research manuscript; not peer reviewed.** Human-directed research program attributed to Ilakkuvaselvi Manoharan; AI assisted mathematical derivation, Lean coding, tests and drafting. Author review, responsibility, rights, metadata and CC BY 4.0 authorization confirmed on 28 December 2026. License: CC BY 4.0 where authorized. No priority claim for classical results and no claim to solve Collatz.
 
 # Abstract
@@ -13,8 +7,14 @@ We introduce a finite residue-lane certificate for the shortcut Collatz map. Eve
 # 1. Definitions and objectives
 
 For positive integers let $S(n)=n/2$ when $n$ is even and $S(n)=(3n+1)/2$ when $n$ is odd. Write $x_j=S^j(n)$, $e_j=x_j\bmod 2$, $o_j=\sum_{i<j}e_i$, $\alpha=\ln2/\ln3$, and $D_j=o_j-\alpha j$. The exact identity is
-$$\ln x_j=\ln n+D_j\ln3+E_j,\qquad
-E_j=\sum_{i<j:e_i=1}\ln(1+1/(3x_i)).$$
+
+
+$$
+\ln x_j=\ln n+D_j\ln3+E_j,\qquad
+E_j=\sum_{i<j:e_i=1}\ln(1+1/(3x_i)).
+$$
+
+
 An injective orbit has no repeated shortcut states. Its states tend to infinity by finite pigeonhole. The objectives are CIRAC-08E (uniform arithmetic record obstruction), CIRAC-08D (global parity-cylinder escape), F04.03 (asymptotic complexity), F04.04 (cyclic balance), CIRAC-07B (cycle exclusion), CIRAC-09 (divergence exclusion), and CIRAC-10 (full convergence). The target $\limsup D_j/\ln(j+1)<5/(6\ln3)$ on every hypothetical injective integer orbit is still a conjecture: it is sufficient for divergence exclusion but not presently established. We address necessary bounds and identify their exact scope.
 
 # 2. Arithmetic lane projection
@@ -24,8 +24,14 @@ An injective orbit has no repeated shortcut states. Its states tend to infinity 
 **Lemma 2.2.** For odd $z>0$, the odd state $4z+1$ has three successive shortcut images $4S(z),2S(z),S(z)$. The first two are even. Thus a positive-length path from $z$ to an endpoint with all strictly intermediate states even extends to such a path from $4z+1$ by inserting two even steps. This identity is exact and kernel checked.
 
 Define the set of positive allowed representatives
-$$ A=\{x:x\equiv1\pmod2,\ 3\nmid x,\ x\not\equiv5\pmod8\}
-\cup\{x:x\bmod96\in\{13,37,61\}\}.$$
+
+
+$$
+A=\{x:x\equiv1\pmod2,\ 3\nmid x,\ x\not\equiv5\pmod8\}
+\cup\{x:x\bmod96\in\{13,37,61\}\}.
+$$
+
+
 It consists of the residue classes
 ```
 1, 7, 11, 13, 17, 19, 23, 25, 31,
@@ -43,15 +49,33 @@ modulo 96. The equivalence and count 27 are kernel checked.
 # 3. Arithmetic harmonic budget and record inequality
 
 At most one odd visit can be divisible by three (Lemma 2.1); its contribution is at most $1/3$. Choose representatives for the other $m$ odd visits before time $j$ (infinite injective orbit). Since $u\le x$, $\ln(1+1/(3x))\le1/(3u)$. Their distinct representatives sorted increasingly are at least the first $m$ members of $A$. The initial block contributes at most $B=\sum_{a\in A\cap[1,95]}1/(3a)$; block $t\ge1$ contributes at most $27/(3\cdot96t)=3/(32t)$. The first $m$ representatives occupy blocks 0 through $q=\lfloor(m-1)/27\rfloor$ for $m\ge1$. Thus with $H_0=0$,
-$$ E_j\le1/3+B+(3/32)H_q
-\le C+(3/32)\ln(j+1),$$
+
+
+$$
+E_j\le1/3+B+(3/32)H_q
+\le C+(3/32)\ln(j+1),
+$$
+
+
 where $C=1/3+B+3/32$. For a finite repeat-free prefix through $N$, discard additionally its last odd visit, whose projected endpoint might be beyond the prefix. Every other odd visit reaches its projected endpoint no later than the next odd visit. The same separation argument applies to these completed tails; the bound holds for every $j\le N$ with $C'=C+1/3$.
 
 **Theorem 3.1 (finite record obstruction).** In any repeat-free positive prefix through $N$, some $x_j\ge N+1$; consequently
-$$\max_{0\le j\le N}D_j\ge\frac{(29/32)\ln(N+1)-\ln n-C'}{\ln3}.$$
+
+
+$$
+\max_{0\le j\le N}D_j\ge\frac{(29/32)\ln(N+1)-\ln n-C'}{\ln3}.
+$$
+
+
 For an infinite injective orbit, the maximizing indices tend to infinity along a subsequence and their denominators are at most $\ln(N+1)$. Therefore
-$$\limsup_{j\to\infty}\frac{D_j}{\ln(j+1)}
-\ge\frac{29}{32\ln3}.$$
+
+
+$$
+\limsup_{j\to\infty}\frac{D_j}{\ln(j+1)}
+\ge\frac{29}{32\ln3}.
+$$
+
+
 This is a necessary lower bound, not the conjectured upper bound. The discrete projection, separation and residue count are formally verified; the sorting, harmonic inequality, record limit and logarithmic identity are analytic in this revision.
 
 # 4. Literature reconciliation: stronger known asymptotic consequence
@@ -59,7 +83,13 @@ This is a necessary lower bound, not the conjectured upper bound. The discrete p
 Garcia and Tal [1], Theorem 1 proof, equation (6), bound the count in any finite interval of a set of representatives of the simultaneous-iterate equivalence relation by $O(X^\beta\log(eX))$ for some $0<\beta<1$ in the shortcut Collatz case. All states of an injective orbit have distinct simultaneous-iterate equivalence classes: equality after the same additional number of steps would contradict injectivity. The orbit itself therefore satisfies the bound (or can be extended to a representative set). This is a stronger known input than density zero alone. It is also cited in the author's existing upstream research note [4].
 
 **Corollary 4.1 (literature-based analytic reduction).** Split the distinct orbit states into dyadic shells $[2^k,2^{k+1})$. The reciprocal sum is bounded by a constant times $\sum_{k\ge0}(k+1)2^{-(1-\beta)k}<\infty$. Hence $E_j$ is bounded uniformly along any infinite injective orbit. For any $\rho\in(\beta,1)$ the count is $O(X^\rho)$. As the first $N+1$ states are distinct, their maximum is at least $c(N+1)^{1/\rho}$ for some $c>0$. Substitution into the exact logarithmic identity yields
-$$\limsup_{j\to\infty}D_j/\ln(j+1)\ge1/(\rho\ln3).$$
+
+
+$$
+\limsup_{j\to\infty}D_j/\ln(j+1)\ge1/(\rho\ln3).
+$$
+
+
 Taking $\rho$ down to $\beta$ yields the lower bound $1/(\beta\ln3)>1/\ln3$. Neither Garcia--Tal nor our elementary lane certificate supplies an upper drift bound. This corollary is an analytic deduction from published literature, not a new kernel-checked sparsity theorem. The elementary 27-class result contributes explicit local structure and a finite bound independent of the unspecified asymptotic constants.
 
 # 5. Related objectives, countermodels, and limitations

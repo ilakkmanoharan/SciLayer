@@ -16,7 +16,11 @@
     "residue lanes",
     "record drift",
     "Lean",
-    "parity cylinders"
+    "parity cylinders",
+    "number theory",
+    "mathematics",
+    "discrete dynamics",
+    "Collatz conjecture"
   ],
   "authors": [
     {
@@ -49,6 +53,22 @@
     {
       "label": "Research archive PR",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    },
+    {
+      "label": "Zenodo published preprint (DOI)",
+      "href": "https://doi.org/10.5281/zenodo.25708151"
+    },
+    {
+      "label": "CCChallenge registration",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-28"
+    },
+    {
+      "label": "Author ORCID",
+      "href": "https://orcid.org/0009-0008-8073-5416"
+    },
+    {
+      "label": "Hosted Lean replay",
+      "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/52243136610"
     }
   ]
 }
