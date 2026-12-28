@@ -1,8 +1,3 @@
----
-title: "Dyadic Suffix-Minimum Census and Last-Exit Compatibility for Collatz"
-author: "Ilakkuvaselvi Manoharan (ORCID 0009-0008-8073-5416)"
-date: "28 December 2026 | CIRAC-08G v0.1"
----
 
 **AI-assisted research preprint; not peer reviewed.** Human-directed CIRAC research program; GPT-6.2 assisted the derivations, Lean implementation, experiments, literature verification and writing. The author retains responsibility for review. No claim of an unrestricted Collatz proof or priority over classical stopping-time estimates.
 
@@ -12,23 +7,23 @@ We develop a finite, deterministic obstruction for suffix minima of hypothetical
 
 # 1. Definitions and research questions
 
-Write $S(x)=x/2$ when $x$ is even and $S(x)=(3x+1)/2$ otherwise. Let $x_j=S^j(n)$ for positive integer $n$, and let $o_j$ count odd states among $x_0,\dots,x_{j-1}$. The drift is $D_j=o_j-j\ln2/\ln3$. The exact logarithmic relation is $\ln x_j=\ln n+D_j\ln3+\sum_{i<j,\ x_i\text{ odd}}\ln(1+1/(3x_i))$. CIRAC-08F formulated the uniform drift ceiling and finite excursion estimates. Here the goal is a different, short-horizon uniform census.
+Write $S(x)=x/2$ when $x$ is even and $S(x)=(3x+1)/2$ otherwise. Let $x_j=S^j(n)$ for positive integer $n$, and let $o_j$ count odd states among $x_0,\dots,x_{j-1}$. The drift is $D_j=o_j-j\ln2/\ln3$. The exact logarithmic relation is $\ln x_j=\ln n+D_j\ln3+\sum_{i\lt j,\ x_i\text{ odd}}\ln(1+1/(3x_i))$. CIRAC-08F formulated the uniform drift ceiling and finite excursion estimates. Here the goal is a different, short-horizon uniform census.
 
 1. Can finite parity constraints be counted in an actual dyadic shell, without an uncontrolled modulus-versus-window discrepancy?
 2. Can a hypothetical injective orbit evade the resulting small candidate sets at infinitely many levels?
 3. Can a sharp enough cross-shell compatibility obstruction exclude all infinite injective integer trajectories?
 
-A *strict suffix minimum* is a state $x_j$ satisfying $x_j<x_{j+s}$ for every $s\ge1$. Define $C_m$ to be the number of integers $n\in[2^m,2^{m+1})$ satisfying $S^i(n)\ge n$ for every $0\le i\le8\lfloor m/8\rfloor$. This finite set contains every strict suffix minimum in the shell, but may contain many integers which subsequently descend.
+A *strict suffix minimum* is a state $x_j$ satisfying $x_j\lt x_{j+s}$ for every $s\ge1$. Define $C_m$ to be the number of integers $n\in[2^m,2^{m+1})$ satisfying $S^i(n)\ge n$ for every $0\le i\le8\lfloor m/8\rfloor$. This finite set contains every strict suffix minimum in the shell, but may contain many integers which subsequently descend.
 
 # 2. The finite odd-frequency barrier
 
-**Theorem 2.1 (kernel verified).** Suppose $n\ge32$, $k\ge0$, $S^i(n)\ge32$ for $0\le i<8k$, and $S^{8k}(n)\ge n$. Then $o_{8k}\ge5k$.
+**Theorem 2.1 (kernel verified).** Suppose $n\ge32$, $k\ge0$, $S^i(n)\ge32$ for $0\le i\lt 8k$, and $S^{8k}(n)\ge n$. Then $o_{8k}\ge5k$.
 
 For even $x$ one has $64S(x)=32x$. For odd $x\ge32$, $64S(x)=96x+32\le97x$. Multiplying the successive inequalities gives
 $$64^{8k}S^{8k}(n)\le n\,32^{8k-o}97^o,$$
-where $o=o_{8k}$. The endpoint inequality and positivity imply $64^{8k}\le32^{8k-o}97^o$. If $o<5k$, set $d=5k-o>0$. Then
+where $o=o_{8k}$. The endpoint inequality and positivity imply $64^{8k}\le32^{8k-o}97^o$. If $o\lt 5k$, set $d=5k-o\gt 0$. Then
 $$32^{8k-o}97^o=32^{3k}97^o32^d
-<32^{3k}97^{5k}\le64^{8k},$$
+\lt 32^{3k}97^{5k}\le64^{8k},$$
 because $32^3 97^5\le64^8$ (equivalently $97^5\le256\,32^5$), verified by exact integer evaluation. This is a contradiction. This deliberately rational threshold needs neither real logarithms nor numerical approximations.
 
 # 3. Weighted finite census
@@ -52,9 +47,9 @@ Indeed, each length-$8k$ residue occurs exactly $2^{m-8k}$ times in the shell an
 
 # 5. Deterministic last-exit geometry
 
-**Theorem 5.1 (analytic, one-step geometry kernel verified).** An infinite injective positive orbit tends to infinity. For every dyadic threshold $B=2^{m+1}$ larger than its starting value, let $j$ be the last time with $x_j<B$. Such a time exists by injectivity and finiteness of the positive integers below $B$. All later states are at least $B$, so $x_j$ is a strict suffix minimum. The crossing $S(x_j)\ge B$ forces $x_j$ odd and $2B\le3x_j+1$. For $B\ge2$ it follows that $B/2\le x_j<B$, i.e. every sufficiently large shell contains at least one strict suffix minimum in its upper subset $x_j\ge\lceil(2B-1)/3\rceil$.
+**Theorem 5.1 (analytic, one-step geometry kernel verified).** An infinite injective positive orbit tends to infinity. For every dyadic threshold $B=2^{m+1}$ larger than its starting value, let $j$ be the last time with $x_j\lt B$. Such a time exists by injectivity and finiteness of the positive integers below $B$. All later states are at least $B$, so $x_j$ is a strict suffix minimum. The crossing $S(x_j)\ge B$ forces $x_j$ odd and $2B\le3x_j+1$. For $B\ge2$ it follows that $B/2\le x_j\lt B$, i.e. every sufficiently large shell contains at least one strict suffix minimum in its upper subset $x_j\ge\lceil(2B-1)/3\rceil$.
 
-If successive strict suffix minima are $y_r,y_{r+1}$ (listed in increasing time), the latter is the minimum of the tail after the former. Therefore $y_r<y_{r+1}\le S(y_r)\le(3y_r+1)/2$. All such minima, once at least 32, meet the preceding necessary finite parity constraints.
+If successive strict suffix minima are $y_r,y_{r+1}$ (listed in increasing time), the latter is the minimum of the tail after the former. Therefore $y_r\lt y_{r+1}\le S(y_r)\le(3y_r+1)/2$. All such minima, once at least 32, meet the preceding necessary finite parity constraints.
 
 **Limitations and countermodel.** Density tending to zero does not imply eventual emptiness: a set consisting of one odd integer near the upper edge of each dyadic shell has zero relative shell density and intersects every large shell. This is a countermodel to the density-only implication, not a Collatz trajectory. Likewise each finite all-odd parity word has a residue representative, even though these representatives need not define a fixed positive integer for all horizons. Neither the finite census nor the last-exit theorem proves divergence exclusion. Connecting path-dependent congruences across infinitely many shells remains essential.
 
@@ -74,6 +69,6 @@ CIRAC-08G establishes finite arithmetic and an analytic last-exit necessity. The
 
 [2] J. C. Lagarias, "The 3x+1 problem and its generalizations," *American Mathematical Monthly* 92 (1985), 3--23. Theorems B and C discuss parity vectors and stopping times.
 
-[3] I. Manoharan, "Dyadic First Crossings and Finite Excursion Cylinders for Collatz," CIRAC-08F (2026), AI-assisted preprint, <https://www.alphaxiv.org/abs/2612.dyadic-crossings-collatz-excursions>.
+[3] I. Manoharan, "Dyadic First Crossings and Finite Excursion Cylinders for Collatz," CIRAC-08F (2026), AI-assisted preprint, [https://www.alphaxiv.org/abs/2612.dyadic-crossings-collatz-excursions](https://www.alphaxiv.org/abs/2612.dyadic-crossings-collatz-excursions).
 
 **Publication metadata:** CIRAC-08G v0.1, 2026-12-28; author ORCID 0009-0008-8073-5416; intended preprint license CC BY 4.0. Keywords: Collatz, suffix minima, last exit, parity words, residue cylinders, Lean, finite census. Independent mathematical review not completed.

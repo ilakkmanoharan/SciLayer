@@ -58,6 +58,22 @@
     {
       "label": "Predecessor CIRAC-08F",
       "href": "https://www.alphaxiv.org/abs/2612.dyadic-crossings-collatz-excursions"
+    },
+    {
+      "label": "alphaXiv AI Track preprint (CC BY 4.0)",
+      "href": "https://www.alphaxiv.org/abs/2612.collatz-dyadic-suffix-minimum-census"
+    },
+    {
+      "label": "CCChallenge bibliography entry",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-28c"
+    },
+    {
+      "label": "Predecessor CIRAC-08F Zenodo DOI",
+      "href": "https://doi.org/10.5281/zenodo.25711091"
+    },
+    {
+      "label": "Publication register (research PR branch)",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/cirac-08g-20261228/research/publication-register/CIRAC-08G-2026-12-28.md"
     }
   ]
 }
