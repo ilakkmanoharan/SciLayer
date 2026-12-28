@@ -1,0 +1,54 @@
+{
+  "slug": "csad-11-weighted-collatz-descent",
+  "title": "CSAD-11: Arithmetic lift caps and certified survivor-tail bounds",
+  "abstract": "A prefix with decreasing affine coefficient bounds every surviving lift by an explicit cap. Integral comparisons produce certified tail intervals. These identify the precise obstruction to assuming finite residue density implies elimination of every integer.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/0390389e9dd0355f0bca6fdd14569f5f2d20f481/research/CSAD-11",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted preprint; analytic reductions and checked supporting lemmas, open universal decay."
+    }
+  ],
+  "keywords": [
+    "Collatz conjecture",
+    "first descent",
+    "residue classes",
+    "Dirichlet series"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/csad-11-weighted-collatz-descent/csad-11-weighted-collatz-descent.pdf"
+    },
+    {
+      "label": "LemmaPilot-evidence draft PR",
+      "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/16"
+    },
+    {
+      "label": "lemmalib draft PR",
+      "href": "https://github.com/ilakkmanoharan/lemmalib/pull/43"
+    },
+    {
+      "label": "ilak-conjectures draft PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/37"
+    }
+  ]
+}

@@ -121,6 +121,11 @@ Nine-layer cognitive stack, in roadmap order.
 | Three Dimensional Geometry and Collatz Descent | `three-dimensional-collatz-descent` |
 | A Research Note on Geometric Descent for Collatz | `collatz-geometric-descent-research-note` |
 
+| CSAD-05: Exact parity cylinders and Hurwitz-zeta survivor mass | `csad-05-weighted-collatz-descent` |
+| CSAD-08: Positive mass cancellation and Abel-renewal identities | `csad-08-weighted-collatz-descent` |
+| CSAD-11: Arithmetic lift caps and certified survivor-tail bounds | `csad-11-weighted-collatz-descent` |
+| CSAD-12: Quantitative weighted descent: moment and hazard criteria | `csad-12-weighted-collatz-descent` |
+
 ## Quantum Information
 
 | Article | Slug |

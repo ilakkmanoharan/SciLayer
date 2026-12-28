@@ -147,7 +147,11 @@
         "gfgcf-lift-staircase-symbolic-entropy",
         "gfgcf-depth-normalized-pressure-packing",
         "gfgcf-uniform-cycle-pressure",
-        "gfgcf-arithmetic-near-neutrality-record-packing"
+        "gfgcf-arithmetic-near-neutrality-record-packing",
+        "csad-05-weighted-collatz-descent",
+        "csad-08-weighted-collatz-descent",
+        "csad-11-weighted-collatz-descent",
+        "csad-12-weighted-collatz-descent"
       ]
     },
     {
