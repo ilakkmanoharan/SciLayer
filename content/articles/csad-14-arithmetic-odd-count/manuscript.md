@@ -1,10 +1,3 @@
----
-title: "CSAD-14: Uniform arithmetic odd-count bounds and exact tilted parity counts"
-author: "Ilakkuvaselvi Manoharan"
-date: "2026-12-28 | v0.1"
-geometry: margin=0.85in
-fontsize: 11pt
----
 
 Independent Researcher | ORCID [0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
 
@@ -23,7 +16,13 @@ Let $T(n)=n/2$ for even positive integers and $T(n)=(3n+1)/2$ for odd positive i
 **Q14.1.** Can an arithmetic correction to the random-parity heuristic be bounded without independence assumptions? **Q14.2.** Can the admissible parity class count be bounded by an exact rational constant?
 
 **Theorem 14.1 (multiplicative drift).** Suppose $n\ge4$ and $T^j(n)\ge n$ for $0\le j\le k$. Let $o$ be the number of odd inputs among the first $k$ steps. For every even input $x$, $8T(x)=4x$; for every odd $x\ge n\ge4$, $8T(x)=12x+4\le13x$. Multiplying the successive inequalities yields
-$$8^k T^k(n)\le4^{k-o}13^o n.$$
+
+
+$
+8^k T^k(n)\le4^{k-o}13^o n.
+$
+
+
 Since $T^k(n)\ge n>0$, cancellation gives $2^k4^o\le13^o$. The proof is integer arithmetic and is checked in Lean through the scaled odd requirement (the product form is represented recursively).
 
 **Theorem 14.2 (seven-step block threshold).** For $m\ge1$, survival through $k=7m$ implies $o>4m$. Otherwise $o\le4m$, so by multiplying the scaled inequality by $4^{4m-o}$ and using $4^{4m-o}\le13^{4m-o}$, one obtains $2^{7m}4^{4m}\le13^{4m}$. But $13^4=28561<32768=2^74^4$; raising to the positive power $m$ contradicts this. The entire threshold argument is Lean checked. No assumption about a typical parity word appears.

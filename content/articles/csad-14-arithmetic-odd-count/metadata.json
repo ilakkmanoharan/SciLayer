@@ -41,6 +41,14 @@
     {
       "label": "Individual manuscript PR",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/63"
+    },
+    {
+      "label": "Official LeftToSolve supporting research-note PR (open)",
+      "href": "https://github.com/lefttosolve2/open-math-agents/pull/393801"
+    },
+    {
+      "label": "Lean audit and reproduction packet",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/ce0e9e4061a58cf574a2079043cde808694e3b1f/research/CSAD-14"
     }
   ]
 }

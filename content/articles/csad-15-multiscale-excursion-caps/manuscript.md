@@ -1,10 +1,3 @@
----
-title: "CSAD-15: Multiscale affine excursion certificates for arithmetic lift exclusion"
-author: "Ilakkuvaselvi Manoharan"
-date: "2026-12-28 | v0.1"
-geometry: margin=0.85in
-fontsize: 11pt
----
 
 Independent Researcher | ORCID [0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
 
@@ -23,11 +16,23 @@ Let $T(n)=n/2$ for even positive integers and $T(n)=(3n+1)/2$ for odd positive i
 **Q15.1.** Can a bounded prefix excursion be discharged by a contracting suffix without tracking every intermediate integer? **Q15.2.** Can the certificate exclude all lifts of a residue simultaneously?
 
 Let a branch-specific prefix send $n$ to $x$, and a suffix send $x$ to $y$. Assume the exact scaled affine relations
-$$d x=a n+b,\qquad e y=c x+f,$$
+
+
+$
+d x=a n+b,\qquad e y=c x+f,
+$
+
+
 where all constants are nonnegative integers and $d,e>0$. For Collatz, $d,e$ are powers of 2, while $a,c$ are powers of 3. These relations hold only for seeds realizing the specified parity words. Concatenation gives $de y=ca n+cb+df$ by substitution; the Lean theorem `compose_affine` checks this algebra.
 
 **Theorem 15.1 (suffix excursion reset).** Suppose $x\le H n$ for a nonnegative integer $H$. If $y\ge n$, then
-$$(e-cH)n\le f$$
+
+
+$
+(e-cH)n\le f
+$
+
+
 with the difference interpreted as truncated subtraction on naturals. Indeed $en\le ey=cx+f\le cHn+f$. Thus $f<(e-cH)n$ forces $y<n$; no positivity of the truncated difference is assumed separately, since the strict inequality implies it.
 
 **Theorem 15.2 (uniform prefix bound).** Fix a lower representative $r>0$. If $n\ge r$, $a\le dH$ and $b\le(dH-a)r$, then $x\le Hn$. Proof: $b\le(dH-a)n$, so $dx=an+b\le dHn$. Cancel $d>0$.
