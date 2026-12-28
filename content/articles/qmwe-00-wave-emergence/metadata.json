@@ -1,0 +1,50 @@
+{
+  "slug": "qmwe-00-wave-emergence",
+  "title": "Quantum Motion and Wave Emergence: Local Dynamics, Dispersion, and Limits of a Moving-Particle Interpretation",
+  "abstract": "This paper separates the emergence of waves from the stronger assertion that a quantum particle is merely a classical particle in motion. We investigate a periodic nearest-neighbor oscillator chain and real-coordinate complex amplitudes. Analytic derivations recover lattice dispersion, pairwise energy and momentum balance, interference cross terms, and stationary-intensity compatibility. The restricted Lean theorems do not derive the quantum postulates, the Born rule, relativistic field theory, or Bell correlations from classical trajectories. The research program defines those residual obligations. Numerical tests verify the discrete eigenmode and consistency of its long-wavelength dispersion, not physical evidence for a universal substrate.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/71b3e565424ad7bc8c122b618558528de62089ea/research/QMWE-00",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted research-program preprint. 10 restricted, local Lean-checked supporting statements; principal physical claims open; independent scientific review pending."
+    }
+  ],
+  "keywords": [
+    "wave dynamics",
+    "mathematical physics",
+    "formal verification",
+    "research program"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/qmwe-00-wave-emergence/qmwe-00-wave-emergence.pdf"
+    },
+    {
+      "label": "Public research PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/74"
+    },
+    {
+      "label": "Exact Lean and audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/71b3e565424ad7bc8c122b618558528de62089ea/research/QMWE-00/evidence"
+    }
+  ]
+}
