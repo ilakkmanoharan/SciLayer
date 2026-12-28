@@ -42,19 +42,19 @@
     },
     {
       "label": "Pinned research packet",
-      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27"
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/c2200d35592dc3cbaf346af93a0f761d3212ace7/theory/SRCM-31-40-2026-12-27"
     },
     {
       "label": "Editable source",
-      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27/modules/SRCM-34/manuscript.md"
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/c2200d35592dc3cbaf346af93a0f761d3212ace7/theory/SRCM-31-40-2026-12-27/modules/SRCM-34/manuscript.md"
     },
     {
       "label": "Lean source and audit",
-      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27/lean/SRCMIV.lean"
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/c2200d35592dc3cbaf346af93a0f761d3212ace7/theory/SRCM-31-40-2026-12-27/lean/SRCMIV.lean"
     },
     {
       "label": "Data provenance",
-      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/09655a98f0e24fa300bd1df104d9ed369e308031/theory/SRCM-31-40-2026-12-27/evidence/DATA_PROVENANCE.md"
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/c2200d35592dc3cbaf346af93a0f761d3212ace7/theory/SRCM-31-40-2026-12-27/evidence/DATA_PROVENANCE.md"
     },
     {
       "label": "Prior SRCM-III preprint",
@@ -63,6 +63,10 @@
     {
       "label": "SRCM-IV synthesis",
       "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-iv"
+    },
+    {
+      "label": "Verified publication and reproducibility receipts",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/c2200d35592dc3cbaf346af93a0f761d3212ace7/theory/SRCM-31-40-2026-12-27/PUBLICATION_RECEIPTS_VERIFIED.md"
     }
   ]
 }
