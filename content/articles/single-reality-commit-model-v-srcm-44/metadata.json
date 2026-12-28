@@ -1,0 +1,74 @@
+{
+  "slug": "single-reality-commit-model-v-srcm-44",
+  "title": "SRCM-44: Blinded Analysis, Fixed Stopping and Complete Outcomes",
+  "abstract": "SRCM-44: Blinded Analysis, Fixed Stopping and Complete Outcomes. Pre-acquisition experimental protocol or conditional mathematical contribution within SRCM-V. Three exact finite/abstract supporting Lean statements; physical hypotheses open; no laboratory data or registry receipt. Extensive AI assistance disclosed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/single-reality-commit-model-v-srcm-44",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "quantum interferometry",
+    "objective collapse",
+    "quantum measurement",
+    "mathematical physics",
+    "quantum mechanics",
+    "computational physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Pre-acquisition protocol preprint; local finite/abstract Lean support, no new experiment; AI assistance disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/single-reality-commit-model-v-srcm-44/single-reality-commit-model-v-srcm-44.pdf"
+    },
+    {
+      "label": "Pinned research packet",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/1d285fc258d80b7be6801bd0255cc8e26f0f2de8/theory/SRCM-41-50-2026-12-28"
+    },
+    {
+      "label": "Editable source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/1d285fc258d80b7be6801bd0255cc8e26f0f2de8/theory/SRCM-41-50-2026-12-28/modules/SRCM-44/manuscript.md"
+    },
+    {
+      "label": "Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/1d285fc258d80b7be6801bd0255cc8e26f0f2de8/theory/SRCM-41-50-2026-12-28/lean/SRCMV.lean"
+    },
+    {
+      "label": "Audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/1d285fc258d80b7be6801bd0255cc8e26f0f2de8/theory/SRCM-41-50-2026-12-28/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Pre-acquisition protocol",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/1d285fc258d80b7be6801bd0255cc8e26f0f2de8/theory/SRCM-41-50-2026-12-28/publication/preregistration.json"
+    },
+    {
+      "label": "Prior SRCM-IV",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-iv"
+    },
+    {
+      "label": "SRCM-V synthesis",
+      "href": "https://sci-layer.vercel.app/articles/single-reality-commit-model-v"
+    }
+  ]
+}
