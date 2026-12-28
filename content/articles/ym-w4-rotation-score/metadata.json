@@ -1,0 +1,65 @@
+{
+  "slug": "ym-w4-rotation-score",
+  "title": "Local Wilson score cancellation and dynamical rotation defects",
+  "abstract": "A local Wilson link-score identity yields an $L^2$ cancellation estimate under the interacting measure, requiring no independence. A rotation-matching hypothesis then suffices for a distributional rotation-defect estimate. Actual rotation matching and the continuum reconstruction remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w4-rotation-score",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "W4 research draft, 4 discrete Lean declarations per paper independently compiled in catalog CI; finite-cutoff analytical results and conditional reductions, author and independent review tracked, actual uniform Wilson and continuum hypotheses open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w4-rotation-score/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/tree/main/research/ym-wilson-w4-20261228/YM-55-W4"
+    },
+    {
+      "label": "W3 predecessor DOI (not W4)",
+      "href": "https://doi.org/10.5281/zenodo.25708119"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52250892916"
+    },
+    {
+      "label": "Public catalog publication register",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/PUBLICATION_REGISTER.md"
+    }
+  ]
+}

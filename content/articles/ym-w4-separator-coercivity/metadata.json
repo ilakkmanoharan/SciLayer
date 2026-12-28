@@ -1,0 +1,65 @@
+{
+  "slug": "ym-w4-separator-coercivity",
+  "title": "Physical separator coercivity through conditional variance",
+  "abstract": "We obtain an actual finite-cutoff Wilson conditional block-variance inequality and local transition minorization, followed by a two-block coercivity reduction. It identifies the missing uniform boundary influence and energy comparison at weak coupling. A growing product model shows local mixing alone cannot prove a normalized block gap.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w4-separator-coercivity",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "W4 research draft, 4 discrete Lean declarations per paper independently compiled in catalog CI; finite-cutoff analytical results and conditional reductions, author and independent review tracked, actual uniform Wilson and continuum hypotheses open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w4-separator-coercivity/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/tree/main/research/ym-wilson-w4-20261228/L5E3-W4"
+    },
+    {
+      "label": "W3 predecessor DOI (not W4)",
+      "href": "https://doi.org/10.5281/zenodo.25708119"
+    },
+    {
+      "label": "Lean CI run",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52250892916"
+    },
+    {
+      "label": "Public catalog publication register",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/main/PUBLICATION_REGISTER.md"
+    }
+  ]
+}
