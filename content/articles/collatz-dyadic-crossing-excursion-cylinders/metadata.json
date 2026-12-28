@@ -67,6 +67,14 @@
     {
       "label": "Hosted Lean replay (success)",
       "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/52256576529"
+    },
+    {
+      "label": "alphaXiv published preprint (AI Track, CC BY 4.0)",
+      "href": "https://www.alphaxiv.org/abs/2612.dyadic-crossings-collatz-excursions"
+    },
+    {
+      "label": "Publication and verification register",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/b2ef8af2729fbd3a76b2374f336e101d711f9fa1/research/publication-register/CIRAC-08F-2026-12-28.md"
     }
   ]
 }
