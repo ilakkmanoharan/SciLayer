@@ -2,7 +2,7 @@
   "slug": "ym-w2-overlapping-block-coercivity",
   "title": "Overlapping-block maximal correlation and multiscale Wilson coercivity",
   "abstract": "A two-projection inequality yields a block variance recursion with explicit multiplicative losses. Summable correlations control loss independently of refinement and chi-square influence bounds maximal correlation. Wilson conditional independence does not imply the required integrated weak-coupling estimates. The bridge to physical-time transfer remains separate.",
-  "articleType": "Article",
+  "articleType": "Research Article",
   "version": 1,
   "status": "published_preprint",
   "license": "CC-BY-4.0",
@@ -16,7 +16,12 @@
     "Wilson lattice",
     "mathematical physics",
     "conditional reductions",
-    "Lean 4"
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
   ],
   "authors": [
     {
@@ -42,11 +47,23 @@
     },
     {
       "label": "Canonical public research source",
-      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/319019938d0083ab0e6d8827faf9cbd4700a857a/research/ym-wilson-w2-20261227/L5E3-W2"
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/129e31bd312ea5491a911d69e16c7693e93679f2/research/ym-wilson-w2-20261227/L5E3-W2"
     },
     {
       "label": "Predecessor DOI (not W2)",
       "href": "https://doi.org/10.5281/zenodo.25706511"
+    },
+    {
+      "label": "Lean audit and verification evidence",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/129e31bd312ea5491a911d69e16c7693e93679f2/research/ym-wilson-w2-20261227/L5E3-W2/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Zenodo four-paper collection DOI",
+      "href": "https://doi.org/10.5281/zenodo.25707413"
+    },
+    {
+      "label": "Publication receipts",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/129e31bd312ea5491a911d69e16c7693e93679f2/research/ym-wilson-w2-20261227/L5E3-W2/PUBLICATION_RECEIPTS.md"
     }
   ]
 }
