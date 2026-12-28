@@ -209,7 +209,9 @@
         "ym-w6-likelihood-budgets",
         "ym-w6-spectral-witness",
         "wilson-midpoint-free-energy-obstruction",
-        "yang-mills-conditional-spectral-reductions"
+        "yang-mills-conditional-spectral-reductions",
+        "ym-historical-quadratic-leakage",
+        "ym-historical-action-budget-gap"
       ]
     },
     {

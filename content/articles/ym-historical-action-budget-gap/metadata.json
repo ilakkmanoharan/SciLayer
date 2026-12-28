@@ -1,0 +1,65 @@
+{
+  "slug": "ym-historical-action-budget-gap",
+  "title": "Action-Budget Partitions and Coarse-Transfer Gap Comparison",
+  "abstract": "An analytical finite-cutoff comparison shows that sufficiently refined total action-budget cells give two-sided transition-row and Dirichlet-form comparisons, isolating a microscopic actual Wilson label-gap requirement. Historical restricted Lean order certificates and exact finite tests are provided; no proof of uniform interacting continuum mass gap is claimed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-historical-action-budget-gap",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "quantum mechanics",
+    "particle physics",
+    "theoretical physics",
+    "lattice gauge theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Historical standalone analytical lemma preprint; exact historical restricted Lean declarations, no new Lean run, open Wilson targets."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-historical-action-budget-gap/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical lemma batch PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/47"
+    },
+    {
+      "label": "Public mirror PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/47"
+    },
+    {
+      "label": "Historical verification matrix",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/85dec9918fa4f5942b84db68adb0547ae4dba9a1/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Original exact historical audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/85dec9918fa4f5942b84db68adb0547ae4dba9a1/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/evidence/HISTORICAL_LEAN_AUDIT.json"
+    }
+  ]
+}
