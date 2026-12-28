@@ -1,0 +1,58 @@
+{
+  "slug": "collatz-canonical-lifts-finite-injectivity-record-drift",
+  "title": "Canonical Lift Digits, Finite Injectivity Barriers and Record-Drift Bounds for Collatz",
+  "abstract": "An exact binary lift recursion characterizes escape of canonical parity-cylinder representatives. Each finite pair of state indices collides at most once along a translated cylinder, leaving arbitrarily large injective finite realizations. A global harmonic packing argument establishes a necessary logarithmic record-drift threshold for infinite injective orbits. Thirty-two new Lean declarations verify the lift recursion, slope separation and realized adjacent-swap cycle closure. Universal escape, arbitrary unbalanced cycles and unrestricted Collatz remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC BY 4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-canonical-lifts-finite-injectivity-record-drift",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz",
+    "parity cylinders",
+    "canonical lifts",
+    "record drift",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfFile": "paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "pdfFile": "paper.pdf",
+      "commit": "7f0ce6c702b182e63f8a3929a9e72b9d11ddce03",
+      "createdAt": "2026-12-27",
+      "summary": "CIRAC-08D v0.3; AI-assisted preprint; 32 new Lean theorem declarations; record-drift analysis and restricted adjacent-cycle theorem; unrestricted convergence open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical source, Lean, tests and audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/7f0ce6c702b182e63f8a3929a9e72b9d11ddce03/research/CIRAC-08D-2026-12-27"
+    },
+    {
+      "label": "Download paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/collatz-canonical-lifts-finite-injectivity-record-drift/paper.pdf"
+    },
+    {
+      "label": "Research archive PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+    },
+    {
+      "label": "Predecessor CCChallenge record",
+      "href": "https://ccchallenge.org/#Manoharan2026-12-27"
+    }
+  ]
+}
