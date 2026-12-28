@@ -1,0 +1,68 @@
+{
+  "slug": "csbad-04d-dynamical-quantum-information-recovery",
+  "title": "CSBAD-04D | Dynamical Quantum Information Recovery",
+  "abstract": "Graph-indexed quantum erasure probabilities yield exact optimal single-use entanglement fidelity and minimax state recovery, plus exterior-only indistinguishability of two declared-output processes. Nine supporting Lean statements, 3,481 simulated checks. No physical black-hole channel or destruction established. Substantial disclosed AI assistance.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/43dae134a83278a3b9029168f6ac1f7e259da237/theory/CSBAD-D",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "mathematical physics",
+    "gravity",
+    "causal geometry",
+    "quantum information",
+    "Lean"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "43dae134a83278a3b9029168f6ac1f7e259da237",
+      "createdAt": "2026-12-28",
+      "summary": "Initial v0.1 research manuscript; restricted kernel-checked statements, analytical model results, synthetic checks and open physical hypotheses explicitly separated."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PDF",
+      "href": "https://sci-layer.vercel.app/papers/csbad-04d-dynamical-quantum-information-recovery/CSBAD_04D_Research_Paper.pdf"
+    },
+    {
+      "label": "Editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/43dae134a83278a3b9029168f6ac1f7e259da237/theory/CSBAD-D/modules/CSBAD-04D/manuscript.md"
+    },
+    {
+      "label": "Pinned canonical research packet",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/43dae134a83278a3b9029168f6ac1f7e259da237/theory/CSBAD-D"
+    },
+    {
+      "label": "Reproducibility ZIP",
+      "href": "https://sci-layer.vercel.app/papers/csbad-d-operational-gravity-emergent-curvature-quantum-recovery/CSBAD_D_Research_Packet.zip"
+    },
+    {
+      "label": "Lean axiom audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/43dae134a83278a3b9029168f6ac1f7e259da237/theory/CSBAD-D/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Open hypotheses",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/43dae134a83278a3b9029168f6ac1f7e259da237/theory/CSBAD-D/CONJECTURES.md"
+    },
+    {
+      "label": "Module Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/43dae134a83278a3b9029168f6ac1f7e259da237/theory/CSBAD-D/lean/CSBAD04D.lean"
+    }
+  ]
+}
