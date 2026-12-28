@@ -1,0 +1,53 @@
+{
+  "slug": "ym-l5c-exceptional-fiber-affinity",
+  "title": "Exceptional-fiber budgets for renormalized midpoint affinity",
+  "abstract": "We prove a refinement criterion that permits exceptional fibers without requiring global bounded log likelihood. The criterion gives quantitative uniform affinity from bounded total expected good-fiber oscillation and bad-fiber probabilities, provided no single stage loses almost all overlap. It isolates the remaining interacting weak-coupling task.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-l5c-exceptional-fiber-affinity",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "spectral gap",
+    "center symmetry",
+    "Lean 4",
+    "conditional reductions"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Exceptional-fiber splitting, finite product certificate, strict slack and finite-prefix/tail reduction. Four companion declarations compiled in Lean 4.33.1; broader physical hypotheses remain open. No continuum proof."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-l5c-exceptional-fiber-affinity/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/0e945fbf4f420a8e7b88e18ee7f92ee88215cc13/research/ym-53b7d-h2-w-l5/L5C"
+    },
+    {
+      "label": "Public Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/0e945fbf4f420a8e7b88e18ee7f92ee88215cc13/research/ym-53b7d-h2-w-l5/LEAN_AUDIT.md"
+    }
+  ]
+}

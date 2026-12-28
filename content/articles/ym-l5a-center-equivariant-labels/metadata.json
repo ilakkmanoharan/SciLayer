@@ -1,0 +1,53 @@
+{
+  "slug": "ym-l5a-center-equivariant-labels",
+  "title": "Center-equivariant label hierarchies and exact collective observables",
+  "abstract": "An equivariant finite observation hierarchy is constructed at every finite cutoff. A sufficiently fine center-refined partition carries a free center action on raw links, giving an exact orbit/relative-increment representation of the compressed two-time law. The construction preserves the prior action-budget comparison but does not establish an efficient physical blocking or any uniform affinity bound.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-l5a-center-equivariant-labels",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "spectral gap",
+    "center symmetry",
+    "Lean 4",
+    "conditional reductions"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Finite free-label construction and orbit/relative-increment law; conditional applicability of prior action-budget comparison. Four companion declarations compiled in Lean 4.33.1; broader physical hypotheses remain open. No continuum proof."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-l5a-center-equivariant-labels/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical public research source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/0e945fbf4f420a8e7b88e18ee7f92ee88215cc13/research/ym-53b7d-h2-w-l5/L5A"
+    },
+    {
+      "label": "Public Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/0e945fbf4f420a8e7b88e18ee7f92ee88215cc13/research/ym-53b7d-h2-w-l5/LEAN_AUDIT.md"
+    }
+  ]
+}
