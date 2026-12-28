@@ -1,0 +1,46 @@
+{
+  "slug": "csad-16-dyadic-survivor-decay",
+  "title": "CSAD-16: Dyadic weighted survivor-tail decay and the finite-prefix bottleneck",
+  "abstract": "We assemble the deterministic parity-count bound into a dyadic weighted tail estimate. After a finite prefix of seeds has been certified to descend, the entire surviving mass is bounded by an explicit geometric expression, valid unconditionally for that finite prefix and horizon. The missing bound is a horizon-uniform relation between the cleared prefix and time. Lean checks the finite summation certificates; the analytic shell bound is an ordinary mathematical proof.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6757f7495b29f65557f3c56d86ae9f2ebb6fe2fa/research/CSAD-16",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted preprint; 6 checked supporting Lean declarations; universal Collatz remains open."
+    }
+  ],
+  "keywords": [
+    "Collatz conjecture",
+    "first descent",
+    "weighted survivor mass",
+    "arithmetic"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/csad-16-dyadic-survivor-decay/csad-16-dyadic-survivor-decay.pdf"
+    },
+    {
+      "label": "Individual manuscript PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/65"
+    }
+  ]
+}

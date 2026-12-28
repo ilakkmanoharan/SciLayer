@@ -1,0 +1,46 @@
+{
+  "slug": "csad-14-arithmetic-odd-count",
+  "title": "CSAD-14: Uniform arithmetic odd-count bounds and exact tilted parity counts",
+  "abstract": "The additive $+1$ in an odd shortcut Collatz step is bounded deterministically on surviving trajectories with seed at least four. Every surviving $7m$-step prefix has strictly more than $4m$ odd steps. A rational tilted parity-word count gives a bound of $(823543/884736)^m$ on the proportion of admissible residue classes. The main trajectory inequality, threshold and finite weighted count have been kernel checked. This is a restricted stopping-time estimate, not universal descent.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/ce0e9e4061a58cf574a2079043cde808694e3b1f/research/CSAD-14",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted preprint; 15 checked supporting Lean declarations; universal Collatz remains open."
+    }
+  ],
+  "keywords": [
+    "Collatz conjecture",
+    "first descent",
+    "weighted survivor mass",
+    "arithmetic"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/csad-14-arithmetic-odd-count/csad-14-arithmetic-odd-count.pdf"
+    },
+    {
+      "label": "Individual manuscript PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/63"
+    }
+  ]
+}

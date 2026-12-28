@@ -1,0 +1,46 @@
+{
+  "slug": "csad-13-weighted-tail-identity",
+  "title": "CSAD-13: Infinite weighted survivor-mass identity with telescoping tail certificates",
+  "abstract": "We introduce the rational probability weights $v_n=1/[n(n-1)]$, which telescope exactly. The weighted mass and first moment have two-sided finite-cutoff error bounds; no limiting interchange requires a conjectural orbit assumption. Finite natural-number tail-budget lemmas are Lean checked. Time-uniform boundedness of the full first moment, and universal extinction, remain open.",
+  "articleType": "Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-28",
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "views": 0,
+  "downloads": 0,
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/af83cbab15bc127e66befab6c70c4e9cfba3d66c/research/CSAD-13",
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "createdAt": "2026-12-28",
+      "summary": "v0.1 AI-assisted preprint; 5 checked supporting Lean declarations; universal Collatz remains open."
+    }
+  ],
+  "keywords": [
+    "Collatz conjecture",
+    "first descent",
+    "weighted survivor mass",
+    "arithmetic"
+  ],
+  "repositoryLinks": [
+    {
+      "label": "PDF",
+      "href": "https://sci-layer.vercel.app/papers/csad-13-weighted-tail-identity/csad-13-weighted-tail-identity.pdf"
+    },
+    {
+      "label": "Individual manuscript PR",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/64"
+    }
+  ]
+}
