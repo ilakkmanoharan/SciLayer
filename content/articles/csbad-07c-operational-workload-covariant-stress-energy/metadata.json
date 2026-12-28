@@ -1,0 +1,80 @@
+{
+  "slug": "csbad-07c-operational-workload-covariant-stress-energy",
+  "title": "CSBAD-07C: Operational Workload, Covariant Stress-Energy and Gravitational Identifiability",
+  "abstract": "Operational power density and a candidate k-essence action give on-shell covariant conservation, with a conditional identifiability obstruction for matched total stress-energy and a proposed controlled response test. Fifteen local Lean supporting statements and 13,551 synthetic checks passed. No new physical coupling or empirical gravitational effect established. Substantial AI assistance; no peer review or observed physical data.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/88d2e2d09277c20fea831173d16ab387f4ab3c1f/theory/CSBAD-C",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "causal geometry",
+    "stress-energy",
+    "information recovery",
+    "Lean",
+    "mathematical physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "88d2e2d09277c20fea831173d16ab387f4ab3c1f",
+      "createdAt": "2026-12-27",
+      "summary": "Locally checked scoped supporting statements; analytical and open results clearly separated."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research PDF",
+      "href": "https://sci-layer.vercel.app/papers/csbad-07c-operational-workload-covariant-stress-energy/CSBAD_07C_Research_Paper.pdf"
+    },
+    {
+      "label": "Editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/88d2e2d09277c20fea831173d16ab387f4ab3c1f/theory/CSBAD-C/modules/CSBAD-07C/manuscript.md"
+    },
+    {
+      "label": "Complete reproducibility packet",
+      "href": "https://sci-layer.vercel.app/papers/csbad-c-covariant-workload-causal-geometry-information-boundaries/CSBAD_C_Research_Packet.zip"
+    },
+    {
+      "label": "Pinned canonical release",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/88d2e2d09277c20fea831173d16ab387f4ab3c1f/theory/CSBAD-C"
+    },
+    {
+      "label": "Lean audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/88d2e2d09277c20fea831173d16ab387f4ab3c1f/theory/CSBAD-C/LEAN_AUDIT.md"
+    },
+    {
+      "label": "Open hypotheses",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/88d2e2d09277c20fea831173d16ab387f4ab3c1f/theory/CSBAD-C/CONJECTURES.md"
+    },
+    {
+      "label": "Module Lean source",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/88d2e2d09277c20fea831173d16ab387f4ab3c1f/theory/CSBAD-C/lean/CSBAD07C.lean"
+    },
+    {
+      "label": "Related CSBAD-C consolidated preprint",
+      "href": "https://sci-layer.vercel.app/articles/csbad-c-covariant-workload-causal-geometry-information-boundaries"
+    },
+    {
+      "label": "Related CSBAD-03C preprint",
+      "href": "https://sci-layer.vercel.app/articles/csbad-03c-intrinsic-diamond-counts-flat-causal-geometry"
+    },
+    {
+      "label": "Related CSBAD-04C preprint",
+      "href": "https://sci-layer.vercel.app/articles/csbad-04c-dynamic-escape-horizons-information-recovery"
+    }
+  ]
+}
