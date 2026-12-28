@@ -1,0 +1,96 @@
+{
+  "slug": "single-reality-commit-model-ii",
+  "title": "Single-Reality Commit Model II: Operational Records, Reversibility, and the Limits of Ontological Inference",
+  "abstract": "Ten coordinated SRCM-11–20 research modules investigate operational phase damping, stationary quantum uncertainty, reversibility, entropy, causal instruments, record redundancy, separating histories, observational equivalence, calibrated discrimination and conditional model exclusion. Twenty-eight restricted supporting Lean declarations and 18,026 exact synthetic cases pass; no physical validation or multiverse exclusion theorem is claimed. AI assistance is extensive and documented.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/single-reality-commit-model-ii",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-27",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "record formation",
+    "phase damping",
+    "model discrimination",
+    "Lean formal verification"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-27",
+      "summary": "Initial follow-up preprint with ten modules and restricted formal lemmas."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Synthesis PDF",
+      "href": "https://sci-layer.vercel.app/papers/single-reality-commit-model-ii/single-reality-commit-model-ii.pdf"
+    },
+    {
+      "label": "Parent SRCM paper",
+      "href": "https://doi.org/10.5281/zenodo.25704142"
+    },
+    {
+      "label": "Pinned editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/manuscript.md"
+    },
+    {
+      "label": "Lean source and audit",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/lean/SRCMAdvanced.lean"
+    },
+    {
+      "label": "SRCM-11 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-11/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-12 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-12/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-13 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-13/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-14 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-14/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-15 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-15/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-16 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-16/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-17 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-17/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-18 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-18/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-19 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-19/Research_Paper.pdf"
+    },
+    {
+      "label": "SRCM-20 companion paper",
+      "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/ecc316eb375bfc7c7da90a792e401db5b02a2bd9/theory/SRCM-11-20-2026-12-27/modules/SRCM-20/Research_Paper.pdf"
+    }
+  ]
+}
