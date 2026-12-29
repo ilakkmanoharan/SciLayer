@@ -1,5 +1,7 @@
 # Relative-radius control and an adaptive Wilson staple entropy budget
 
+**Ilakkuvaselvi Manoharan** — Independent Researcher, Naperville, Illinois, USA. [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416).
+
 **Review preprint.** Research direction: Ilakkuvaselvi Manoharan; AI-assisted derivation and writing. Independent review pending. Lean candidates not executed; no mass-gap theorem is claimed.
 
 **YM-THEORY-01 / W6-D1.R3.H6-v0.1.** Conditional analytic successor to W6-D1.R3.H4 and H5; continuum proof remains open.
