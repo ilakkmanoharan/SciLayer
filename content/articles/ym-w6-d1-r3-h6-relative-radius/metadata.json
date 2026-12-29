@@ -1,0 +1,65 @@
+{
+  "slug": "ym-w6-d1-r3-h6-relative-radius",
+  "title": "Relative-radius control and an adaptive Wilson staple entropy budget",
+  "abstract": "An analytic finite-local radial curvature bound from monotone Gamma reweighting gives a conditional adaptive entropy-chain budget. The physical common-history representation and uniform Wilson hypotheses remain open; Lean candidates are unexecuted.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h6-relative-radius",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "entropy",
+    "conditional reductions",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "f6c8d581e3f35a2c07400b09640f77a59f56477f",
+      "createdAt": "2026-12-29",
+      "summary": "H6 review preprint; mathematical derivation and manuscript AI-assisted under author's research direction. Analytic limited-scope result; no Lean verdict; independent review and production deployment not yet established."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/manuscript.md"
+    },
+    {
+      "label": "Canonical PDF",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/manuscript.pdf"
+    },
+    {
+      "label": "Radial companion",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/radial.pdf"
+    },
+    {
+      "label": "Conditional chain companion",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/adaptive-chain.pdf"
+    },
+    {
+      "label": "Hypothesis and proof status",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Canonical review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/66"
+    }
+  ]
+}
