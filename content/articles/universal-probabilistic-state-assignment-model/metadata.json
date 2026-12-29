@@ -38,6 +38,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Complete PDF preprint",
+      "href": "https://sci-layer.vercel.app/papers/universal-probabilistic-state-assignment-model/UPSAM_Research_Paper.pdf"
+    },
+    {
       "label": "Research repository",
       "href": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel"
     },

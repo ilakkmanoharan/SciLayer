@@ -1,12 +1,3 @@
----
-title: "Universal Probabilistic State Assignment Model (UPSAM)"
-subtitle: "An operational framework for quantum possibilities, measurement records, and constrained biological state spaces"
-author: "Ilakkuvaselvi Manoharan"
-date: "28 December 2026"
-geometry: margin=1in
-fontsize: 11pt
----
-
 **Version 0.1 — exploratory theoretical preprint**
 
 ## Abstract
@@ -40,7 +31,9 @@ Decoherence describes the suppression of interference in a subsystem through ent
 
 For each modeled physical subsystem $S$, define
 
-$$\mathcal V_S=(\mathcal H_S,\rho_S,\mathcal C_S,\mathcal I_S,\mathcal R_S).$$
+$$
+\mathcal V_S=(\mathcal H_S,\rho_S,\mathcal C_S,\mathcal I_S,\mathcal R_S).
+$$
 
 Here $\mathcal C_S$ is a set of admissible dynamical constraints, $\mathcal I_S$ is the allowed collection of instruments, and $\mathcal R_S$ is a classical space of recorded outcomes and their context. The term *enum* denotes an outcome alphabet rather than a complete representation of a quantum state.
 
@@ -48,8 +41,10 @@ Here $\mathcal C_S$ is a set of admissible dynamical constraints, $\mathcal I_S$
 
 **H2 (Interaction rule).** An instrument $\{\mathcal J_r\}_{r\in R}$ consists of completely positive trace-nonincreasing maps whose sum is trace-preserving. For $p(r)>0$,
 
-$$p(r)=\operatorname{Tr}\mathcal J_r(\rho),\qquad
-\rho_r=\frac{\mathcal J_r(\rho)}{p(r)}.$$
+$$
+p(r)=\operatorname{Tr}\mathcal J_r(\rho),\qquad
+\rho_r=\frac{\mathcal J_r(\rho)}{p(r)}.
+$$
 
 A unitary between instruments acts as $\mathcal U(\rho)=U\rho U^\dagger$. The baseline supports both destructive and nondestructive instruments; the output Hilbert space may differ from the input.
 
@@ -63,9 +58,11 @@ A unitary between instruments acts as $\mathcal U(\rho)=U\rho U^\dagger$. The ba
 
 If channels $\mathcal E_i$ separate measurements, the probability of a record string is
 
-$$p(r_1,\ldots,r_n)=\operatorname{Tr}\left[
+$$
+p(r_1,\ldots,r_n)=\operatorname{Tr}\left[
 \mathcal J^{(n)}_{r_n}\mathcal E_{n-1}\cdots
-\mathcal J^{(1)}_{r_1}\mathcal E_0(\rho_0)\right].$$
+\mathcal J^{(1)}_{r_1}\mathcal E_0(\rho_0)\right].
+$$
 
 This unnormalized formula avoids dividing by zero-probability branches. Summing over all records gives 1 because each summed instrument and intervening channel is trace-preserving. Conditional evolution depends on the actual instrument, not solely on the presence or absence of a detector. A switched-off instrument can be modeled as an identity channel only if all other interactions are negligible. In relativistic applications spacelike events do not require a single preferred global time.
 
@@ -81,8 +78,10 @@ This unnormalized formula avoids dividing by zero-probability branches. Summing 
 
 *Proof.* The two states
 
-$$|+\rangle=(|0\rangle+|1\rangle)/\sqrt2,\quad
-|-\rangle=(|0\rangle-|1\rangle)/\sqrt2$$
+$$
+|+\rangle=(|0\rangle+|1\rangle)/\sqrt2,\quad
+|-\rangle=(|0\rangle-|1\rangle)/\sqrt2
+$$
 
 both give probabilities $(1/2,1/2)$ in the computational basis. Let $H$ be the Hadamard unitary. Since $H|+\rangle=|0\rangle$ and $H|-\rangle=|1\rangle$, their subsequent computational-basis outcomes differ with certainty. A function of their identical initial distributions alone must return the same prediction for both, a contradiction. $\square$
 
@@ -108,13 +107,17 @@ Simultaneous synchronized detectors do not bypass quantum incompatibility. Compa
 
 **Proposition 4 (Local instrument no-signalling).** Given a bipartite density operator $\rho_{AB}$ and a trace-preserving channel $\mathcal E_A$, the unconditioned state of B is unchanged:
 
-$$\operatorname{Tr}_A[(\mathcal E_A\otimes\mathrm{id}_B)(\rho_{AB})]
-=\operatorname{Tr}_A\rho_{AB}.$$
+$$
+\operatorname{Tr}_A[(\mathcal E_A\otimes\mathrm{id}_B)(\rho_{AB})]
+=\operatorname{Tr}_A\rho_{AB}.
+$$
 
 *Proof.* Write $\mathcal E_A(X)=\sum_k K_kXK_k^\dagger$ with $\sum_k K_k^\dagger K_k=I$. For every observable $M_B$, cyclicity of trace yields
 
-$$\sum_k\operatorname{Tr}[(K_k^\dagger K_k\otimes M_B)\rho_{AB}]
-=\operatorname{Tr}[(I\otimes M_B)\rho_{AB}].$$
+$$
+\sum_k\operatorname{Tr}[(K_k^\dagger K_k\otimes M_B)\rho_{AB}]
+=\operatorname{Tr}[(I\otimes M_B)\rho_{AB}].
+$$
 
 Equality of all expectation values establishes the marginal equality. Conditioning on a disclosed remote outcome may change B's *conditional* state; communication of that record is distinct from signalling through the local choice. $\square$
 
@@ -124,7 +127,9 @@ This reduction must constrain all extensions of UPSAM.
 
 In a classical local deterministic hidden-variable model with measurement independence, write $a_x,b_y\in\{-1,1\}$ for settings $x,y\in\{0,1\}$. The CHSH expression is
 
-$$S=a_0(b_0+b_1)+a_1(b_0-b_1).$$
+$$
+S=a_0(b_0+b_1)+a_1(b_0-b_1).
+$$
 
 For each realization, exactly one parenthesis vanishes and the other equals $\pm2$. Hence $|S|=2$, and averaging gives $|\mathbb E S|\leq2$. Quantum correlations can attain $2\sqrt2$ for suitable entangled states and measurement settings. A classical independent enum at each site with local predetermined outcomes is thus not an adequate universal representation under those assumptions. This is the standard Bell-type obstruction; relaxing locality or measurement independence changes the assumptions, and must be stated explicitly.
 
@@ -134,7 +139,9 @@ A classical coarse model has a state space $X$ and observation maps $f_i:X\to R_
 
 **Proposition 5 (Compatibility criterion).** A family of classical records $(r_i)$ is compatible with a shared state if and only if
 
-$$\bigcap_i f_i^{-1}(\{r_i\})\neq\varnothing.$$
+$$
+\bigcap_i f_i^{-1}(\{r_i\})\neq\varnothing.
+$$
 
 It uniquely identifies the state if this intersection is a singleton.
 
@@ -148,7 +155,9 @@ This classical result does not imply that two arbitrary quantum measurements exp
 
 **C1 (Contextual record reconstruction).** For a specified accessible system class, constrained record families and an explicitly defined noise model may permit state reconstruction with a controlled error. A useful mathematical target is a stability bound
 
-$$\|\rho-\sigma\|_1\leq C\|T(\rho)-T(\sigma)\|_2$$
+$$
+\|\rho-\sigma\|_1\leq C\|T(\rho)-T(\sigma)\|_2
+$$
 
 for an informationally complete linear measurement map $T$. In the finite-dimensional case, injectivity on the trace-zero Hermitian space implies a positive minimum singular value in Hilbert-Schmidt norm; norm equivalence supplies a finite $C$. The open research question is a *uniform* or computationally efficient bound for physically restricted measurements as dimension grows. Neither an absolute simultaneity condition nor creation of a new car follows from heterogeneous records.
 
@@ -158,7 +167,9 @@ for an informationally complete linear measurement map $T$. In the finite-dimens
 
 Let $G$ be genetic information, $E_t$ the environment, $Z_t$ epigenetic and regulatory state, and $B_t$ a coarse biological state. A model may take
 
-$$B_{t+1}\sim K_{G,E_t,Z_t}(\cdot\mid B_t).$$
+$$
+B_{t+1}\sim K_{G,E_t,Z_t}(\cdot\mid B_t).
+$$
 
 The genome influences the kernel and admissible states; it does not encode a unique realized developmental trajectory. In particular, two individuals with equal genomes can have different environment, regulatory state, developmental fluctuations and history.
 
@@ -170,7 +181,9 @@ The genome influences the kernel and admissible states; it does not encode a uni
 
 A computable reduction uses the law of total probability:
 
-$$p(b'\mid g)=\sum_e p(b'\mid g,e)p(e\mid g)$$
+$$
+p(b'\mid g)=\sum_e p(b'\mid g,e)p(e\mid g)
+$$
 
 for a discrete environment variable. Rows of a conditional kernel must normalize, and the mixture normalizes. The biological model cannot be inferred from the algebra alone.
 
@@ -192,20 +205,26 @@ Let $I$ be a putative identity variable, $P$ a prior physical record and $R=h(P)
 
 Prepare a heralded single photon in two modes with initial state $(|0\rangle+|1\rangle)/\sqrt2$. Apply a phase shift $\phi$ to path 1. A path-record ancilla interacts through an isometry
 
-$$|0\rangle|a\rangle\mapsto|0\rangle|a_0\rangle,\quad
-|1\rangle|a\rangle\mapsto|1\rangle|a_1\rangle.$$
+$$
+|0\rangle|a\rangle\mapsto|0\rangle|a_0\rangle,\quad
+|1\rangle|a\rangle\mapsto|1\rangle|a_1\rangle.
+$$
 
 Set $\gamma=\langle a_1|a_0\rangle$. The reduced path density operator is
 
-$$\rho_P=\frac12\begin{pmatrix}
+$$
+\rho_P=\frac12\begin{pmatrix}
 1 & e^{-i\phi}\gamma\\
 e^{i\phi}\bar\gamma & 1
-\end{pmatrix}.$$
+\end{pmatrix}.
+$$
 
 Recombine using the Hadamard and count output zero:
 
-$$p_0=\tfrac12[1+\operatorname{Re}(e^{-i\phi}\gamma)],\qquad
-p_1=1-p_0.$$
+$$
+p_0=\tfrac12[1+\operatorname{Re}(e^{-i\phi}\gamma)],\qquad
+p_1=1-p_0.
+$$
 
 This follows by expanding $\langle+|\rho_P|+\rangle$. For phase scans with equal path weights, fringe visibility is $|\gamma|$. Full distinguishability ($\gamma=0$) gives flat $p_0=1/2$; no path record ($|\gamma|=1$) permits unit visibility in the ideal model. Reading the pointer at a later event does not itself restore unconditional coherence. Reversing a coherent detector interaction or postselecting a suitable ancilla basis can recover interference under appropriate conditions; standard quantum theory already predicts such effects.
 
@@ -213,7 +232,9 @@ This follows by expanding $\langle+|\rho_P|+\rangle$. For phase scans with equal
 
 A minimal operational extension introduces a test parameter $\epsilon$ in the case of experimentally calibrated orthogonal path records, predicting
 
-$$p_0^{\mathrm{ext}}(\phi)=\tfrac12(1+\epsilon\cos\phi),\quad |\epsilon|\leq1.$$
+$$
+p_0^{\mathrm{ext}}(\phi)=\tfrac12(1+\epsilon\cos\phi),\quad |\epsilon|\leq1.
+$$
 
 The null model has $\epsilon=0$ only in the ideal orthogonal-marker limit; actual residual overlap, phase error, visibility calibration and loss must enter the null. This formula defines a restricted probability model, not a complete new quantum channel or proof of non-collapse. If $\epsilon\ne0$ after all standard corrections, it could motivate investigation of apparatus effects or a new operational model. The extension must separately be shown to obey positivity, complete positivity when relevant, complementarity, conservation laws, and no-signalling. A null result bounds this parameter and cannot exclude every no-collapse interpretation.
 

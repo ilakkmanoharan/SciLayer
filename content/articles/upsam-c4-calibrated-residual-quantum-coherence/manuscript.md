@@ -1,10 +1,3 @@
----
-title: "UPSAM-C4: Calibrated Residual Quantum Coherence"
-subtitle: "A two-path operational null, complementarity witness, and preregistered discrimination protocol"
-author: "Ilakkuvaselvi Manoharan"
-date: "28 December 2026"
----
-
 **Research ID:** UPSAM-C4 · **Version:** 0.1 (exploratory preprint)  
 **Affiliation:** Independent Researcher, Naperville, Illinois, USA  
 **ORCID:** https://orcid.org/0009-0008-8073-5416  
@@ -29,7 +22,9 @@ This paper tests a precisely defined departure from a calibrated reference model
 
 Let the signal path be a qubit, marker Hilbert space $M$, and two normalized marker states $|m_0\rangle, |m_1\rangle$. The ideal balanced state after marking and phase setting $\phi$ is
 
-$$|\Psi_\phi\rangle=\frac{|0\rangle|m_0\rangle+e^{i\phi}|1\rangle|m_1\rangle}{\sqrt2}.$$
+$$
+|\Psi_\phi\rangle=\frac{|0\rangle|m_0\rangle+e^{i\phi}|1\rangle|m_1\rangle}{\sqrt2}.
+$$
 
 Define $\gamma=\langle m_1|m_0\rangle$, $x=\operatorname{Re}\gamma$, $y=\operatorname{Im}\gamma$. Measurement in the Hadamard output basis gives probabilities $p_\pm$ and signed ideal contrast $z=p_+-p_-$. The marker is ignored in this primary statistic, not selected by its outcome.
 
@@ -47,29 +42,39 @@ Define $\gamma=\langle m_1|m_0\rangle$, $x=\operatorname{Re}\gamma$, $y=\operato
 
 Trace out the marker:
 
-$$\rho_P=\frac12\begin{pmatrix}1&e^{-i\phi}\gamma\\ e^{i\phi}\bar\gamma&1\end{pmatrix}.$$
+$$
+\rho_P=\frac12\begin{pmatrix}1&e^{-i\phi}\gamma\\ e^{i\phi}\bar\gamma&1\end{pmatrix}.
+$$
 
 Projection onto $|+\rangle$ gives
 
-$$p_+(\phi)=\frac{1+x\cos\phi+y\sin\phi}{2},\qquad
-z(\phi)=x\cos\phi+y\sin\phi.$$
+$$
+p_+(\phi)=\frac{1+x\cos\phi+y\sin\phi}{2},\qquad
+z(\phi)=x\cos\phi+y\sin\phi.
+$$
 
 Thus $V=\sqrt{x^2+y^2}=|\gamma|$. Orthogonal marker states give $\gamma=0$ and no unconditioned ideal fringe. Equal marker states up to phase give full ideal visibility. For pure normalized markers the trace-distance distinguishability is
 
-$$D=\tfrac12\| |m_0\rangle\langle m_0|-|m_1\rangle\langle m_1|\|_1
-=\sqrt{1-|\gamma|^2}.$$
+$$
+D=\tfrac12\| |m_0\rangle\langle m_0|-|m_1\rangle\langle m_1|\|_1
+=\sqrt{1-|\gamma|^2}.
+$$
 
 *Derivation.* In their two-dimensional span, write $m_1=\bar\gamma m_0+\sqrt{1-|\gamma|^2}u$ with $u$ orthogonal to $m_0$. The difference of the two rank-one projectors has trace zero and determinant $-(1-|\gamma|^2)$. Its two possible nonzero eigenvalues are $\pm\sqrt{1-|\gamma|^2}$. This yields $D^2+V^2=1$, including the coincident-state limit.
 
 **R1.H1** The two-real-coordinate Gram identity
 
-$$(ac+bd)^2+(ad-bc)^2=(a^2+b^2)(c^2+d^2)$$
+$$
+(ac+bd)^2+(ad-bc)^2=(a^2+b^2)(c^2+d^2)
+$$
 
 follows by expansion; Lean checks the integer polynomial analogue. **R1.H2:** zero overlap gives zero fringe in every quadrature. **R1.H3:** equal norm square $n$ yields the scaled budget $n^2$; Lean checks the exact integer specialization. The pure complex Hilbert-space trace-norm argument above is analytic, not kernel-formalized here.
 
 Operationally a measured marker classifier's distinguishability lower bound $D_{L}$ can be conservative. With equal path priors and two-outcome classifier $E$, define $D_{\mathrm{obs}}=|\Pr(E=1|0)-\Pr(E=1|1)|$. By the variational characterization of trace distance, $D_{\mathrm{obs}}\leq D$. If $D_{L}\leq D_{\mathrm{obs}}$ with calibrated coverage, under the pure-marker null
 
-$$V\leq\sqrt{1-D_L^2}.$$
+$$
+V\leq\sqrt{1-D_L^2}.
+$$
 
 For broader mixed-state instruments use the appropriate certified complementarity bound [1] and a forward model, rather than treating detector counts as optimal state discrimination. A detector that is switched off need not erase a physically retained marker.
 
@@ -77,8 +82,10 @@ For broader mixed-state instruments use the appropriate certified complementarit
 
 At cardinal phases the ideal contrasts are $(x,y,-x,-y)$. Under a constant offset $b$,
 
-$$q_x=\tfrac12[z(0)-z(\pi)],\quad
-q_y=\tfrac12[z(\pi/2)-z(3\pi/2)].$$
+$$
+q_x=\tfrac12[z(0)-z(\pi)],\quad
+q_y=\tfrac12[z(\pi/2)-z(3\pi/2)].
+$$
 
 They reconstruct $(x,y)$ and cancel $b$. An offset varying between opposing phases contributes half its difference and does *not* cancel. A phase-dependent response or setting-correlated loss can mimic coherence. This motivates calibration rather than merely assuming all residuals are new physics.
 
@@ -90,7 +97,9 @@ If the incident populations are $p$ and $1-p$ then ideal contrast is $2\sqrt{p(1
 
 For orthogonal markers define $|e_\pm\rangle=(|m_0\rangle\pm |m_1\rangle)/\sqrt2$. Conditioning on these outcomes prepares signal states with opposite fringe terms:
 
-$$p_+(\phi|e_\pm)=\tfrac12(1\pm\cos\phi).$$
+$$
+p_+(\phi|e_\pm)=\tfrac12(1\pm\cos\phi).
+$$
 
 The two marker outcomes each have probability $1/2$. Summing both gives $p_+(\phi)=1/2$. An observed conditional fringe is therefore a positive control, not evidence of excess marginal coherence. Quantum erasure with separated choices is experimentally established [3,4]; the interference is recovered in correlations, not by retrocausally changing exhaustive unconditioned counts.
 
@@ -100,14 +109,18 @@ The two marker outcomes each have probability $1/2$. Summing both gives $p_+(\ph
 
 Let $Z\in\{-1,0,+1\}$ be the all-herald score from a permitted detector outcome: +1 for a single click at plus only, -1 for minus only, 0 for no click or double click. With $n$ independent trials assigned to each phase, define
 
-$$\widehat x=(\bar Z_0-\bar Z_\pi)/2,\quad
-\widehat y=(\bar Z_{\pi/2}-\bar Z_{3\pi/2})/2.$$
+$$
+\widehat x=(\bar Z_0-\bar Z_\pi)/2,\quad
+\widehat y=(\bar Z_{\pi/2}-\bar Z_{3\pi/2})/2.
+$$
 
 The mean of $2n$ bounded signed phase-adjusted observations represents each contrast. Hoeffding's inequality gives $\Pr(|\widehat x-x_*|>t)\leq2e^{-nt^2}$ and the same for $y$. A union bound controls both by $4e^{-nt^2}$. The starred quantities are actual mean raw contrasts, not necessarily the ideal marker overlap.
 
 Let $B_{\mathrm{cal}}$ be a validated upper bound on the norm of standard predicted raw contrast across the entire null confidence set (including systematics). With failure probability at most $\alpha_{\mathrm{cal}}$, the true contrast satisfies $\|q_*\|_2\leq B_{\mathrm{cal}}$ under H0. If the simultaneous measurement event holds, then by the triangle inequality
 
-$$\|\widehat q\|_2\leq B_{\mathrm{cal}}+\sqrt2\,t.$$
+$$
+\|\widehat q\|_2\leq B_{\mathrm{cal}}+\sqrt2\,t.
+$$
 
 Reject the specified null only when the observed norm exceeds this bound, using $t=\sqrt{\log(4/\alpha_{\mathrm{meas}})/n}$ and $\alpha_{\mathrm{cal}}+\alpha_{\mathrm{meas}}\leq0.05$. A calibration-only estimate of pure-state visibility is not automatically a bound on raw contrast with setting-correlated artifacts. Obtain $B_{\mathrm{cal}}$ by independently characterizing the entire score response model and taking a conservative supremum, adding systematic bounds once. If a bounded null cannot be defended, no test is reported.
 
