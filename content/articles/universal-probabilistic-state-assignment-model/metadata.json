@@ -1,0 +1,49 @@
+{
+  "slug": "universal-probabilistic-state-assignment-model",
+  "title": "Universal Probabilistic State Assignment Model (UPSAM): An operational framework for quantum possibilities, measurement records, and constrained biological state spaces",
+  "abstract": "The Universal Probabilistic State Assignment Model (UPSAM) starts from a computational analogy: physical systems resemble variables whose admissible values and transition probabilities are constrained by other systems, dynamics, and measurement contexts. We refine the analogy into a typed, operational framework that distinguishes complex quantum amplitudes from classical probabilities, quantum evolution from recorded measurement outcomes, and physical identity from an observer's partial records. The framework uses density operators, quantum instruments, classical records, and conditional stochastic kernels. We derive a phase-sensitivity counterexample to a probability-only enum, an explicit two-path measurement-and-recoherence calculation, a no-signalling reduction for local instruments, an observer-record compatibility criterion, and a non-identifiability result for biological identity inferred from coarse observations. A parameterized excess-coherence hypothesis produces a falsifiable interferometric prediction distinct from the null model. We provide exact finite calculations and companion Lean-verified finite algebraic and logical reductions. The operational baseline is standard quantum theory, not a replacement for it. Whether a universal computational ontology, a privileged assignment event, or persistent personal identity exists is not established by these results.",
+  "articleType": "Concept Paper",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/universal-probabilistic-state-assignment-model",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "quantum measurement",
+    "quantum coherence",
+    "probabilistic systems",
+    "formal verification"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfUrl": "/papers/universal-probabilistic-state-assignment-model/UPSAM_Research_Paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Exploratory framework; 13 kernel-checked finite declarations and 1,594 exact checks. Computational ontology and personal identity questions remain open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Research repository",
+      "href": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel"
+    },
+    {
+      "label": "Historical Lean audit",
+      "href": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52435825107"
+    }
+  ]
+}

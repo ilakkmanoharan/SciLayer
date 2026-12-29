@@ -1,0 +1,53 @@
+{
+  "slug": "upsam-c4-calibrated-residual-quantum-coherence",
+  "title": "UPSAM-C4: Calibrated Residual Quantum Coherence",
+  "abstract": "The Universal Probabilistic State Assignment Model (UPSAM) asks whether an observable interaction can provide a definite record while underlying quantum possibilities continue to evolve. Standard quantum theory already predicts measurement-conditioned states, renewed superposition after unitary evolution, decoherence, and conditional quantum erasure. C4 isolates a narrower, experimentally discriminable question: after independent calibration of the complete which-path instrument, can an **unconditioned** two-path interference contrast exceed its standard quantum bound? We derive the standard marker-overlap formula, prove a pure-marker distinguishability--visibility identity and a conservative classifier bound, derive quadrature reconstruction and calibration error budgets, and distinguish interference conditioned on erasure from unconditional marginal results. An all-herald scoring design includes no-click and double-click trials, randomized phases, blinded calibration, a conservative finite-sample statistical witness, and replication criteria. Exact rational and integer exercises reproduce 29,442 synthetic cases; the companion Lean 4.19.0 suite kernel-checked 15 narrowly scoped algebraic and logical declarations, with individually audited standard axiom dependencies. A significant residual, if replicated after controls, would challenge the *specified calibrated model*, not by itself establish new quantum dynamics, survival of consciousness, or a preferred ontology. The physical residual hypothesis is open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/upsam-c4-calibrated-residual-quantum-coherence",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-28",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "quantum foundations",
+    "quantum measurement",
+    "quantum coherence",
+    "probabilistic systems",
+    "formal verification"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "pdfUrl": "/papers/upsam-c4-calibrated-residual-quantum-coherence/UPSAM_C4_Research_Paper.pdf",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-28",
+      "summary": "Calibrated operational null, analytical reductions, 15 kernel-checked integer/natural declarations, 29,442 exact synthetic cases and prospective protocol. No lab data; physical hypothesis remains open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical research batch PR",
+      "href": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/pull/1"
+    },
+    {
+      "label": "Verified Lean source at original checked commit",
+      "href": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/blob/355e6acf912758cd2734dd22074c6cd113ef1db1/research/UPSAM-C4/lean/UPSAMC4.lean"
+    },
+    {
+      "label": "Lean CI evidence",
+      "href": "https://github.com/ilakkmanoharan/UniversalProbabilisticStateAssignmentModel/actions/runs/52443038162"
+    }
+  ]
+}
