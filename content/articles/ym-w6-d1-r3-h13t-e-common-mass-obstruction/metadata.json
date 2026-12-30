@@ -1,0 +1,60 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-e-common-mass-obstruction",
+  "title": "A weak-coupling obstruction to common-good-mass screening of finite Wilson center twists",
+  "abstract": "For actual flat-endpoint SU(2) temporal spin bonds, a connected closed-surface witness proves that common-good-mass screening fails on growing cubes at increasing coupling. An alternative exact signed parity formula identifies an open free-energy target. Three scoped finite and scalar declarations passed Lean; full geometric/Haar formalization, uniform physical likelihood and mass gap remain open. AI assistance disclosed; not independently reviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-e-common-mass-obstruction",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "Lean 4",
+    "W6-D1.R3.H13T-E"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "6066e96a19ff6a7a3c578d02c7b2c5a399ddcea0",
+      "createdAt": "2026-12-29",
+      "summary": "Finite analytic research in open review; exact scoped kernel verification only; no continuum theorem; substantial AI assistance disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-e-common-mass-obstruction/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/108"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/6066e96a19ff6a7a3c578d02c7b2c5a399ddcea0/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-E/manuscript.md"
+    },
+    {
+      "label": "Exact scoped Lean audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52685819640/job/163050555279"
+    },
+    {
+      "label": "Manifest and scope",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/6066e96a19ff6a7a3c578d02c7b2c5a399ddcea0/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-E/MANIFEST.json"
+    }
+  ]
+}

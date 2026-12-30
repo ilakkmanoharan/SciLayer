@@ -1,0 +1,60 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-d-winding-bond-screening",
+  "title": "Winding-bond screening of the finite Wilson center-twist endpoint likelihood",
+  "abstract": "A finite positive spin-bond comparison controls Wilson center-twist row ratios in explicit strong-coupling cubic and thin-torus regimes. Two exact scalar support declarations passed Lean; physical weak-coupling cubic and fine-history estimates remain open. AI-assisted preprint, independent review pending.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-d-winding-bond-screening",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "Lean 4",
+    "W6-D1.R3.H13T-D"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "021c5e10edf4b7bf64bd1a6837d0387d6ea0c62b",
+      "createdAt": "2026-12-29",
+      "summary": "Finite analytic research in open review; exact scoped kernel verification only; no continuum theorem; substantial AI assistance disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-d-winding-bond-screening/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/105"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/021c5e10edf4b7bf64bd1a6837d0387d6ea0c62b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-D/manuscript.md"
+    },
+    {
+      "label": "Exact scoped Lean audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52681769819/job/163037311919"
+    },
+    {
+      "label": "Manifest and scope",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/021c5e10edf4b7bf64bd1a6837d0387d6ea0c62b/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-D/MANIFEST.json"
+    }
+  ]
+}
