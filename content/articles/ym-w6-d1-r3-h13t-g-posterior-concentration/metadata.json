@@ -1,0 +1,75 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-g-posterior-concentration",
+  "title": "Winding-sector posterior concentration: projected Wilson defect covariance and a solvable circle theorem",
+  "abstract": "Exact finite sector moment and entropy equivalence, actual SU(2) Wilson half-defect interpolation and a projected plaquette covariance criterion, and a restricted 1+1-dimensional Wilson spatial-circle uniform weak-coupling theorem. Six scoped finite scalar and real-power declarations passed Lean. Interacting 3+1-dimensional rare-fiber estimates, fine conditional budgets and continuum mass gap remain open. AI-assisted, independently unreviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-g-posterior-concentration",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-30",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "posterior concentration",
+    "relative entropy",
+    "W6-D1.R3.H13T-G",
+    "Lean 4",
+    "mathematical physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "8f09d6dcd19099afd3658d1e959e98af66ab19bd",
+      "createdAt": "2026-12-30",
+      "summary": "Finite analytic and restricted 1+1D Wilson result; exact scoped kernel verification; no 3+1D theorem; substantial AI assistance disclosed; not peer reviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-g-posterior-concentration/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/115"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8f09d6dcd19099afd3658d1e959e98af66ab19bd/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/manuscript.md"
+    },
+    {
+      "label": "Exact scoped Lean audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52696665623/job/163086001028"
+    },
+    {
+      "label": "Verification and scope",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/8f09d6dcd19099afd3658d1e959e98af66ab19bd/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "W6-D1.R3.H13T-G.R1 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d76b4989572256e3845626d5e70391a7225419ee/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/posterior-moments.pdf"
+    },
+    {
+      "label": "W6-D1.R3.H13T-G.R2 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d22d9cf502b4654127589ecee875f67254e9f466/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/defect-interpolation.pdf"
+    },
+    {
+      "label": "W6-D1.R3.H13T-G.R3 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/c5fc158134ef97147ae1089873d8240505b3397c/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-G/pdf/circle-wilson.pdf"
+    }
+  ]
+}
