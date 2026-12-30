@@ -1,0 +1,65 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-a-temporal-block-likelihood",
+  "title": "Conditional temporal-block likelihood estimates for finite Wilson transfer chains",
+  "abstract": "Conditional finite Wilson temporal-link integration, disjoint-block averaging and a finite row-likelihood bound yield a coarse endpoint reduction. Two exact scalar Lean helpers passed; the full transfer and running-coupling hypotheses remain open. AI-assisted finite analytic preprint, independent scientific review not recorded.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-a-temporal-block-likelihood",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "W6-D1.R3.H13T-A"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "1c1326ac7609de862a168b519f5aa7e5a01b4aab",
+      "createdAt": "2026-12-29",
+      "summary": "Original research paper preserved, paired with exact scoped Lean verification addendum. Analytic finite result, not independent peer review or physical theorem; AI assistance disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper (PDF; read verification addendum)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Research_Paper.pdf"
+    },
+    {
+      "label": "Scoped verification addendum v0.2 (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-a-temporal-block-likelihood/Verification_Addendum_v0.2.pdf"
+    },
+    {
+      "label": "Parent research batch (open review)",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/95"
+    },
+    {
+      "label": "Canonical original manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/1c1326ac7609de862a168b519f5aa7e5a01b4aab/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-A/manuscript.md"
+    },
+    {
+      "label": "Exact-source Lean checker",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52679620267/job/163030280526"
+    },
+    {
+      "label": "Versioned evidence and catalog PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/102"
+    }
+  ]
+}

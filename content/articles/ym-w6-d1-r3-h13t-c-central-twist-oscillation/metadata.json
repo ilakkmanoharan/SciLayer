@@ -1,0 +1,65 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-c-central-twist-oscillation",
+  "title": "Central-endpoint twist energy and a row-oscillation obstruction for finite Wilson transfer",
+  "abstract": "For central spatial endpoints the actual finite temporal Haar integral reduces to a signed S³ spin model. The exact action defect and fixed-volume low-temperature bracket obstruct globally bounded row log-oscillation. One exact scalar Lean helper passed; joint-volume bounds, full formalization and the continuum mass gap remain open. AI-assisted preprint, not independently reviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-c-central-twist-oscillation",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "W6-D1.R3.H13T-C"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "23bd11d3273d3aa164cc2d58efa62e78361142b2",
+      "createdAt": "2026-12-29",
+      "summary": "Original research paper preserved, paired with exact scoped Lean verification addendum. Analytic finite result, not independent peer review or physical theorem; AI assistance disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper (PDF; read verification addendum)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Research_Paper.pdf"
+    },
+    {
+      "label": "Scoped verification addendum v0.2 (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-c-central-twist-oscillation/Verification_Addendum_v0.2.pdf"
+    },
+    {
+      "label": "Parent research batch (open review)",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/101"
+    },
+    {
+      "label": "Canonical original manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/23bd11d3273d3aa164cc2d58efa62e78361142b2/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-C/manuscript.md"
+    },
+    {
+      "label": "Exact-source Lean checker",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52679620267/job/163030280526"
+    },
+    {
+      "label": "Versioned evidence and catalog PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/102"
+    }
+  ]
+}
