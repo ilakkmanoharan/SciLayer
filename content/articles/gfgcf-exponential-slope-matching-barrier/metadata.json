@@ -40,6 +40,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-exponential-slope-matching-barrier/paper.pdf"
+    },
+    {
       "label": "Pinned reproducibility packet",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6731777b4f84b1390134f6f7d2502773f56d8b3c/research/gfgcf/2026-12-25/r7-s7lm-matching-barrier"
     },

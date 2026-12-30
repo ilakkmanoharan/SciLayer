@@ -39,6 +39,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-joint-horizon-pressure-height/paper.pdf"
+    },
+    {
       "label": "Source PR #46",
       "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/46"
     },

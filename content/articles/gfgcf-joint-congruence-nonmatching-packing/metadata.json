@@ -40,6 +40,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-joint-congruence-nonmatching-packing/paper.pdf"
+    },
+    {
       "label": "Pinned reproducibility packet",
       "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/e9f6992052fc3cefb5f1babf14bf15f33940805d/research/gfgcf-s7lma-20261225"
     },

@@ -39,6 +39,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-prime-adic-height-records/paper.pdf"
+    },
+    {
       "label": "Source draft PR #47",
       "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/47"
     },
