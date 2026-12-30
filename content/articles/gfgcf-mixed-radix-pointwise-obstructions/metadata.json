@@ -39,6 +39,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-mixed-radix-pointwise-obstructions/paper.pdf"
+    },
+    {
       "label": "Pinned reproducibility packet",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/45e45d59d4a7cbf4c53bc3d6ed4d98b00bbd84cb/research/gfgcf/2026-12-25/r7-s7l-mixed-radix"
     },

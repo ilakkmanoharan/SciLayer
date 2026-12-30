@@ -41,6 +41,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-synchronized-image-capacity/paper.pdf"
+    },
+    {
       "label": "Pinned reproducibility packet",
       "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/650a51b1df001ddd46b3f4282eb3e96f115ceb71/research/gfgcf-s7lmah-20261225"
     },

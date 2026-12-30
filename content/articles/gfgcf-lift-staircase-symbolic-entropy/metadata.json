@@ -39,6 +39,10 @@
   ],
   "repositoryLinks": [
     {
+      "label": "Paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/gfgcf-lift-staircase-symbolic-entropy/paper.pdf"
+    },
+    {
       "label": "Pinned reproducibility archive",
       "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/0cacb5e9dbaba8bb0f0855c581837f80c4119e13/research/gfgcf/2026-12-25/r7-s7-lift-staircase"
     },
