@@ -1,0 +1,74 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-h-a-separated-response",
+  "title": "Separated winding-defect response in interacting four-dimensional Wilson bridges",
+  "abstract": "Exact mixed connected plaquette covariance and winding posterior log-odds identities in finite SU(2) stationary Wilson bridges with interacting spatial plaquettes. Explicit four-dimensional Dobrushin covariance and boundary damping at 18 beta<1; physical weak-coupling uniformity and continuum mass gap remain open. Four scoped algebraic Lean declarations passed. AI-assisted, independently unreviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-h-a-separated-response",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-30",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "mixed covariance",
+    "Dobrushin comparison",
+    "winding sectors",
+    "W6-D1.R3.H13T-H-A",
+    "Lean 4",
+    "mathematical physics",
+    "statistical mechanics",
+    "quantum field theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "d3708b259c1199e38526c66d2ccd6fa25f0b219d",
+      "createdAt": "2026-12-30",
+      "summary": "Finite interacting mixed-response reduction, strong-coupling bound and conditional W6-E1 integration; exact scoped Lean audit, no physical weak-coupling or continuum proof; AI assistance disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-h-a-separated-response/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/121"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d3708b259c1199e38526c66d2ccd6fa25f0b219d/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-H-A/manuscript.md"
+    },
+    {
+      "label": "Exact scoped Lean audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52701337249/job/163101224553"
+    },
+    {
+      "label": "Verification and scope",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/d3708b259c1199e38526c66d2ccd6fa25f0b219d/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-H-A/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "R1 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/feb29a8c39fb9bd28c6d3d7566b9c1388b2fd961/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-H-A/pdf/mixed-defect-response.pdf"
+    },
+    {
+      "label": "R2 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/20ddf3c20e2fb702d64df08f6d895c562ea2706e/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-H-A/pdf/strong-coupling-comparison.pdf"
+    }
+  ]
+}
