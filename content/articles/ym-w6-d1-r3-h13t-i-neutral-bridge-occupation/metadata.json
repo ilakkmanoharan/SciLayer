@@ -1,7 +1,7 @@
 {
   "slug": "ym-w6-d1-r3-h13t-i-neutral-bridge-occupation",
   "title": "Wilson neutral-bridge occupation from center-fixed flat connections",
-  "abstract": "Finite interacting Wilson transfer bridge: a center-fixed flat SU(2) configuration, product Haar midpoint neighborhood and conditional even-skeleton occupation bound. Two scalar helper declarations passed Lean 4.19.0; physical weak-coupling uniformity and continuum mass gap remain open. AI-assisted, independently unreviewed.",
+  "abstract": "Finite interacting Wilson transfer bridge: a center-fixed flat SU(2) configuration, product Haar midpoint neighborhood and conditional even-skeleton occupation bound. Two scalar helper declarations passed Lean 4.19.0; physical weak-coupling uniformity and continuum mass gap remain open. AI-assisted, independently unreviewed. A mathematical physics study of lattice quantum field theory and statistical mechanics.",
   "articleType": "Research Article",
   "version": 1,
   "status": "published_preprint",
@@ -12,14 +12,16 @@
   "views": 0,
   "downloads": 0,
   "keywords": [
+    "mathematical physics",
+    "quantum field theory",
+    "statistical mechanics",
     "Yang-Mills",
     "Wilson lattice",
     "SU(2)",
     "neutral bridge",
     "midpoint occupation",
     "W6-D1.R3.H13T-I",
-    "Lean 4",
-    "mathematical physics"
+    "Lean 4"
   ],
   "authors": [
     {
