@@ -1,14 +1,3 @@
----
-title: "A sharper conditional charged-sector contraction for W6-E1"
-author: "Ilakkuvaselvi Manoharan (research direction); ChatGPT-assisted derivation"
-date: "29 December 2026 | W6-E1.R2.H4 integration | v0.2"
-geometry: margin=0.85in
-fontsize: 11pt
-colorlinks: true
-header-includes:
-  - \usepackage{xurl}
-  - \setlength{\emergencystretch}{3em}
----
 
 **SciLayer preprint notice.** The archived version 0.1 full paper PDF is paired with the linked version 0.2 verification addendum; the updated editable manuscript below supersedes the old unexecuted verification language only. No peer review or full continuum result is claimed. [Verification addendum](https://sci-layer.vercel.app/papers/ym-w6-e1-r2-h4-charged-contraction/Verification_Addendum_v0.2.pdf).
 
@@ -26,7 +15,11 @@ The predecessor's disintegration, character cancellation and Markov positivity y
 
 The companion establishes, for $0<\alpha<1$,
 
-$$1-\|Tf\|^2\ge\frac{\alpha\kappa}{1+\kappa+2\sqrt{\kappa(1-\alpha)}}.$$
+
+$$
+1-\|Tf\|^2\ge\frac{\alpha\kappa}{1+\kappa+2\sqrt{\kappa(1-\alpha)}}.
+$$
+
 
 For $\alpha=1$, the two budgets give loss $1$. The proof splits $E h$ into $E(ch)$ and $E((1-c)h)$ and bounds each by Cauchy--Schwarz. The complementary square identity yields $v\ge(\sqrt{\alpha(1-e)}-\sqrt{(1-\alpha)e})^2$. The bounds $e\le\eta$, $\kappa v\le\eta$ imply the claimed inequality. The companion contains the complete algebra, boundary case and a two-atom extremizer proving the constant is optimal **for these two abstract budgets alone**.
 
@@ -36,8 +29,11 @@ The previous W6-E1 lower bound is $\alpha\kappa/[(1+\sqrt\kappa)^2+\alpha]$. Its
 
 If the W6-E1 hypotheses hold for the actual transfer at fixed physical $t$, uniformly in cutoff and relevant volume, with common-mass lower bound $\alpha_0>0$ and neutral loss $\kappa_0>0$, then every nontrivial character has squared-norm loss at least
 
-$$\delta_0=\alpha_0\kappa_0/
- (1+\kappa_0+2\sqrt{\kappa_0(1-\alpha_0)})$$
+
+$$
+\delta_0=\alpha_0\kappa_0/ (1+\kappa_0+2\sqrt{\kappa_0(1-\alpha_0)})
+$$
+
 
 for $\alpha_0<1$. This follows by applying the same proof with the true $\alpha,\kappa$ and monotonicity: the denominator decreases as $\alpha$ increases, while after dividing by $\kappa$ the denominator decreases as $\kappa$ increases. For $\alpha_0=1$, use the direct case, with the centered neutral loss controlling the full space. Orthogonal sector decomposition gives a full centered-space cutoff loss at least $\min(\kappa_0,\delta_0)$. Under the existing positive-transfer spectral assumptions, a cutoff physical-energy lower bound is $-\log(1-\delta)/(2ab)$ when $\delta<1$; the zero-transfer case is interpreted separately. The actual continuum construction, physical-sector completeness and uniform Wilson hypotheses do **not** follow from this result.
 
@@ -51,7 +47,6 @@ for $\alpha_0<1$. This follows by applying the same proof with the true $\alpha,
 ## Reference
 
 I. Manoharan, [Weighted innovation Gram contraction and average-overlap charged coercivity, Theorem 2](https://github.com/ilakkmanoharan/YangMillsResearch/blob/97758619b3a887a3f2b5d1441556b752ad440a93/research/ym-wilson-w6-20261228/W6-E1/manuscript.md), 28 December 2026, v0.1; [parent review](https://github.com/ilakkmanoharan/YangMillsResearch/pull/10). This is direct reuse of its conditional structure and standard Cauchy--Schwarz, not a claim of new general inequality theory. Research direction by Ilakkuvaselvi Manoharan; substantive derivation, code and manuscript assisted by ChatGPT. Human author and independent mathematical review of this version not yet recorded.
-
 
 
 ## Exact-source formal verification update (29 December 2026)

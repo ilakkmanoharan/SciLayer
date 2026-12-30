@@ -1,10 +1,3 @@
----
-title: "One-field local density after positive-energy reconstruction"
-author: "Ilakkuvaselvi Manoharan (research direction; AI-assisted exposition and derivation)"
-date: "December 29, 2026"
-geometry: margin=0.85in
-fontsize: 10pt
----
 
 **SciLayer preprint notice.** The archived version 0.1 full paper PDF is paired with the linked version 0.2 verification addendum; the updated editable manuscript below supersedes the old unexecuted verification language only. No peer review or full continuum result is claimed. [Verification addendum](https://sci-layer.vercel.app/papers/ym-w6-55-r3-h2-local-density/Verification_Addendum_v0.2.pdf).
 
@@ -17,7 +10,13 @@ The physical Wilson reconstruction is still open. Once a Wightman system with po
 ## 1. Statement and provenance
 
 Let $H$ be a complex Hilbert space, $U(x)$ a strongly continuous unitary representation of translations in $\mathbb R^{1+3}$, and $E$ its joint spectral projection measure supported on the closed forward cone $K=\{(p_0,\mathbf p):\|\mathbf p\|\le p_0\}$. Use the Euclidean pairing in the Fourier convention of the public statement. Let $V_l(f)=\phi_l(f)\Omega$ be a continuous complex-linear map from Schwartz tests into $H$ for each field label $l$. Assume that all labels form a space on which translations act by invertible maps $R_x$, and
-$$U(x)V_l(f)=V_{R_x l}(f(\cdot-x)).$$
+
+
+$$
+U(x)V_l(f)=V_{R_x l}(f(\cdot-x)).
+$$
+
+
 For any nonempty Euclidean open ball $B$, let $M_B$ be the closed complex span of $V_l(h)$ with $\operatorname{tsupport}(h)\subset B$. Then **every** $V_l(f)$ belongs to $M_B$.
 
 This matches the mathematical content of H2 proposed in public PR #402841, at commit 0ff8b74305fb7512a12721d03b8694d50d9cf5cb, for the unit ball and W.Axioms in the parent one-field branch. As of the audit on December 29 it is not merged; the check was skipped, and its H2 is not an independently registered available target. Authorship of that reduction belongs to Alex-Bouchet; it explicitly credits Ilakkuvaselvi Manoharan's earlier #333550. This manuscript is a separate analytic derivation of the proposed H2, not a claim of authorship of the reduction or an official submission.
@@ -58,7 +57,6 @@ The accompanying Lean candidates isolate only a scalar cone-translation bound an
 - [W6-55 predecessor #9](https://github.com/ilakkmanoharan/YangMillsResearch/pull/9), head 2c3dcd8acf0d9f38f5d244a62fb61b0176289cac. Its rotation/reconstruction obligations remain open.
 
 Research direction: Ilakkuvaselvi Manoharan. Substantive ChatGPT-assisted analytic derivation, source and writing; no independent peer-review or author attestation claimed. Manuscript CC BY 4.0 where compatible; code follows repository license.
-
 
 
 ## Exact-source formal verification update (29 December 2026)

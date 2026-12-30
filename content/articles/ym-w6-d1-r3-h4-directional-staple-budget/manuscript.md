@@ -1,14 +1,3 @@
----
-title: "A directional staple budget for finite SU(2) Wilson heat-bath histories"
-author: "Ilakkuvaselvi Manoharan (research direction); AI-assisted derivation and writing"
-date: "29 December 2026"
-geometry: margin=0.9in
-fontsize: 11pt
-colorlinks: true
-header-includes:
-  - \usepackage{xurl}
-  - \setlength{\emergencystretch}{3em}
----
 
 **SciLayer preprint notice.** The archived version 0.1 full paper PDF is paired with the linked version 0.2 verification addendum; the updated editable manuscript below supersedes the old unexecuted verification language only. No peer review or full continuum result is claimed. [Verification addendum](https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h4-directional-staple-budget/Verification_Addendum_v0.2.pdf).
 **YM-THEORY-01 / W6-D1.R3.H4-v0.2.** Parent integration manuscript. Conditional analytic extension with scoped, kernel-verified scalar Lean support. No continuum existence or mass-gap result.
@@ -19,24 +8,58 @@ We isolate the angular contribution to relative entropy between two actual finit
 ## 1. Local reduction (R3.H4.R1)
 
 On a finite nondegenerate hypercubic lattice, fix all links other than the selected link $U$. Identify $SU(2)$ with the unit quaternions $S^3$ and normalized Haar measure $\sigma$. Each adjacent oriented staple contributes a unit quaternion $v_i$ (conjugate as needed so the trace term is the dot product). The conditional law under the Wilson weight with coupling $\beta\ge0$ is
-$$p_a(dx)=\exp(a\cdot x-\psi(\|a\|))\,\sigma(dx),\quad a=\beta\sum_{i=1}^{2(d-1)}v_i,$$
+
+
+$$
+p_a(dx)=\exp(a\cdot x-\psi(\|a\|))\,\sigma(dx),\quad a=\beta\sum_{i=1}^{2(d-1)}v_i,
+$$
+
+
 with $\psi(r)=\log Z(r)$ and
-$$Z(r)=\frac2\pi\int_{-1}^{1}e^{rt}\sqrt{1-t^2}\,dt.$$
+
+
+$$
+Z(r)=\frac2\pi\int_{-1}^{1}e^{rt}\sqrt{1-t^2}\,dt.
+$$
+
+
 Possible prescribed real plaquette sign factors can be incorporated in the staple vectors. This is a fixed-rest conditional, not automatically a history-conditioned marginal. Write $r=\|a\|$, $s=\|b\|$, $a=ru$, $b=sv$, $c=u\cdot v$ with arbitrary unit direction at zero radius. Put $A(r)=\psi'(r)$.
 
 **H1 (local direction/radius split).** The exact Kullback-Leibler divergence is
-$$D(p_a\|p_b)=\psi(s)-\psi(r)-A(r)(s-r)+A(r)s(1-c).$$
+
+
+$$
+D(p_a\|p_b)=\psi(s)-\psi(r)-A(r)(s-r)+A(r)s(1-c).
+$$
+
+
 The radial term is nonnegative and at most $(s-r)^2/2$; the angular term is nonnegative and at most $s(1-c)=s\|u-v\|^2/2$. At $r=s$, the radial term vanishes. The Hellinger affinity is $Z(\|a+b\|/2)/\sqrt{Z(r)Z(s)}$. See the self-contained local companion for derivations, zero-radius conventions and the antipodal example. This standard exponential-family structure is not asserted to be a new probability theorem.
 
 ## 2. Chain and scaling criterion (R3.H4.R2)
 
 Let $\nu_h,\nu_g$ be path laws on a common finite history space with initial law and conditional transition factors of the local form above (all parameters evaluated at the SAME prior history); permit a separate terminal residual kernel. Suppose a shared measurable endpoint map $E$ has $E_*\nu_h=Q_h$ and $E_*\nu_g=Q_g$, the required twist endpoint laws. Under finite entropy and these exact assumptions, the KL chain rule and data processing give
-$$D(Q_h\|Q_g)\le D(\nu_h^{(0)}\|\nu_g^{(0)})+R_{hg}$$
-$$\quad+\frac12 E_{\nu_h}\sum_j[(s_j-r_j)^2+s_j\|u_j-v_j\|^2],$$
+
+
+$$
+D(Q_h\|Q_g)\le D(\nu_h^{(0)}\|\nu_g^{(0)})+R_{hg}
+$$
+
+
+$$
+\quad+\frac12 E_{\nu_h}\sum_j[(s_j-r_j)^2+s_j\|u_j-v_j\|^2],
+$$
+
+
 where $R_{hg}$ is the expected residual conditional KL. The second companion proves this statement and the mixture consequence $D(M\|Q_g)\le m^{-1}\sum_hD(Q_h\|Q_g)$ for $M=m^{-1}\sum_hQ_h$. No relation between heat-bath sweep time and positive Wilson transfer time is assumed or inferred.
 
 For an illustrative sufficient condition on lattice spacing $\ell$, let $J\le B/\ell$, $|r_j-s_j|\le C_r\ell$, $\|u_j-v_j\|\le C_u\ell$ and $s_j\le 2(d-1)\beta(\ell)$. The displayed sum is at most
-$$\tfrac{B}{2}\ell[C_r^2+2(d-1)\beta(\ell)C_u^2].$$
+
+
+$$
+\tfrac{B}{2}\ell[C_r^2+2(d-1)\beta(\ell)C_u^2].
+$$
+
+
 This tends to zero if $\ell\beta(\ell)\to0$, but only if those same-history controls and exact endpoint representation hold. Uniform initial and residual costs would then yield a uniform entropy budget. W6-E1 remains an independent neutral contraction obligation. No physical running-coupling estimate is proved here.
 
 ## 3. Failure mode and next decisive physical step
@@ -55,7 +78,6 @@ Six Python tests passed. Twelve independent one-dimensional quadrature compariso
 - [W6-D1 original](https://github.com/ilakkmanoharan/YangMillsResearch/pull/11); [R2.H3 prior overlap obstruction](https://github.com/ilakkmanoharan/YangMillsResearch/pull/50).
 
 Research direction by Ilakkuvaselvi Manoharan; substantial AI-assisted derivation, experiment and writing. Independent novelty and manuscript-specific human review are not established. Draft CC BY 4.0 manuscript. No official registered proof target, external publication receipt, DOI, or continuum mass-gap claim.
-
 
 
 ## Exact-source formal verification update (29 December 2026)
