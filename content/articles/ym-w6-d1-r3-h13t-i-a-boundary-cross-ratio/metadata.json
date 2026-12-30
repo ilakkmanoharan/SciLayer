@@ -1,0 +1,77 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio",
+  "title": "Two-boundary Wilson cross-ratios and neutral innovation contraction",
+  "abstract": "Exact rectangular endpoint log cross-ratio for finite stationary interacting SU(2) Wilson theory, two-boundary signed posterior response, finite gauge-interior comparison, stationary minorization and centered L2 contraction. Actual bounded strong-coupling neutral contraction; physical running-coupling estimates and continuum mass gap open. Eight scoped Lean declarations accepted. AI-assisted; human critical and independent review pending.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-30",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "cross-ratio",
+    "winding posterior",
+    "neutral contraction",
+    "W6-E1",
+    "W6-D1.R3.H13T-I-A",
+    "Lean 4",
+    "mathematical physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "16cedb2657b3939ea96fe5dd77dddfe76a45e849",
+      "createdAt": "2026-12-30",
+      "summary": "Finite analytic identities, bounded strong-coupling criterion, exact scoped Lean audit; physical weak coupling open."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/129"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/manuscript.md"
+    },
+    {
+      "label": "Exact scoped Lean audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52705164680/job/163113757197"
+    },
+    {
+      "label": "Verification and scope",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "R1 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/pdf/two-boundary-response.pdf"
+    },
+    {
+      "label": "R2 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/pdf/gauge-interior-block-comparison.pdf"
+    },
+    {
+      "label": "R3 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/16cedb2657b3939ea96fe5dd77dddfe76a45e849/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-A/pdf/neutral-innovation-contraction.pdf"
+    }
+  ]
+}
