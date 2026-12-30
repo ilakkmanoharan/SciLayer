@@ -1,0 +1,79 @@
+{
+  "slug": "ym-w6-d1-r3-h13t-i-neutral-bridge-occupation",
+  "title": "Wilson neutral-bridge occupation from center-fixed flat connections",
+  "abstract": "Finite interacting Wilson transfer bridge: a center-fixed flat SU(2) configuration, product Haar midpoint neighborhood and conditional even-skeleton occupation bound. Two scalar helper declarations passed Lean 4.19.0; physical weak-coupling uniformity and continuum mass gap remain open. AI-assisted, independently unreviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h13t-i-neutral-bridge-occupation",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-30",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "neutral bridge",
+    "midpoint occupation",
+    "W6-D1.R3.H13T-I",
+    "Lean 4",
+    "mathematical physics"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "09915c54b2a5802bd68c030896d2d5858eb7cb18",
+      "createdAt": "2026-12-30",
+      "summary": "Original finite-cutoff analytic checkpoint. See verified scalar helper addendum; physical uniformity remains open. No peer review or independent author-specific review recorded."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original research paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-i-neutral-bridge-occupation/Research_Paper.pdf"
+    },
+    {
+      "label": "Scoped Lean proof addendum",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-i-neutral-bridge-occupation/Verification_Addendum_v0.2.pdf"
+    },
+    {
+      "label": "Parent owner review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/124"
+    },
+    {
+      "label": "R01 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/a168eec7da00de573350747f86734c0cbc950ebc/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/center-fixed.pdf"
+    },
+    {
+      "label": "R02 companion paper",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e5243f8bf6d29b3bd8577cabd46470cd9f093ae0/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/pdf/occupation.pdf"
+    },
+    {
+      "label": "Verified proof component PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/125"
+    },
+    {
+      "label": "Exact scoped Lean audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52702911203/job/163106379051"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/09915c54b2a5802bd68c030896d2d5858eb7cb18/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/manuscript.md"
+    },
+    {
+      "label": "Verification receipt",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/9b198b28ad3da9c7bff4493260be556f84471089/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I/evidence/KERNEL_RECEIPT-v0.2.json"
+    }
+  ]
+}
