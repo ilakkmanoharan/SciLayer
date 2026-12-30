@@ -213,7 +213,15 @@
         "wilson-midpoint-free-energy-obstruction",
         "yang-mills-conditional-spectral-reductions",
         "ym-historical-quadratic-leakage",
-        "ym-historical-action-budget-gap"
+        "ym-historical-action-budget-gap",
+        "ym-w6-d1-r3-h4-directional-staple-budget",
+        "ym-w6-e1-r2-h4-charged-contraction",
+        "ym-w6-54-r2-h2-sharp-probe",
+        "ym-w6-55-r3-h2-local-density",
+        "ym-w6-d1-r3-h13t-a-temporal-block-likelihood",
+        "ym-w6-d1-r3-h13t-c-central-twist-oscillation",
+        "ym-w6-d1-r3-h13t-d-winding-bond-screening",
+        "ym-w6-d1-r3-h13t-e-common-mass-obstruction"
       ]
     },
     {
