@@ -1,0 +1,66 @@
+{
+  "slug": "ym-w6-e1-r2-h4-charged-contraction",
+  "title": "A sharper conditional charged-sector contraction for W6-E1",
+  "abstract": "A strengthened conditional coercivity constant follows from neutral contraction and average common-mass budgets, with sharpness under the two abstract budgets. One scalar supporting Lean declaration passed. Actual uniform Wilson influence contraction and continuum construction remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-e1-r2-h4-charged-contraction",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "W6-E1.R2.H4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "387887fc9f3867bbd8710db0afb0a0f2d9b357ef",
+      "createdAt": "2026-12-29",
+      "summary": "W6-E1.R2.H4 internal manuscript v0.2 with exact scoped checker receipt. Original v0.1 PDF retained plus verification addendum. Preprint; no independent peer review or full physical theorem claimed. AI-assisted derivation and writing disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (archived v0.1; read verification addendum)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-e1-r2-h4-charged-contraction/Research_Paper.pdf"
+    },
+    {
+      "label": "Verification addendum v0.2 (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-e1-r2-h4-charged-contraction/Verification_Addendum_v0.2.pdf"
+    },
+    {
+      "label": "Numbered lemma batch review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/52"
+    },
+    {
+      "label": "Canonical manuscript v0.2",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/387887fc9f3867bbd8710db0afb0a0f2d9b357ef/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/manuscript-v0.2.md"
+    },
+    {
+      "label": "Exact-source Lean checker job",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433"
+    },
+    {
+      "label": "Versioned evidence record",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/387887fc9f3867bbd8710db0afb0a0f2d9b357ef/theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/W6-E1/extension-R2-H4/evidence/MANUSCRIPT_V0.2.json"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "ym-w6-d1-r3-h4-directional-staple-budget",
+  "title": "A directional staple budget for finite SU(2) Wilson heat-bath histories",
+  "abstract": "A finite single-link SU(2) heat-bath relative entropy separates angular and radial costs. A conditional finite-path bound requires compatible physical endpoint laws and residual information control; a worst-pair obstruction prevents a uniform local bound alone. Three scalar supporting Lean declarations passed. Actual Wilson endpoint matching and uniform physical budgets remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-d1-r3-h4-directional-staple-budget",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "W6-D1.R3.H4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "535ee526659c10f17daaf085a31962d74c19bdf1",
+      "createdAt": "2026-12-29",
+      "summary": "W6-D1.R3.H4 internal manuscript v0.2 with exact scoped checker receipt. Original v0.1 PDF retained plus verification addendum. Preprint; no independent peer review or full physical theorem claimed. AI-assisted derivation and writing disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (archived v0.1; read verification addendum)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h4-directional-staple-budget/Research_Paper.pdf"
+    },
+    {
+      "label": "Verification addendum v0.2 (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h4-directional-staple-budget/Verification_Addendum_v0.2.pdf"
+    },
+    {
+      "label": "Numbered lemma batch review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/59"
+    },
+    {
+      "label": "Canonical manuscript v0.2",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/535ee526659c10f17daaf085a31962d74c19bdf1/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/manuscript-v0.2.md"
+    },
+    {
+      "label": "Exact-source Lean checker job",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433"
+    },
+    {
+      "label": "Versioned evidence record",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/535ee526659c10f17daaf085a31962d74c19bdf1/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H4/evidence/MANUSCRIPT_V0.2.json"
+    }
+  ]
+}

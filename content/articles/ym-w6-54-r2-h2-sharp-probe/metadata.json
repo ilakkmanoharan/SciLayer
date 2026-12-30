@@ -1,0 +1,66 @@
+{
+  "slug": "ym-w6-54-r2-h2-sharp-probe",
+  "title": "A sharp conditional spectral-window certificate for a finite-energy probe",
+  "abstract": "An optimal abstract Hilbert-space spectral-window lower bound uses probe norm, energy moment and overlap budgets. Two scalar supporting declarations passed Lean. The actual centered gauge-invariant renormalized physical probe and its nonvanishing overlap remain open.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-54-r2-h2-sharp-probe",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "W6-54.R2.H2"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "4c18387e0c15b4ffc473704bd715eae11366e07b",
+      "createdAt": "2026-12-29",
+      "summary": "W6-54.R2.H2 internal manuscript v0.2 with exact scoped checker receipt. Original v0.1 PDF retained plus verification addendum. Preprint; no independent peer review or full physical theorem claimed. AI-assisted derivation and writing disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (archived v0.1; read verification addendum)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-54-r2-h2-sharp-probe/Research_Paper.pdf"
+    },
+    {
+      "label": "Verification addendum v0.2 (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-54-r2-h2-sharp-probe/Verification_Addendum_v0.2.pdf"
+    },
+    {
+      "label": "Numbered lemma batch review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/54"
+    },
+    {
+      "label": "Canonical manuscript v0.2",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4c18387e0c15b4ffc473704bd715eae11366e07b/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/manuscript-v0.2.md"
+    },
+    {
+      "label": "Exact-source Lean checker job",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865433"
+    },
+    {
+      "label": "Versioned evidence record",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/4c18387e0c15b4ffc473704bd715eae11366e07b/theory/YM-THEORY-01/research-areas/05-continuum-correlations/lemmas/W6-54/extension-R2-H2/evidence/MANUSCRIPT_V0.2.json"
+    }
+  ]
+}

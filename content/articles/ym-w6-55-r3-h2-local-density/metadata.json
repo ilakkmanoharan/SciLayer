@@ -1,0 +1,66 @@
+{
+  "slug": "ym-w6-55-r3-h2-local-density",
+  "title": "One-field local density after positive-energy reconstruction",
+  "abstract": "An analytic conditional one-field local-density implication follows from assumed positive-energy translations, continuous covariant vacuum fields and one-variable uniqueness in two future directions. Two scoped Lean supporting declarations passed; spectral-measure and analytic-uniqueness formalization, actual Wilson reconstruction and the continuum mass gap remain open. The pending external reduction is credited to its own author.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-w6-55-r3-h2-local-density",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2026-12-29",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "mathematical physics",
+    "conditional reductions",
+    "Lean 4",
+    "quantum field theory",
+    "W6-55.R3.H2"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "e10d90002657899705a26971f028ad93ae1e16de",
+      "createdAt": "2026-12-29",
+      "summary": "W6-55.R3.H2 internal manuscript v0.2 with exact scoped checker receipt. Original v0.1 PDF retained plus verification addendum. Preprint; no independent peer review or full physical theorem claimed. AI-assisted derivation and writing disclosed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper PDF (archived v0.1; read verification addendum)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-55-r3-h2-local-density/Research_Paper.pdf"
+    },
+    {
+      "label": "Verification addendum v0.2 (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-55-r3-h2-local-density/Verification_Addendum_v0.2.pdf"
+    },
+    {
+      "label": "Numbered lemma batch review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/56"
+    },
+    {
+      "label": "Canonical manuscript v0.2",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e10d90002657899705a26971f028ad93ae1e16de/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/manuscript-v0.2.md"
+    },
+    {
+      "label": "Exact-source Lean checker job",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52649756920/job/162931865019"
+    },
+    {
+      "label": "Versioned evidence record",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/e10d90002657899705a26971f028ad93ae1e16de/theory/YM-THEORY-01/research-areas/06-relativistic-reconstruction/lemmas/W6-55/extension-R3-H2/evidence/MANUSCRIPT_V0.2.json"
+    }
+  ]
+}
