@@ -225,7 +225,9 @@
         "ym-w6-d1-r3-h13t-g-posterior-concentration",
         "ym-w6-d1-r3-h13t-h-a-separated-response",
         "ym-w6-d1-r3-h13t-i-neutral-bridge-occupation",
-        "ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio"
+        "ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio",
+        "ym-w6-d1-e1-qle-01",
+        "ym-csc-01-continuous-spectral-certificates"
       ]
     },
     {
