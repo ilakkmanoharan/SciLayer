@@ -1,0 +1,64 @@
+{
+  "slug": "ym-csc-01-continuous-spectral-certificates",
+  "title": "Continuous Spectral Certificates for Wilson Cutoff Limits",
+  "abstract": "A conditional common cutoff-limit interface for orthogonal-sector half-contraction, one-field positive-energy decay, a nonzero positive-energy witness, and continuum hierarchy existence. Continuous compactified spectral filters yield abstract measure implications and exact-rational failure examples. All eight physical Wilson/reconstruction obligations remain open; six Lean scalar candidates are unchecked. No claim of a mass-gap solution or novelty of elementary measure theory.",
+  "articleType": "Research Note",
+  "version": 1,
+  "status": "under_review",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/manuscript.md",
+  "journal": "SciLayer Physics",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "mathematical physics",
+    "Wilson lattice",
+    "spectral measures",
+    "conditional reductions",
+    "quantum field theory"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "79cb3193df23d1acf97dc3bf92702b88fea3b877",
+      "createdAt": "2026-12-31",
+      "summary": "YM-CSC-01 review submission: conditional analytical measure certificates; 26,912 exact rational checks; no Lean kernel receipt or physical H1 proof. AI assistance disclosed; author and independent mathematical review pending."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Canonical PDF",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/manuscript.md"
+    },
+    {
+      "label": "Research PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/169"
+    },
+    {
+      "label": "Lab PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/109"
+    },
+    {
+      "label": "Open hypotheses",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/HYPOTHESES.md"
+    },
+    {
+      "label": "Exact-rational test receipt",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/evidence/EXACT_TESTS.txt"
+    }
+  ]
+}
