@@ -4,7 +4,7 @@
   "abstract": "A conditional common cutoff-limit interface for orthogonal-sector half-contraction, one-field positive-energy decay, a nonzero positive-energy witness, and continuum hierarchy existence. Continuous compactified spectral filters yield abstract measure implications and exact-rational failure examples. All eight physical Wilson/reconstruction obligations remain open; six Lean scalar candidates are unchecked. No claim of a mass-gap solution or novelty of elementary measure theory.",
   "articleType": "Research Note",
   "version": 1,
-  "status": "under_review",
+  "status": "published_preprint",
   "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/manuscript.md",
   "journal": "SciLayer Physics",
@@ -32,10 +32,14 @@
       "manuscriptFile": "manuscript.md",
       "commit": "79cb3193df23d1acf97dc3bf92702b88fea3b877",
       "createdAt": "2026-12-31",
-      "summary": "YM-CSC-01 review submission: conditional analytical measure certificates; 26,912 exact rational checks; no Lean kernel receipt or physical H1 proof. AI assistance disclosed; author and independent mathematical review pending."
+      "summary": "YM-CSC-01 v0.1: owner-authorized public conditional preprint; 26,912 exact-rational checks; no new Lean kernel receipt or full physical H1 proof. AI assistance disclosed; independent mathematical review pending. Release authorization is not scientific or peer-review certification."
     }
   ],
   "repositoryLinks": [
+    {
+      "label": "SciLayer paper PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-csc-01-continuous-spectral-certificates/Research_Paper.pdf"
+    },
     {
       "label": "Canonical PDF",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/Research_Paper.pdf"
@@ -60,5 +64,6 @@
       "label": "Exact-rational test receipt",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/79cb3193df23d1acf97dc3bf92702b88fea3b877/theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-CSC-01/evidence/EXACT_TESTS.txt"
     }
-  ]
+  ],
+  "publishedAt": "2027-01-01"
 }

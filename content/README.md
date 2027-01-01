@@ -14,3 +14,14 @@ Committed scholarly manuscripts served on the public site. Each article lives in
 Source copies may also exist under `private/my-papers/`; the site reads from `content/articles/` only.
 
 **Author:** Ilakkuvaselvi Manoharan (`0009-0008-8073-5416`)
+
+## Mandatory GitHub → Vercel production → author profile workflow
+
+For owner-approved public preprints, follow the production completion gate in [AGENTS.md](../AGENTS.md#mandatory-scilayer-production-and-author-profile-completion-gate--owner-directive-2027-01-01). A review PR or preview is not publication.
+
+- [ ] Deduplicate by slug/research ID/version; verify canonical manuscript and PDF, author/ORCID, honest proof scope, AI disclosure and rights.
+- [ ] Add metadata with `published_preprint`, actual release date and accurate byline; add editable manuscript and matching PDF at the production paths.
+- [ ] Update `articles/catalog.json` and `articles/projects.json` so the paper appears in its correct collection and author-profile project. Do not create synthetic counts.
+- [ ] Commit/merge the authorized release to the production-connected `main` branch after checks, then wait for the actual Vercel production deployment to become Ready.
+- [ ] Verify the canonical live article, PDF, and exact listing at [Ilakkuvaselvi Manoharan's author profile](https://sci-layer.vercel.app/authors/0009-0008-8073-5416). Check the title, date, project, preprint label, author, and scope.
+- [ ] Record checked deployment and live links in the publication register and hourly report. If not all checks pass, retain a concrete blocker; never report a PR/preview as published.
