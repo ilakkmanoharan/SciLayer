@@ -152,3 +152,5 @@ Nine-layer cognitive stack, in roadmap order.
 | A Wilson heat-bath likelihood budget for projected survival propensity (submission only; physical hypothesis open) | `ym-w6-rlb-01-projected-survival-propensity` |
 
 | A gauge-fixed shared refresh for Wilson anchor defects with marked survival (submission only; actual transfer and uniform bound open) | `ym-w6-gar-01-gauge-fixed-anchor-refresh` |
+
+| Weighted survival bounds for exact Wilson transfer bridges (submission only; uniform physical estimate open) | `ym-w6-wsb-01-weighted-survival-bridge` |
