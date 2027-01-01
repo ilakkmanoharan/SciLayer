@@ -143,3 +143,10 @@ Nine-layer cognitive stack, in roadmap order.
 2. Add the slug to the appropriate collection in `catalog.json`.
 3. Update this README table.
 4. Rebuild — articles appear on `/articles` under their collection.
+
+
+## Yang–Mills — submitted review candidate
+
+| Article | Slug |
+|---|---|
+| A Wilson heat-bath likelihood budget for projected survival propensity (submission only; physical hypothesis open) | `ym-w6-rlb-01-projected-survival-propensity` |
