@@ -4,7 +4,7 @@
   "abstract": "Exact finite Wilson tree-gauge chord coverage, marked thinned common-support pair coupling, and conditional exceptional-survival likelihood recursion. Four scalar Lean declarations verified and 23,080 exact synthetic rational/Q8 checks passed. Original neutral transfer/survivor-law equivalence and uniform physical bound remain open. AI-assisted, independently unreviewed.",
   "articleType": "Research Article",
   "version": 1,
-  "status": "submitted",
+  "status": "published_preprint",
   "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/research/gar-01-gauge-fixed-refresh-preprint-20261231/content/articles/ym-w6-gar-01-gauge-fixed-anchor-refresh",
   "journal": "SciLayer Physics",
@@ -34,10 +34,14 @@
       "manuscriptFile": "manuscript.md",
       "commit": "654beab6b925f5eacaa653bb2c82225e3b30f4ac",
       "createdAt": "2026-12-31",
-      "summary": "Exact finite Wilson tree-gauge chord coverage, marked thinned common-support pair coupling, and conditional exceptional-survival likelihood recursion. Four scalar Lean declarations verified and 23,080 exact synthetic rational/Q8 checks passed. Original neutral transfer/survivor-law equivalence and uniform physical bound remain open. AI-assisted, independently unreviewed."
+      "summary": "Exact finite Wilson tree-gauge chord coverage, marked thinned common-support pair coupling, and conditional exceptional-survival likelihood recursion. Four scalar Lean declarations verified and 23,080 exact synthetic rational/Q8 checks passed. Original neutral transfer/survivor-law equivalence and uniform physical bound remain open. AI-assisted, independently unreviewed. Owner-authorized SciLayer preprint release; independent mathematical review not certified. Production receipt must be checked after deployment."
     }
   ],
   "repositoryLinks": [
+    {
+      "label": "SciLayer preprint PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-gar-01-gauge-fixed-anchor-refresh/Research_Paper.pdf"
+    },
     {
       "label": "Original PDF",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/654beab6b925f5eacaa653bb2c82225e3b30f4ac/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-RLB-01-R04-H01-GAR-01/Research_Paper.pdf"
@@ -69,6 +73,19 @@
     {
       "label": "R03 companion review",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/162"
+    },
+    {
+      "label": "Left To Ask supporting declarations (platform unverified)",
+      "href": "https://lefttoask.com/contribute/ddde5b98aed746399c91"
     }
-  ]
+  ],
+  "publishedAt": "2027-01-01",
+  "rendition": {
+    "status": "owner_authorized_preprint_release",
+    "previous_scialayer_head": "7de9fe672c5d79f403c6027703997c106c35a4c1",
+    "previous_pdf_blob": "047445f09a5ea7f8071fc371dccb129cf06aac08",
+    "pdf_sha256": "c40336d56fc0188b1b1a4cd797d05412ed7e45d99ad8cb0838d1425ab2c8d2fe",
+    "verification": "Full author affiliation and ORCID added only; exact extracted text otherwise unchanged, first-page pixel changes restricted to the identity line, all other pages pixel-identical. Canonical original PDF remains linked. No mathematical or Lean rerun.",
+    "production_receipt": null
+  }
 }

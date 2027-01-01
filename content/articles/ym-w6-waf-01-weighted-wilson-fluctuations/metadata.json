@@ -4,7 +4,7 @@
   "abstract": "Finite SU(2) radial/transverse tilted covariance estimates, sharp global worst-case likelihood cost, weighted exceptional-tail theorem, squared-Doob predictable cost and conditional stationary Gram margin. Seven scoped scalar and finite-sum Lean declarations checked; 18,801 exact rational and 1,218 numerical one-link checks. Original physical survivor-weighted uniform estimate, reference moments and neutral Gram contraction remain open. AI-assisted, independently unreviewed.",
   "articleType": "Research Article",
   "version": 1,
-  "status": "submitted",
+  "status": "published_preprint",
   "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/research/waf-01-weighted-action-fluctuations-preprint-20261231/content/articles/ym-w6-waf-01-weighted-wilson-fluctuations",
   "journal": "SciLayer Physics",
@@ -34,10 +34,14 @@
       "manuscriptFile": "manuscript.md",
       "commit": "fa6472aef086dc41dc467972632f4126b258c326",
       "createdAt": "2026-12-31",
-      "summary": "Finite SU(2) radial/transverse tilted covariance estimates, sharp global worst-case likelihood cost, weighted exceptional-tail theorem, squared-Doob predictable cost and conditional stationary Gram margin. Seven scoped scalar and finite-sum Lean declarations checked; 18,801 exact rational and 1,218 numerical one-link checks. Original physical survivor-weighted uniform estimate, reference moments and neutral Gram contraction remain open. AI-assisted, independently unreviewed."
+      "summary": "Finite SU(2) radial/transverse tilted covariance estimates, sharp global worst-case likelihood cost, weighted exceptional-tail theorem, squared-Doob predictable cost and conditional stationary Gram margin. Seven scoped scalar and finite-sum Lean declarations checked; 18,801 exact rational and 1,218 numerical one-link checks. Original physical survivor-weighted uniform estimate, reference moments and neutral Gram contraction remain open. AI-assisted, independently unreviewed. Owner-authorized SciLayer preprint release; independent mathematical review not certified. Production receipt must be checked after deployment."
     }
   ],
   "repositoryLinks": [
+    {
+      "label": "SciLayer preprint PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-waf-01-weighted-wilson-fluctuations/Research_Paper.pdf"
+    },
     {
       "label": "Original PDF",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/fa6472aef086dc41dc467972632f4126b258c326/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-WSB-01-R04-H03-WAF-01/Research_Paper.pdf"
@@ -62,5 +66,14 @@
       "label": "Left to Solve Wiki scalar contributions (Wiki unverified)",
       "href": "https://lefttoask.com/contribute/6c071e07f587b4cd528a"
     }
-  ]
+  ],
+  "publishedAt": "2027-01-01",
+  "rendition": {
+    "status": "owner_authorized_preprint_release",
+    "previous_scialayer_head": "cd5ad43ab21d0a3249870fdfc8528436a4a892fa",
+    "previous_pdf_blob": "798a2d031649453b7d485d9b3837bc28224426f4",
+    "pdf_sha256": "4dcf0223b47bb8dcf3856757f43e6141f24641fa324d9e21a9858fdd1ed33323",
+    "verification": "Full author affiliation and ORCID added only; exact extracted text otherwise unchanged, first-page pixel changes restricted to the identity line, all other pages pixel-identical. Canonical original PDF remains linked. No mathematical or Lean rerun.",
+    "production_receipt": null
+  }
 }

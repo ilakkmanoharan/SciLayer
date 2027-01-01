@@ -4,7 +4,7 @@
   "abstract": "Exact finite ground-state Wilson transfer bridge disintegration, sharp normalized conditional action likelihood, weighted exceptional-history criterion and opposed-field obstruction. Four scalar/finite-sum Lean declarations checked, 33,966 exact synthetic rational regression checks passed. Original surviving joint-law identification and cutoff-uniform physical estimate remain open. AI-assisted; no independent peer review.",
   "articleType": "Research Article",
   "version": 1,
-  "status": "submitted",
+  "status": "published_preprint",
   "license": "CC-BY-4.0",
   "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/research/wsb-01-weighted-survival-bridge-preprint-20261231/content/articles/ym-w6-wsb-01-weighted-survival-bridge",
   "journal": "SciLayer Physics",
@@ -33,10 +33,14 @@
       "manuscriptFile": "manuscript.md",
       "commit": "b16565fa0f3bd81152797b14d5787367a027dc40",
       "createdAt": "2026-12-31",
-      "summary": "Exact finite ground-state Wilson transfer bridge disintegration, sharp normalized conditional action likelihood, weighted exceptional-history criterion and opposed-field obstruction. Four scalar/finite-sum Lean declarations checked, 33,966 exact synthetic rational regression checks passed. Original surviving joint-law identification and cutoff-uniform physical estimate remain open. AI-assisted; no independent peer review."
+      "summary": "Exact finite ground-state Wilson transfer bridge disintegration, sharp normalized conditional action likelihood, weighted exceptional-history criterion and opposed-field obstruction. Four scalar/finite-sum Lean declarations checked, 33,966 exact synthetic rational regression checks passed. Original surviving joint-law identification and cutoff-uniform physical estimate remain open. AI-assisted; no independent peer review. Owner-authorized SciLayer preprint release; independent mathematical review not certified. Production receipt must be checked after deployment."
     }
   ],
   "repositoryLinks": [
+    {
+      "label": "SciLayer preprint PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-wsb-01-weighted-survival-bridge/Research_Paper.pdf"
+    },
     {
       "label": "Original PDF",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/b16565fa0f3bd81152797b14d5787367a027dc40/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-GAR-01-R04-H02-WSB-01/Research_Paper.pdf"
@@ -68,6 +72,19 @@
     {
       "label": "R03 companion review",
       "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/166"
+    },
+    {
+      "label": "Left To Ask supporting declarations (platform unverified)",
+      "href": "https://lefttoask.com/contribute/aa23f0e54746b6cee3cd"
     }
-  ]
+  ],
+  "publishedAt": "2027-01-01",
+  "rendition": {
+    "status": "owner_authorized_preprint_release",
+    "previous_scialayer_head": "cfe8489265224a47de79fa4772f03d681736f1a7",
+    "previous_pdf_blob": "38de00775a553776ed35fe21ec107c319cc3572c",
+    "pdf_sha256": "8636df8b6740caba37595737409808ad3b1a3c22a1a6266361fb6138417ad51a",
+    "verification": "Full author affiliation and ORCID added only; exact extracted text otherwise unchanged, first-page pixel changes restricted to the identity line, all other pages pixel-identical. Canonical original PDF remains linked. No mathematical or Lean rerun.",
+    "production_receipt": null
+  }
 }
