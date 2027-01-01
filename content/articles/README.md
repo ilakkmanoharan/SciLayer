@@ -150,3 +150,5 @@ Nine-layer cognitive stack, in roadmap order.
 | Article | Slug |
 |---|---|
 | A Wilson heat-bath likelihood budget for projected survival propensity (submission only; physical hypothesis open) | `ym-w6-rlb-01-projected-survival-propensity` |
+
+| A gauge-fixed shared refresh for Wilson anchor defects with marked survival (submission only; actual transfer and uniform bound open) | `ym-w6-gar-01-gauge-fixed-anchor-refresh` |

@@ -1,0 +1,74 @@
+{
+  "slug": "ym-w6-gar-01-gauge-fixed-anchor-refresh",
+  "title": "A gauge-fixed shared refresh for Wilson anchor defects with marked survival",
+  "abstract": "Exact finite Wilson tree-gauge chord coverage, marked thinned common-support pair coupling, and conditional exceptional-survival likelihood recursion. Four scalar Lean declarations verified and 23,080 exact synthetic rational/Q8 checks passed. Original neutral transfer/survivor-law equivalence and uniform physical bound remain open. AI-assisted, independently unreviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "submitted",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/research/gar-01-gauge-fixed-refresh-preprint-20261231/content/articles/ym-w6-gar-01-gauge-fixed-anchor-refresh",
+  "journal": "SciLayer Physics",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "tree gauge",
+    "thinned coupling",
+    "survival",
+    "GAR-01",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "654beab6b925f5eacaa653bb2c82225e3b30f4ac",
+      "createdAt": "2026-12-31",
+      "summary": "Exact finite Wilson tree-gauge chord coverage, marked thinned common-support pair coupling, and conditional exceptional-survival likelihood recursion. Four scalar Lean declarations verified and 23,080 exact synthetic rational/Q8 checks passed. Original neutral transfer/survivor-law equivalence and uniform physical bound remain open. AI-assisted, independently unreviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original PDF",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/654beab6b925f5eacaa653bb2c82225e3b30f4ac/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-RLB-01-R04-H01-GAR-01/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/163"
+    },
+    {
+      "label": "Canonical manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/654beab6b925f5eacaa653bb2c82225e3b30f4ac/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-RLB-01-R04-H01-GAR-01/manuscript.md"
+    },
+    {
+      "label": "Exact kernel check",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/53092446430/job/164406860671"
+    },
+    {
+      "label": "Verification receipt",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/654beab6b925f5eacaa653bb2c82225e3b30f4ac/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-RLB-01-R04-H01-GAR-01/evidence/LEAN_VERIFICATION_RECEIPT.json"
+    },
+    {
+      "label": "R01 companion review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/160"
+    },
+    {
+      "label": "R02 companion review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/161"
+    },
+    {
+      "label": "R03 companion review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/162"
+    }
+  ]
+}
