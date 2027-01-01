@@ -278,6 +278,11 @@
     "ym-w6-d1-r3-h13t-i-neutral-bridge-occupation": "yang-mills-mass-gap",
     "ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio": "yang-mills-mass-gap",
     "ym-w6-d1-e1-qle-01": "yang-mills-mass-gap",
-    "ym-csc-01-continuous-spectral-certificates": "yang-mills-mass-gap"
+    "ym-csc-01-continuous-spectral-certificates": "yang-mills-mass-gap",
+    "ym-w6-d1-r3-h6-relative-radius": "yang-mills-mass-gap",
+    "ym-w6-rlb-01-projected-survival-propensity": "yang-mills-mass-gap",
+    "ym-w6-gar-01-gauge-fixed-anchor-refresh": "yang-mills-mass-gap",
+    "ym-w6-wsb-01-weighted-survival-bridge": "yang-mills-mass-gap",
+    "ym-w6-waf-01-weighted-wilson-fluctuations": "yang-mills-mass-gap"
   }
 }

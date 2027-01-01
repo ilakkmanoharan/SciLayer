@@ -1,0 +1,81 @@
+{
+  "slug": "ym-w6-d1-r3-h6-relative-radius",
+  "title": "Relative-radius control and an adaptive Wilson staple entropy budget",
+  "abstract": "An analytic finite-local radial curvature bound from monotone Gamma reweighting gives a conditional adaptive entropy-chain budget. The physical common-history representation and uniform Wilson hypotheses remain open; Lean candidates are unexecuted.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/pull/4",
+  "journal": "SciLayer Physics",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "SU(2)",
+    "entropy",
+    "conditional reductions",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "f6c8d581e3f35a2c07400b09640f77a59f56477f",
+      "createdAt": "2026-12-29",
+      "summary": "H6 review preprint; mathematical derivation and manuscript AI-assisted under author's research direction. Analytic limited-scope result; no Lean verdict; independent review and production deployment not yet established. SciLayer rendition corrected before publication: author affiliation and ORCID added to both files; PDF author/title metadata corrected; scientific text and formula rendering unchanged.  Owner-authorized SciLayer preprint release; independent mathematical review not certified. Production receipt must be checked after deployment."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "SciLayer preprint PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h6-relative-radius/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical immutable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/manuscript.md"
+    },
+    {
+      "label": "Canonical PDF",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/manuscript.pdf"
+    },
+    {
+      "label": "Radial companion",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/radial.pdf"
+    },
+    {
+      "label": "Conditional chain companion",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/pdf/adaptive-chain.pdf"
+    },
+    {
+      "label": "Hypothesis and proof status",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/f6c8d581e3f35a2c07400b09640f77a59f56477f/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H6/VERIFICATION_MATRIX.md"
+    },
+    {
+      "label": "Canonical review PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/66"
+    }
+  ],
+  "rendition": {
+    "status": "owner_authorized_preprint_release",
+    "canonical_source_commit": "f6c8d581e3f35a2c07400b09640f77a59f56477f",
+    "previous_scialayer_head": "a0cc3abda93f8a50bf5a1a826a5d601cf8d0d571",
+    "previous_markdown_blob": "7081624b6c30ff815dd3009b446b9c4e917ebe37",
+    "previous_pdf_blob": "8fd05323bf2dbaa1864b48bdd98516b562a802bb",
+    "previous_pdf_sha256": "eba02438ffcc0f74e487db2ffcef9d22121d0241ef61110ff10033b9276b196c",
+    "markdown_sha256": "fe8605ec1ab4eac302239f41a2c2a029df77b7621460df84bfb54ee09a70a1f2",
+    "pdf_sha256": "a5b778e3122b10f4a37267817ed29951f39066d14002b5a11e9d6d651ee17616",
+    "verification": "Exact extracted text unchanged except identity line; both pages visually checked; 2x original/revised pixel difference confined to first-page affiliation line, page two unchanged; compact rendition matches corrected text/pixels. No mathematical or Lean rerun.",
+    "production_receipt": null
+  },
+  "publishedAt": "2027-01-01"
+}

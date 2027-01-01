@@ -1,0 +1,90 @@
+{
+  "slug": "ym-w6-rlb-01-projected-survival-propensity",
+  "title": "A Wilson heat-bath likelihood budget for projected survival propensity",
+  "abstract": "Conditional cutoff-uniform projected survival propensity for a shared refresh kernel and a finite SU(2) Wilson high-field shell. Three exact real scalar declarations passed Lean 4.19.0/Mathlib; 41,000 finite synthetic rational checks passed. Actual original physical R03.H03 remains open. AI-assisted and independently unreviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/research/rlb-01-projected-survival-preprint-20261231/content/articles/ym-w6-rlb-01-projected-survival-propensity",
+  "journal": "SciLayer Physics",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson heat bath",
+    "SU(2)",
+    "likelihood ratio",
+    "survival propensity",
+    "RLB-01",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "54653f4c72801f055484e4af46363e4e76abffec",
+      "createdAt": "2026-12-31",
+      "summary": "Conditional cutoff-uniform projected survival propensity for a shared refresh kernel and a finite SU(2) Wilson high-field shell. Three exact real scalar declarations passed Lean 4.19.0/Mathlib; 41,000 finite synthetic rational checks passed. Actual original physical R03.H03 remains open. AI-assisted and independently unreviewed. Owner-authorized SciLayer preprint release; independent mathematical review not certified. Production receipt must be checked after deployment."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "SciLayer preprint PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-w6-rlb-01-projected-survival-propensity/Research_Paper.pdf"
+    },
+    {
+      "label": "Original research paper PDF",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/54653f4c72801f055484e4af46363e4e76abffec/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-SPP-01-R03-H03-RLB-01/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/159"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/54653f4c72801f055484e4af46363e4e76abffec/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-SPP-01-R03-H03-RLB-01/manuscript.md"
+    },
+    {
+      "label": "Exact scalar Lean check",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/53090350629/job/164400206808"
+    },
+    {
+      "label": "Verification receipt",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/54653f4c72801f055484e4af46363e4e76abffec/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-SPP-01-R03-H03-RLB-01/evidence/LEAN_VERIFICATION_RECEIPT.json"
+    },
+    {
+      "label": "R01 companion PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/156"
+    },
+    {
+      "label": "R02 companion PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/157"
+    },
+    {
+      "label": "R03 companion PR",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/158"
+    },
+    {
+      "label": "Left To Ask supporting declarations (platform unverified)",
+      "href": "https://lefttoask.com/contribute/f575e6d288ed65744097"
+    }
+  ],
+  "publishedAt": "2027-01-01",
+  "rendition": {
+    "status": "owner_authorized_preprint_release",
+    "previous_scialayer_head": "96148c433ac577c94960117931856daf9af124fa",
+    "previous_pdf_blob": "fecb4a4b86c8e31010076e60115a1feba98eb19b",
+    "pdf_sha256": "d9a40d0857e2e69ad83a21e072177e4af2430d0b0504ce9f87011d33b88ee0e5",
+    "verification": "Full author affiliation and ORCID added only; exact extracted text otherwise unchanged, first-page pixel changes restricted to the identity line, all other pages pixel-identical. Canonical original PDF remains linked. No mathematical or Lean rerun.",
+    "production_receipt": null
+  }
+}

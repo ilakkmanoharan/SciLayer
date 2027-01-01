@@ -227,7 +227,12 @@
         "ym-w6-d1-r3-h13t-i-neutral-bridge-occupation",
         "ym-w6-d1-r3-h13t-i-a-boundary-cross-ratio",
         "ym-w6-d1-e1-qle-01",
-        "ym-csc-01-continuous-spectral-certificates"
+        "ym-csc-01-continuous-spectral-certificates",
+        "ym-w6-d1-r3-h6-relative-radius",
+        "ym-w6-rlb-01-projected-survival-propensity",
+        "ym-w6-gar-01-gauge-fixed-anchor-refresh",
+        "ym-w6-wsb-01-weighted-survival-bridge",
+        "ym-w6-waf-01-weighted-wilson-fluctuations"
       ]
     },
     {
