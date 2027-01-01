@@ -1,0 +1,66 @@
+{
+  "slug": "ym-w6-waf-01-weighted-wilson-fluctuations",
+  "title": "Anisotropic action fluctuations and exceptional-history budgets for Wilson survival paths",
+  "abstract": "Finite SU(2) radial/transverse tilted covariance estimates, sharp global worst-case likelihood cost, weighted exceptional-tail theorem, squared-Doob predictable cost and conditional stationary Gram margin. Seven scoped scalar and finite-sum Lean declarations checked; 18,801 exact rational and 1,218 numerical one-link checks. Original physical survivor-weighted uniform estimate, reference moments and neutral Gram contraction remain open. AI-assisted, independently unreviewed.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "submitted",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/research/waf-01-weighted-action-fluctuations-preprint-20261231/content/articles/ym-w6-waf-01-weighted-wilson-fluctuations",
+  "journal": "SciLayer Physics",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "SU(2) Wilson",
+    "tilted variance",
+    "exceptional histories",
+    "squared Doob",
+    "innovation Gram",
+    "WAF-01",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "fa6472aef086dc41dc467972632f4126b258c326",
+      "createdAt": "2026-12-31",
+      "summary": "Finite SU(2) radial/transverse tilted covariance estimates, sharp global worst-case likelihood cost, weighted exceptional-tail theorem, squared-Doob predictable cost and conditional stationary Gram margin. Seven scoped scalar and finite-sum Lean declarations checked; 18,801 exact rational and 1,218 numerical one-link checks. Original physical survivor-weighted uniform estimate, reference moments and neutral Gram contraction remain open. AI-assisted, independently unreviewed."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Original PDF",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/fa6472aef086dc41dc467972632f4126b258c326/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-WSB-01-R04-H03-WAF-01/Research_Paper.pdf"
+    },
+    {
+      "label": "Parent owner review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/168"
+    },
+    {
+      "label": "Canonical manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/fa6472aef086dc41dc467972632f4126b258c326/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-WSB-01-R04-H03-WAF-01/manuscript.md"
+    },
+    {
+      "label": "Exact kernel audit",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/53098032153/job/164424363850"
+    },
+    {
+      "label": "Verification receipt",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/fa6472aef086dc41dc467972632f4126b258c326/theory/YM-THEORY-01/research-areas/02-charged-sector/lemmas/W6-D1/extension-R3-H13T-I-NEUTRAL-ANCHOR-WSB-01-R04-H03-WAF-01/evidence/LEAN_VERIFICATION_RECEIPT.json"
+    },
+    {
+      "label": "Left to Solve Wiki scalar contributions (Wiki unverified)",
+      "href": "https://lefttoask.com/contribute/6c071e07f587b4cd528a"
+    }
+  ]
+}
