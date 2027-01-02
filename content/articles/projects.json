@@ -284,6 +284,7 @@
     "ym-w6-gar-01-gauge-fixed-anchor-refresh": "yang-mills-mass-gap",
     "ym-w6-wsb-01-weighted-survival-bridge": "yang-mills-mass-gap",
     "ym-w6-waf-01-weighted-wilson-fluctuations": "yang-mills-mass-gap",
-    "ym-wb-cm-01-wilson-bridge-moment-obstruction": "yang-mills-mass-gap"
+    "ym-wb-cm-01-wilson-bridge-moment-obstruction": "yang-mills-mass-gap",
+    "ym-w6-spp-01-survival-propensity-projection": "yang-mills-mass-gap"
   }
 }

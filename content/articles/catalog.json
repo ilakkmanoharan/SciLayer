@@ -233,7 +233,8 @@
         "ym-w6-gar-01-gauge-fixed-anchor-refresh",
         "ym-w6-wsb-01-weighted-survival-bridge",
         "ym-w6-waf-01-weighted-wilson-fluctuations",
-        "ym-wb-cm-01-wilson-bridge-moment-obstruction"
+        "ym-wb-cm-01-wilson-bridge-moment-obstruction",
+        "ym-w6-spp-01-survival-propensity-projection"
       ]
     },
     {
