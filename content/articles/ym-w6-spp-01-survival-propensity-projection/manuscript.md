@@ -1,11 +1,3 @@
----
-title: "Survival-propensity projection for the Wilson neutral-anchor defect"
-author: "Ilakkuvaselvi Manoharan — Independent Researcher, Naperville, Illinois, USA"
-date: "1 January 2027 | v0.2 | conditional technical note"
-geometry: margin=0.85in
-fontsize: 11pt
----
-
 **ID**: W6-D1.R3.H13T-I-NEUTRAL-ANCHOR.R01.H01.SPP-01 (manual continuation). **Status:** owner-authorized AI-assisted preprint; ORCID 0009-0008-8073-5416. Conditional probability reduction; physical hypotheses open. One finite integer certificate has passed the Lean kernel. Neither this note nor the attached proof establishes the continuum mass gap. Independent scientific and manuscript-specific human review have not been recorded. License: CC BY 4.0.
 
 # Abstract
@@ -16,7 +8,9 @@ The neutral-anchor reduction in YangMillsResearch PR 152 requires a cutoff-unifo
 
 The Wilson action on a finite periodic lattice assigns SU(2) link variables and plaquette interactions [1]. SU(2) heat-bath updating is described in [2]. We use the exact neutral-anchor geometry of the existing parent [3], not new pointwise staple identities. For the oriented link, let $m=2(d-1)$, $b=\beta m$, and $D_j=m^{-1}\sum_i\|S_{ji}P_j^{-1}-1\|^2$ for history $j=1,2$. The parent requires common gauge-compatible anchor transport and, given a coarse history and survival, $E[D_1+D_2]\le C/b$. We write
 
-$$X=b(D_1+D_2)\ge 0.$$
+$$
+X=b(D_1+D_2)\ge 0.
+$$
 
 At finite cutoff $X\le 8b$. This upper bound grows with $b$ and is not a uniform moment estimate. We take the two-history reference law before selection at a fixed update, conditioned on a coarse history, and require a positive conditional survival probability. The actual reference law and joint coupling must be specified by the Wilson transfer construction; we do not identify it with independent Gibbs marginals.
 
@@ -30,33 +24,45 @@ Research questions:
 
 Work on a probability space with a coarse sigma-field $\mathcal G$, survival event $S$, and square-integrable nonnegative $X$. Set $p=E[1_S\mid\mathcal G]$, and on $\{p>0\}$ set
 
-$$q=E[1_S\mid\mathcal G\vee\sigma(X)],\quad
+$$
+q=E[1_S\mid\mathcal G\vee\sigma(X)],\quad
 \mu=E[X\mid\mathcal G],\quad
-v=E[(X-\mu)^2\mid\mathcal G].$$
+v=E[(X-\mu)^2\mid\mathcal G].
+$$
 
 **R01.H01 (proved analytically, conditional identity and bound).** With $w=E[(q-p)^2\mid\mathcal G]$,
 
-$$E[X\mid\mathcal G,S]=\mu+
-\frac{E[(X-\mu)(q-p)\mid\mathcal G]}{p},$$
+$$
+E[X\mid\mathcal G,S]=\mu+
+\frac{E[(X-\mu)(q-p)\mid\mathcal G]}{p},
+$$
 
-$$\left|E[X\mid\mathcal G,S]-\mu\right|^2
-\le \frac{vw}{p^2}.\tag{1}$$
+$$
+\left|E[X\mid\mathcal G,S]-\mu\right|^2
+\le \frac{vw}{p^2}.\tag{1}
+$$
 
 Proof: the tower property gives $E[X1_S\mid\mathcal G]=E[Xq\mid\mathcal G]$ and $E[q\mid\mathcal G]=p$. Expanding the covariance yields the displayed identity after division by $p$. Conditional Cauchy-Schwarz yields (1). All conditional quantities are understood almost surely on positive-probability survival fibers; the formula does not assign a conditional law on zero-mass fibers.
 
 **R01.H02 (proved analytically, projected variance dominance).** For any sigma-field $\mathcal H\supseteq\mathcal G\vee\sigma(X)$, write $Q=E[1_S\mid\mathcal H]$. Then $q=E[Q\mid\mathcal G\vee\sigma(X)]$. Conditional Jensen gives
 
-$$E[(q-p)^2\mid\mathcal G]\le E[(Q-p)^2\mid\mathcal G].\tag{2}$$
+$$
+E[(q-p)^2\mid\mathcal G]\le E[(Q-p)^2\mid\mathcal G].\tag{2}
+$$
 
 In particular $w\le p(1-p)$ via $Q=1_S$. Crucially, the normalized projected variance (w/p^2) need not blow up as $p\to 0$. It is zero if survival propensity conditional on $X,\mathcal G$ is independent of the defect. This is weaker than requiring survival independent of the entire history.
 
 **R01.H03 (proved conditional implication; Wilson premises open).** If uniformly in the physical scaling window,
 
-$$\mu\le C_0,\qquad v\le C_1^2,\qquad w\le K^2p^2,$$
+$$
+\mu\le C_0,\qquad v\le C_1^2,\qquad w\le K^2p^2,
+$$
 
 where $C_0,C_1,K\ge0$, then (1) implies
 
-$$E[D_1+D_2\mid\mathcal G,S]\le(C_0+C_1K)/b.\tag{3}$$
+$$
+E[D_1+D_2\mid\mathcal G,S]\le(C_0+C_1K)/b.\tag{3}
+$$
 
 Thus it suffices to bound the reference variance of the *scaled* defect and the relative variance of the *projected* survival propensity. No uniform lower bound on $p$ is imposed. These are genuinely additional physical obligations, not consequences of the Wilson action or of a marginal Gibbs estimate.
 
@@ -64,11 +70,15 @@ Thus it suffices to bound the reference variance of the *scaled* defect and the 
 
 **R02.H01 (proved analytically).** If $q\le Lp$ a.s. for $L\ge1$, then nonnegativity yields $E[Xq\mid\mathcal G]\le Lp\mu$, hence
 
-$$E[X\mid\mathcal G,S]\le L\mu.\tag{4}$$
+$$
+E[X\mid\mathcal G,S]\le L\mu.\tag{4}
+$$
 
 Also $q^2\le Lpq$, so $w=E[q^2\mid\mathcal G]-p^2\le (L-1)p^2$. A useful finite certificate of (4): on atoms with nonnegative integer defect $x_i$, reference count $u_i$, and surviving count $s_i\le u_i$, if $P s_i\le Q u_i$ for all $i$, then
 
-$$P\sum_i s_ix_i\le Q\sum_i u_ix_i.$$
+$$
+P\sum_i s_ix_i\le Q\sum_i u_ix_i.
+$$
 
 With total counts $U=\sum_i u_i>0$, $V=\sum_i s_i>0$, threshold $P=U$, $Q=LV$ (or after multiplying to clear denominators), this is exactly (4). Multiply each pointwise inequality by $x_i\ge0$ and sum. The attached standalone Lean theorem expresses the integer finite certificate, not the full conditional sigma-field theorem. Its exact source passed Lean 4.19.0 with the axiom report `propext`.
 
@@ -78,7 +88,9 @@ With total counts $U=\sum_i u_i>0$, $V=\sum_i s_i>0$, threshold $P=U$, $Q=LV$ (o
 
 If the Wilson-specific premises of R01.H03 hold and common measurable gauge-compatible transport is established as in [3], set $C=C_0+C_1K$. For (A>C) and $b\ge\max(1,A)$, conditional Markov gives
 
-$$\Pr(X\le A\mid\mathcal G,S)\ge 1-C/A.$$
+$$
+\Pr(X\le A\mid\mathcal G,S)\ge 1-C/A.
+$$
 
 On this event the existing radius/axis estimate and common-cap lower bound of [3,4] give conditional overlap at least the parent constant (c_A>0). Consequently the expected local overlap is at least ((1-C/A)c_A) **provided** that the cap coupling is compatible with the actual surviving transfer histories. We do not infer block coalescence, Gram contraction or a gap from an isolated local bound. A distinct accumulation and quotient/innovation-space argument is still required.
 
