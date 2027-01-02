@@ -45,8 +45,9 @@ export const taxonomy: TaxonomyField[] = [
       "Statistical Mechanics",
       "Materials Physics",
       "Computational Physics",
+      "Mathematical Physics",
     ],
-    keywords: ["physics", "quantum", "material", "mechanics", "simulation"],
+    keywords: ["physics", "quantum", "material", "mechanics", "simulation", "yang-mills", "yang–mills", "wilson lattice", "gauge theory", "mass gap", "mathematical physics"],
   },
   {
     field: "Information Science",

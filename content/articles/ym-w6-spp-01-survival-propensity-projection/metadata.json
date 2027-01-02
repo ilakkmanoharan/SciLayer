@@ -17,7 +17,9 @@
     "conditional probability",
     "survival propensity",
     "SPP-01",
-    "Lean 4"
+    "Lean 4",
+    "mathematical physics",
+    "gauge theory"
   ],
   "authors": [
     {
@@ -63,9 +65,10 @@
     }
   ],
   "rendition": {
-    "status": "owner_authorized_preprint_release_candidate",
+    "status": "owner_authorized_preprint_live",
     "pdf_sha256": "4ebc136becd99fdb9d352698fa4edbf7b756583c81b8b974f4a0ffa1895708be",
     "verification": "One-page addendum plus four pixel-identical original PDF pages; corrected editable source. Existing exact finite kernel receipt; physical hypotheses open.",
-    "production_receipt": null
+    "production_receipt": "https://sci-layer.vercel.app/articles/ym-w6-spp-01-survival-propensity-projection",
+    "web_formatting": "Normalized display-math fences and removed duplicate PDF frontmatter for web rendering only; exact canonical editable source, PDF, theorem, evidence, and version preserved."
   }
 }
