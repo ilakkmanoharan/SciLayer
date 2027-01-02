@@ -153,3 +153,4 @@ Nine-layer cognitive stack, in roadmap order.
 | A gauge-fixed shared refresh for Wilson anchor defects with marked survival (conditional preprint; independent review pending) | `ym-w6-gar-01-gauge-fixed-anchor-refresh` |
 | Weighted survival bounds for exact Wilson transfer bridges (conditional preprint; independent review pending) | `ym-w6-wsb-01-weighted-survival-bridge` |
 | Anisotropic action fluctuations and exceptional-history budgets for Wilson survival paths (conditional preprint; independent review pending) | `ym-w6-waf-01-weighted-wilson-fluctuations` |
+| Rare-event obstruction to uniform relative moments: a Lean-verified conditional Wilson bridge criterion (conditional preprint; independent review pending) | `ym-wb-cm-01-wilson-bridge-moment-obstruction` |

@@ -1,0 +1,72 @@
+{
+  "slug": "ym-wb-cm-01-wilson-bridge-moment-obstruction",
+  "title": "Rare-event obstruction to uniform relative moments: a Lean-verified conditional Wilson bridge criterion",
+  "abstract": "This note separates the geometric and measure-theoretic ingredients of a possible finite Wilson bridge obstruction from the presently unproved physical realization. We give explicit rational upper and lower bounds for a scalar exponent on a unit-quaternion coordinate domain and a general rare-event criterion showing that no finite uniform relative p-moment bound can hold for any fixed real p > 1 when reference event mass tends to zero while its density-weighted mass stays bounded below. Eleven declarations were checked by Lean 4.19.0 against a pinned Mathlib revision. The physical SU(2) conditional lattice law, Haar normalizer, two-residual disintegration and concentration limits are not proved here. This note makes no claim about the continuum Yang–Mills mass gap, novelty over existing inequalities, or upstream acceptance.",
+  "articleType": "Research Article",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ym-wb-cm-01-wilson-bridge-moment-obstruction",
+  "journal": "SciLayer Physics",
+  "publishedAt": "2027-01-01",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Yang-Mills",
+    "Wilson lattice",
+    "conditional obstruction",
+    "rare events",
+    "relative moments",
+    "Lean 4",
+    "YM-WB-CM-01"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "a15cd657b549c850bec0459a995a9873d0de5523",
+      "createdAt": "2026-12-30",
+      "summary": "Unmodified public-source manuscript and PDF. Existing kernel job checked eleven named declarations; actual Wilson bridge law, concentration premise and continuum mass gap remain open. AI-assisted owner-directed preprint; no independent peer review. Production receipt pending deployment."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "SciLayer preprint PDF",
+      "href": "https://sci-layer.vercel.app/papers/ym-wb-cm-01-wilson-bridge-moment-obstruction/Research_Paper.pdf"
+    },
+    {
+      "label": "Canonical editable manuscript",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/a15cd657b549c850bec0459a995a9873d0de5523/research/ym-wb-cm-01/manuscript.md"
+    },
+    {
+      "label": "Original PDF (exact source bytes)",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/blob/a15cd657b549c850bec0459a995a9873d0de5523/research/ym-wb-cm-01/Research_Paper.pdf"
+    },
+    {
+      "label": "Research review batch",
+      "href": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/153"
+    },
+    {
+      "label": "Canonical lab review",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/76"
+    },
+    {
+      "label": "Successful scoped Lean kernel job",
+      "href": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/actions/runs/52825673411/job/163522298556"
+    }
+  ],
+  "rendition": {
+    "status": "owner_authorized_preprint_release_candidate",
+    "pdf_sha256": "b92d39a2d93dc154be5fd9cc722d0f6d6c6009205c4b0ff1265c8540026d2051",
+    "verification": "Original public PDFs byte-identical across two repositories (Git blob 5312bcc208d418e8f2175385c279e98f059f3e8b); text extracted and both rendered pages inspected. No mathematical claims or manuscript content changed. Production receipt pending.",
+    "production_receipt": null
+  }
+}
