@@ -154,3 +154,5 @@ Nine-layer cognitive stack, in roadmap order.
 | Weighted survival bounds for exact Wilson transfer bridges (conditional preprint; independent review pending) | `ym-w6-wsb-01-weighted-survival-bridge` |
 | Anisotropic action fluctuations and exceptional-history budgets for Wilson survival paths (conditional preprint; independent review pending) | `ym-w6-waf-01-weighted-wilson-fluctuations` |
 | Rare-event obstruction to uniform relative moments: a Lean-verified conditional Wilson bridge criterion (conditional preprint; independent review pending) | `ym-wb-cm-01-wilson-bridge-moment-obstruction` |
+
+- [Survival-propensity projection for the Wilson neutral-anchor defect](ym-w6-spp-01-survival-propensity-projection/manuscript.md) — SPP-01; v0.2 verification addendum, one scoped Lean finite certificate, all physical obligations open.
